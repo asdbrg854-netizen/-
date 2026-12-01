@@ -233,7 +233,6 @@ warzone*.*build
 /platforms/android/app/.cxx/
 /platforms/android/app/build/
 /platforms/android/local.properties
-/platforms/android/gradle.properties
 !/po/warzone2100_en.pot
 !/po/warzone2100.pot
 # Do not ignore patches in vcpkg overlay-ports folder
