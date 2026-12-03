@@ -32,6 +32,7 @@
 #include "../frend.h"
 #include "../hci.h"
 #include "../intdisplay.h"
+#include "../multiint.h"
 
 namespace
 {
