@@ -1776,7 +1776,7 @@ msgid "Locate and rescue your units from the shot down transporter"
 msgstr "Localiza y rescata tus unidades del transportador derribado"
 
 msgid "Destroy all enemy bases"
-msgstr ""
+msgstr "Destruye todas las bases enemigas"
 
 msgid "Rescue the civilians from The Collective before too many are captured"
 msgstr "Rescata a los civiles de The Collective antes de que muchos sean capturados"
@@ -2949,26 +2949,26 @@ msgid "System locale"
 msgstr "Idioma del sistema"
 
 msgid "This host has disallowed joins from certain hosting providers, VPNs, and/or proxies."
-msgstr ""
+msgstr "Este anfitrión no permite uniones desde ciertos proveedores de alojamiento, VPN y/o proxies."
 
 msgid "Please try another room or disable any proxies / VPNs and try again."
-msgstr ""
+msgstr "Pruebe con otra sala o desactive los proxies / VPN e inténtelo de nuevo."
 
 msgid "Game not found in lobby."
-msgstr ""
+msgstr "Partida no encontrada en el vestíbulo."
 
 msgid "The game may have already started, or the host may have disbanded the game lobby."
 msgstr "Es posible que la partida ya haya comenzado, o que el anfitrión haya disuelto la sala del juego."
 
 msgid "Error hosting game in lobby server"
-msgstr ""
+msgstr "Error al alojar la partida en el servidor del vestíbulo"
 
 #, c-format
 msgid "Make sure port %d can receive incoming connections."
-msgstr ""
+msgstr "Asegúrese de que el puerto %d pueda recibir conexiones entrantes."
 
 msgid "If you're using a router, configure it to enable UPnP/NAT-PMP/PCP or to forward the port to your system."
-msgstr ""
+msgstr "Si usa un router, configúrelo para habilitar UPnP/NAT-PMP/PCP o para redirigir el puerto a su sistema."
 
 msgid "Failed to create port mapping"
 msgstr "Error al crear mapeo de puertos"
@@ -2996,31 +2996,31 @@ msgid "Client failed to ack player index swap"
 msgstr "El cliente falló al confirmar el intercambio de índice de jugadores"
 
 msgid "Game is listed in the lobby"
-msgstr ""
+msgstr "La partida figura en el vestíbulo"
 
 msgid "Lobby GameId"
-msgstr ""
+msgstr "ID de partida del vestíbulo"
 
 msgid "Game not listed in the lobby."
-msgstr ""
+msgstr "La partida no figura en el vestíbulo."
 
 msgid "Error connecting to the lobby server."
-msgstr ""
+msgstr "Error al conectar con el servidor del vestíbulo."
 
 msgid "Please check your internet connection, or wait a short while and try hosting again."
-msgstr ""
+msgstr "Compruebe su conexión a Internet o espere un momento e intente alojar la partida de nuevo."
 
 msgid "Your game will only be accessible via direct connection (or local LAN)."
-msgstr ""
+msgstr "Su partida solo será accesible mediante conexión directa (o LAN local)."
 
 msgid "Multiplayer lobby support unavailable. Please update your client."
-msgstr ""
+msgstr "Compatibilidad con el vestíbulo multijugador no disponible. Actualice su cliente."
 
 msgid "Game not listed in the lobby:"
-msgstr ""
+msgstr "La partida no figura en el vestíbulo:"
 
 msgid "Failed to create game listing. Check WZ logs."
-msgstr ""
+msgstr "No se pudo crear el listado de la partida. Revise los registros de WZ."
 
 msgid "The replay file format is newer than this version of Warzone 2100 can support."
 msgstr "El formato de archivo de repetición es más reciente de lo que esta versión de Warzone 2100 puede soportar."
@@ -3103,16 +3103,16 @@ msgid "Tab Scroll right"
 msgstr "Tab Desplazamiento Derecha"
 
 msgid "Please enter the text below"
-msgstr ""
+msgstr "Introduzca el texto que aparece a continuación"
 
 msgid "Enter the text"
-msgstr ""
+msgstr "Introduzca el texto"
 
 msgid "Please drag the slider to verify"
-msgstr ""
+msgstr "Arrastre el control deslizante para verificar"
 
 msgid "Please drag the tile to verify"
-msgstr ""
+msgstr "Arrastre la pieza para verificar"
 
 msgid ".50-calibre heavy machinegun"
 msgstr "ametralladora pesada calibre .50"
@@ -3298,7 +3298,7 @@ msgid "All rail guns upgraded automatically"
 msgstr "Todos los Cañones de Raíl actualizados automáticamente"
 
 msgid "All Ripple Rockets upgraded automatically"
-msgstr ""
+msgstr "Todos los Cohetes de Onda se mejoran automáticamente"
 
 msgid "All sensors upgraded automatically"
 msgstr "Todos los sensores actualizados automáticamente"
@@ -3447,7 +3447,7 @@ msgid "Armor-Piercing Fin-Stabilized Discarding Sabot"
 msgstr "Proyectil Penetrante Estabilizado con casquillo desechable Sabot"
 
 msgid "Armored bunker with Assault Gun"
-msgstr ""
+msgstr "Búnker blindado con Cañón de Asalto"
 
 msgid "Armored bunker with Flamer"
 msgstr "Búnker blindado con Incendiario"
@@ -4832,22 +4832,22 @@ msgid "Hero and Special rank units are protected"
 msgstr ""
 
 msgid "HESC Mortar Shells Mk2"
-msgstr ""
+msgstr "Munición HESC Mortero Mk2"
 
 msgid "HESC Mortar Shells Mk3"
-msgstr ""
+msgstr "Munición HESC Mortero Mk3"
 
 msgid "HESC Mortar Shells"
-msgstr ""
+msgstr "Munición HESC Mortero"
 
 msgid "HESCHC Mortar Shells Mk2"
-msgstr ""
+msgstr "Munición HESCHC Mortero Mk2"
 
 msgid "HESCHC Mortar Shells Mk3"
-msgstr ""
+msgstr "Munición HESCHC Mortero Mk3"
 
 msgid "HESCHC Mortar Shells"
-msgstr ""
+msgstr "Munición HESCHC Mortero"
 
 msgid "HESH Rocket Warhead Mk2"
 msgstr "Ojiva HESH Cohete Mk2"
@@ -4898,10 +4898,10 @@ msgid "High explosive shaped charge missile"
 msgstr "Misiles de carga altamente explosiva"
 
 msgid "High Explosive Soft Casing High Capacity Shells"
-msgstr ""
+msgstr "Proyectiles de alto explosivo con envoltura blanda y gran capacidad"
 
 msgid "High Explosive Soft Casing Shells"
-msgstr ""
+msgstr "Proyectiles de alto explosivo con envoltura blanda"
 
 msgid "High Intensity Thermal Armor Mk2"
 msgstr "Armadura Termal de Alta Intensidad Mk2"
@@ -5198,7 +5198,7 @@ msgid "Increases Rail Gun ROF"
 msgstr "Mejora CDT Cañón de Raíl"
 
 msgid "Increases Ripple Rocket ROF"
-msgstr ""
+msgstr "Aumenta la cadencia de disparo de los Cohetes de Onda"
 
 msgid "Increases Rocket accuracy"
 msgstr "Mejora precisión de Cohete"
@@ -5646,10 +5646,10 @@ msgid "Mortar Damage"
 msgstr "Daño del mortero"
 
 msgid "Mortar Fast Loader Mk2"
-msgstr ""
+msgstr "Recarga Rápida de Mortero Mk2"
 
 msgid "Mortar Fast Loader Mk3"
-msgstr ""
+msgstr "Recarga Rápida de Mortero Mk3"
 
 msgid "Mortar Fast Loader"
 msgstr "Recarga Rápida de Mortero"
@@ -6742,7 +6742,7 @@ msgid "Target Acquisition Artillery Shells"
 msgstr "Adquisición de Objetivos de Munición de Artillería"
 
 msgid "Target Acquisition Mortar Shells Mk2"
-msgstr ""
+msgstr "Munición de Mortero de Adquisición de Objetivos Mk2"
 
 msgid "Target Acquisition Mortar Shells"
 msgstr "Adquisición de Objetivos de Munición de Mortero"
@@ -7486,13 +7486,13 @@ msgid "Connect directly to IP/hostname as a spectator"
 msgstr "Conectarse como espectador a IP/nombre de máquina directamente"
 
 msgid "Connect to lobby game"
-msgstr ""
+msgstr "Conectarse a la partida del vestíbulo"
 
 msgid "lobbyGameId"
-msgstr ""
+msgstr "lobbyGameId"
 
 msgid "Connect to lobby game as a spectator"
-msgstr ""
+msgstr "Conectarse a la partida del vestíbulo como espectador"
 
 msgid "Go directly to host screen"
 msgstr "Ir directamente a pantalla de anfitrión"
@@ -10590,7 +10590,7 @@ msgid "Error:"
 msgstr "Error:"
 
 msgid "Message from Lobby:"
-msgstr ""
+msgstr "Mensaje del vestíbulo:"
 
 msgid "Join Attempt Rejected"
 msgstr "Intento de unión rechazado"
@@ -10617,22 +10617,22 @@ msgid "Connection Error"
 msgstr "Error de conexión"
 
 msgid "Gathering connection details"
-msgstr ""
+msgstr "Recopilando detalles de conexión"
 
 msgid "Could Not Connect"
-msgstr ""
+msgstr "No se pudo conectar"
 
 msgid "Timeout"
-msgstr ""
+msgstr "Tiempo agotado"
 
 msgid "Error"
-msgstr ""
+msgstr "Error"
 
 msgid "The host has requested additional verification"
-msgstr ""
+msgstr "El anfitrión ha solicitado una verificación adicional"
 
 msgid "No supported connection details"
-msgstr ""
+msgstr "No hay detalles de conexión compatibles"
 
 msgid "No connections available"
 msgstr "No hay conexiones disponibles"
@@ -10641,10 +10641,10 @@ msgid "Synchronizing data with host ..."
 msgstr "Sincronizando datos con el anfitrión ..."
 
 msgid "Waiting for lobby error resolution"
-msgstr ""
+msgstr "Esperando la resolución del error del vestíbulo"
 
 msgid "Waiting for join info"
-msgstr ""
+msgstr "Esperando información de unión"
 
 msgid "Waiting for correct join password"
 msgstr "Esperando la contraseña correcta para unirse"
@@ -11069,34 +11069,34 @@ msgid "\"Classic\" campaign balance"
 msgstr "Balance de campaña \"Clásico\""
 
 msgid "Pumpkin"
-msgstr ""
+msgstr "Pumpkin"
 
 msgid "\"Pumpkin\" campaign balance"
-msgstr ""
+msgstr "Equilibrio de la campaña «Pumpkin»"
 
 msgid "About Balance Options"
-msgstr ""
+msgstr "Acerca de las opciones de equilibrio"
 
 msgid "Balance"
-msgstr ""
+msgstr "Equilibrio"
 
 msgid "Warzone 2100 offers multiple balance options for the Original Campaign, reflecting different experiences over its long history."
-msgstr ""
+msgstr "Warzone 2100 ofrece varias opciones de equilibrio para la campaña original, que reflejan las distintas experiencias a lo largo de su larga historia."
 
 msgid "The remastered campaign experience"
 msgstr "La experiencia de campaña remasterizada"
 
 msgid "Increases the viability of weaponry and designs on a per mission basis."
-msgstr ""
+msgstr "Aumenta la viabilidad de las armas y los diseños según la misión."
 
 msgid "Stats of game versions ~2.x - 3.x."
-msgstr ""
+msgstr "Estadísticas de las versiones ~2.x - 3.x del juego."
 
 msgid "Unintentionally affected by game patches over the years."
-msgstr ""
+msgstr "Afectado sin querer por los parches del juego a lo largo de los años."
 
 msgid "Matching game version 1.10, this is the closest representation of stats that the original developers (Pumpkin Studios) intended."
-msgstr ""
+msgstr "Coincide con la versión 1.10 del juego; es la representación más cercana de las estadísticas que pretendían los desarrolladores originales (Pumpkin Studios)."
 
 msgid "Remastered"
 msgstr "Remasterizado"
@@ -11243,7 +11243,7 @@ msgid "Reset Keys to: Defaults"
 msgstr "Restablecer valores predeterminados"
 
 msgid "Only useful if Enable IPv6 is On."
-msgstr ""
+msgstr "Solo es útil si «Activar IPv6» está activado."
 
 #, c-format
 msgid "%u minutes"
@@ -11267,25 +11267,25 @@ msgid "Default AI"
 msgstr "IA predeterminada"
 
 msgid "Lobby Options"
-msgstr ""
+msgstr "Opciones del vestíbulo"
 
 msgid "Enable IPv6"
-msgstr ""
+msgstr "Activar IPv6"
 
 msgid "Whether to list and try connecting via IPv6 (if available)."
-msgstr ""
+msgstr "Define si se listan partidas y se intenta conectar mediante IPv6 (si está disponible)."
 
 msgid "Disable connecting via IPv6, and listing IPv6-only games. Only recommended if your system has issues with IPv6 connectivity."
-msgstr ""
+msgstr "Desactiva la conexión mediante IPv6 y el listado de partidas solo IPv6. Se recomienda únicamente si su sistema tiene problemas de conectividad IPv6."
 
 msgid "Enable IPv6. If your system supports it, this is the recommended option."
-msgstr ""
+msgstr "Activa IPv6. Si su sistema lo admite, es la opción recomendada."
 
 msgid "Prefer IPv6 over IPv4"
-msgstr ""
+msgstr "Preferir IPv6 sobre IPv4"
 
 msgid "Prefer connecting via IPv6 over IPv4 when a game is available via both."
-msgstr ""
+msgstr "Prefiere conectarse mediante IPv6 en lugar de IPv4 cuando una partida está disponible por ambos."
 
 msgid "Hosting Options"
 msgstr "Opciones de Host"
@@ -11375,10 +11375,10 @@ msgid "Draw Shadows"
 msgstr "Mostrar sombras"
 
 msgid "Terrain Shadows"
-msgstr ""
+msgstr "Sombras del terreno"
 
 msgid "Whether terrain casts shadows."
-msgstr ""
+msgstr "Define si el terreno proyecta sombras."
 
 msgid "Shadow Resolution"
 msgstr "Resolución de Sombra"
@@ -11661,15 +11661,15 @@ msgid "Waiting Room"
 msgstr "Sala de espera"
 
 msgid "Reset Lobby Address to Default"
-msgstr ""
+msgstr "Restablecer la dirección del vestíbulo a la predeterminada"
 
 #, c-format
 msgid "Host Name: %s"
-msgstr ""
+msgstr "Nombre del anfitrión: %s"
 
 #, c-format
 msgid "ID: %s"
-msgstr ""
+msgstr "ID: %s"
 
 msgid "FFA"
 msgstr "TCT"
@@ -11705,35 +11705,35 @@ msgid "Spectate Game"
 msgstr "Observar partida"
 
 msgid "Join as Player"
-msgstr ""
+msgstr "Unirse como jugador"
 
 msgid "Join as Spectator"
-msgstr ""
+msgstr "Unirse como espectador"
 
 #, c-format
 msgid "Last IP: %s"
-msgstr ""
+msgstr "Última IP: %s"
 
 msgid "Clear Last IP"
-msgstr ""
+msgstr "Borrar última IP"
 
 msgid "GameID or IP:port"
-msgstr ""
+msgstr "ID de partida o IP:port"
 
 msgid "Join"
-msgstr ""
+msgstr "Unirse"
 
 msgid "There appears to be a game update available!"
 msgstr "¡Parece haber una actualización del juego disponible!"
 
 msgid "Error dispatching request"
-msgstr ""
+msgstr "Error al enviar la solicitud"
 
 msgid "Failed to connect to lobby server"
 msgstr "¡No se pudo conectar al vestíbulo!"
 
 msgid "This game is IPv6-only, and you have the \"Enable IPv6\" option disabled in Options > Defaults."
-msgstr ""
+msgstr "Esta partida es solo IPv6 y tiene desactivada la opción «Activar IPv6» en Opciones > Predeterminados."
 
 msgid "Your version of Warzone is incompatible with this game."
 msgstr "Tu versión de Warzone es incompatible con esta partida."
@@ -11784,103 +11784,103 @@ msgid "Hide Modded Games"
 msgstr "Ocultar partidas modificadas"
 
 msgid "Hide IPv6-Only"
-msgstr ""
+msgstr "Ocultar partidas solo IPv6"
 
 msgid "Host Lobby Options"
-msgstr ""
+msgstr "Opciones de vestíbulo del anfitrión"
 
 msgid "Game must be listed in lobby to support this option."
-msgstr ""
+msgstr "La partida debe figurar en el vestíbulo para admitir esta opción."
 
 msgid "This option is not supported by the current lobby."
-msgstr ""
+msgstr "El vestíbulo actual no admite esta opción."
 
 msgid "Awaiting lobby information..."
-msgstr ""
+msgstr "Esperando información del vestíbulo..."
 
 msgid "Slot Options"
-msgstr ""
+msgstr "Opciones de casilla"
 
 msgid "Spectator Join"
-msgstr ""
+msgstr "Unión de espectadores"
 
 msgid "Locked"
-msgstr ""
+msgstr "Bloqueado"
 
 msgid "Allow Change"
-msgstr ""
+msgstr "Permitir cambios"
 
 msgid "Position"
-msgstr ""
+msgstr "Posición"
 
 msgid "Game Options"
-msgstr ""
+msgstr "Opciones de la partida"
 
 msgid "Lobby Join Options"
-msgstr ""
+msgstr "Opciones de unión al vestíbulo"
 
 msgid "Bot Protection"
-msgstr ""
+msgstr "Protección contra bots"
 
 msgid "Whether automated bots or tools can join or gather host connection info (including your IP address). If you are encountering undesirable joins, spammers, or other abuse, you may wish to enable this option."
-msgstr ""
+msgstr "Define si bots o herramientas automatizadas pueden unirse u obtener la información de conexión del anfitrión (incluida su dirección IP). Si sufre uniones no deseadas, spammers u otros abusos, puede que le interese activar esta opción."
 
 msgid "Block Known Bots"
-msgstr ""
+msgstr "Bloquear bots conocidos"
 
 msgid "Block known bots or automated tools."
-msgstr ""
+msgstr "Bloquea bots conocidos o herramientas automatizadas."
 
 msgid "Proxy / VPN Connections"
-msgstr ""
+msgstr "Conexiones de proxy / VPN"
 
 msgid "Proxies / VPNs hide the true source of connections. May be used by players trying to evade bans or hide their identity."
-msgstr ""
+msgstr "Los proxies / VPN ocultan el verdadero origen de las conexiones. Pueden usarlos jugadores que intentan eludir bloqueos u ocultar su identidad."
 
 msgid "Block suspicious connections from proxies / VPNs."
-msgstr ""
+msgstr "Bloquea las conexiones sospechosas de proxies / VPN."
 
 msgid "(Recommended)"
-msgstr ""
+msgstr "(Recomendado)"
 
 msgid "Block All"
-msgstr ""
+msgstr "Bloquear todo"
 
 msgid "Block all connections from proxies / VPNs."
-msgstr ""
+msgstr "Bloquea todas las conexiones de proxies / VPN."
 
 msgid "Block Suspicious"
-msgstr ""
+msgstr "Bloquear sospechosos"
 
 msgid "Hosting Provider IPs"
-msgstr ""
+msgstr "IP de proveedores de alojamiento"
 
 msgid "Server hosting providers. May be used by automated tools, port scanners, or players trying to evade bans."
-msgstr ""
+msgstr "Proveedores de alojamiento de servidores. Pueden usarlos herramientas automatizadas, escáneres de puertos o jugadores que intentan eludir bloqueos."
 
 msgid "Block all connections from hosting provider IPs."
-msgstr ""
+msgstr "Bloquea todas las conexiones de IP de proveedores de alojamiento."
 
 msgid "Block suspicious connections from hosting provider IPs."
-msgstr ""
+msgstr "Bloquea las conexiones sospechosas de IP de proveedores de alojamiento."
 
 msgid "Lobby Join Bypass"
-msgstr ""
+msgstr "Omitir vestíbulo"
 
 msgid "Allow clients to bypass lobby join via direct port:ip connection. (May enable trolls to bypass lobby anti-abuse protections.)"
-msgstr ""
+msgstr "Permite que los clientes eviten el vestíbulo mediante una conexión directa port:ip. (Puede permitir que los trolls omitan las protecciones contra abusos del vestíbulo.)"
 
 msgid "Allow any IP to direct join. Bypasses lobby anti-abuse protections."
-msgstr ""
+msgstr "Permite que cualquier IP se una directamente. Omite las protecciones contra abusos del vestíbulo."
 
 msgid "(Not Recommended)"
-msgstr ""
+msgstr "(No recomendado)"
 
 msgid "Do not allow direct joins. Require joining through the lobby."
-msgstr ""
+msgstr "No permite uniones directas. Hay que unirse a través del vestíbulo."
 
 msgid "Allow local / LAN IPs to direct join. Require others to join through the lobby."
-msgstr ""
+msgstr "Permite que las IP locales / LAN se unan directamente. Los demás deben unirse a través del vestíbulo."
 
 msgid "Joined:"
 msgstr "Unido:"

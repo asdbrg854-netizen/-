@@ -1776,7 +1776,7 @@ msgid "Locate and rescue your units from the shot down transporter"
 msgstr "격추된 transporter에서 유닛들을 찾아서 구출"
 
 msgid "Destroy all enemy bases"
-msgstr ""
+msgstr "모든 적 기지를 파괴하세요"
 
 msgid "Rescue the civilians from The Collective before too many are captured"
 msgstr "많은 사람들이 붙잡히기 전에 Collective에게서 시민들을 구출하세요."
@@ -2949,26 +2949,26 @@ msgid "System locale"
 msgstr "사용자 시스템 언어"
 
 msgid "This host has disallowed joins from certain hosting providers, VPNs, and/or proxies."
-msgstr ""
+msgstr "이 호스트는 특정 호스팅 업체, VPN 및/또는 프록시의 참가를 허용하지 않습니다."
 
 msgid "Please try another room or disable any proxies / VPNs and try again."
-msgstr ""
+msgstr "다른 방을 시도하거나 프록시 / VPN을 끄고 다시 시도하세요."
 
 msgid "Game not found in lobby."
-msgstr ""
+msgstr "로비에서 게임을 찾을 수 없습니다."
 
 msgid "The game may have already started, or the host may have disbanded the game lobby."
 msgstr ""
 
 msgid "Error hosting game in lobby server"
-msgstr ""
+msgstr "로비 서버에서 게임을 호스팅하는 중 오류가 발생했습니다"
 
 #, c-format
 msgid "Make sure port %d can receive incoming connections."
-msgstr ""
+msgstr "포트 %d에서 들어오는 연결을 받을 수 있는지 확인하세요."
 
 msgid "If you're using a router, configure it to enable UPnP/NAT-PMP/PCP or to forward the port to your system."
-msgstr ""
+msgstr "라우터를 사용하는 경우 UPnP/NAT-PMP/PCP를 활성화하거나 포트를 시스템으로 포워딩하도록 설정하세요."
 
 msgid "Failed to create port mapping"
 msgstr ""
@@ -2996,31 +2996,31 @@ msgid "Client failed to ack player index swap"
 msgstr ""
 
 msgid "Game is listed in the lobby"
-msgstr ""
+msgstr "게임이 로비에 등록되었습니다"
 
 msgid "Lobby GameId"
-msgstr ""
+msgstr "로비 게임 ID"
 
 msgid "Game not listed in the lobby."
-msgstr ""
+msgstr "게임이 로비에 등록되어 있지 않습니다."
 
 msgid "Error connecting to the lobby server."
-msgstr ""
+msgstr "로비 서버에 연결하는 중 오류가 발생했습니다."
 
 msgid "Please check your internet connection, or wait a short while and try hosting again."
-msgstr ""
+msgstr "인터넷 연결을 확인하거나 잠시 기다린 후 다시 호스팅해 보세요."
 
 msgid "Your game will only be accessible via direct connection (or local LAN)."
-msgstr ""
+msgstr "게임은 직접 연결(또는 로컬 LAN)으로만 접속할 수 있습니다."
 
 msgid "Multiplayer lobby support unavailable. Please update your client."
-msgstr ""
+msgstr "멀티플레이어 로비를 지원하지 않습니다. 클라이언트를 업데이트하세요."
 
 msgid "Game not listed in the lobby:"
-msgstr ""
+msgstr "게임이 로비에 등록되어 있지 않습니다:"
 
 msgid "Failed to create game listing. Check WZ logs."
-msgstr ""
+msgstr "게임 목록을 만들지 못했습니다. WZ 로그를 확인하세요."
 
 msgid "The replay file format is newer than this version of Warzone 2100 can support."
 msgstr ""
@@ -3103,16 +3103,16 @@ msgid "Tab Scroll right"
 msgstr "오른쪽으로 탭 스크롤"
 
 msgid "Please enter the text below"
-msgstr ""
+msgstr "아래 텍스트를 입력하세요"
 
 msgid "Enter the text"
-msgstr ""
+msgstr "텍스트를 입력하세요"
 
 msgid "Please drag the slider to verify"
-msgstr ""
+msgstr "확인을 위해 슬라이더를 드래그하세요"
 
 msgid "Please drag the tile to verify"
-msgstr ""
+msgstr "확인을 위해 타일을 드래그하세요"
 
 msgid ".50-calibre heavy machinegun"
 msgstr ".50-칼리버 중기관총"
@@ -3298,7 +3298,7 @@ msgid "All rail guns upgraded automatically"
 msgstr "모든 레일건이 자동 업그레이드됩니다"
 
 msgid "All Ripple Rockets upgraded automatically"
-msgstr ""
+msgstr "모든 리플 로켓이 자동으로 업그레이드됩니다"
 
 msgid "All sensors upgraded automatically"
 msgstr "모든 센서가 자동 업그레이드됩니다"
@@ -3447,7 +3447,7 @@ msgid "Armor-Piercing Fin-Stabilized Discarding Sabot"
 msgstr "날개안정분리철갑탄"
 
 msgid "Armored bunker with Assault Gun"
-msgstr ""
+msgstr "돌격포를 장착한 장갑 벙커"
 
 msgid "Armored bunker with Flamer"
 msgstr "화염방사기를 장착한 장갑벙커"
@@ -4826,22 +4826,22 @@ msgid "Hero and Special rank units are protected"
 msgstr ""
 
 msgid "HESC Mortar Shells Mk2"
-msgstr ""
+msgstr "HESC 박격포 포탄 Mk 2"
 
 msgid "HESC Mortar Shells Mk3"
-msgstr ""
+msgstr "HESC 박격포 포탄 Mk 3"
 
 msgid "HESC Mortar Shells"
-msgstr ""
+msgstr "HESC 박격포 포탄"
 
 msgid "HESCHC Mortar Shells Mk2"
-msgstr ""
+msgstr "HESCHC 박격포 포탄 Mk 2"
 
 msgid "HESCHC Mortar Shells Mk3"
-msgstr ""
+msgstr "HESCHC 박격포 포탄 Mk 3"
 
 msgid "HESCHC Mortar Shells"
-msgstr ""
+msgstr "HESCHC 박격포 포탄"
 
 msgid "HESH Rocket Warhead Mk2"
 msgstr "점착유탄 로케트 탄두 Mk 2"
@@ -4892,10 +4892,10 @@ msgid "High explosive shaped charge missile"
 msgstr "고성능 성형 폭탄미사일"
 
 msgid "High Explosive Soft Casing High Capacity Shells"
-msgstr ""
+msgstr "연성 탄피 고폭 대용량 포탄"
 
 msgid "High Explosive Soft Casing Shells"
-msgstr ""
+msgstr "연성 탄피 고폭 포탄"
 
 msgid "High Intensity Thermal Armor Mk2"
 msgstr "고강도 내열성 갑옷 Mk 2"
@@ -5192,7 +5192,7 @@ msgid "Increases Rail Gun ROF"
 msgstr "레일건의 공격범위를 넓힙니다"
 
 msgid "Increases Ripple Rocket ROF"
-msgstr ""
+msgstr "리플 로켓의 발사 속도를 높입니다"
 
 msgid "Increases Rocket accuracy"
 msgstr "로케트의 정확도를 증가합니다"
@@ -5640,10 +5640,10 @@ msgid "Mortar Damage"
 msgstr ""
 
 msgid "Mortar Fast Loader Mk2"
-msgstr ""
+msgstr "박격포 고속 장전기 Mk 2"
 
 msgid "Mortar Fast Loader Mk3"
-msgstr ""
+msgstr "박격포 고속 장전기 Mk 3"
 
 msgid "Mortar Fast Loader"
 msgstr "박격포 고속 장전기"
@@ -6736,7 +6736,7 @@ msgid "Target Acquisition Artillery Shells"
 msgstr "표적 포착 화포 포탄"
 
 msgid "Target Acquisition Mortar Shells Mk2"
-msgstr ""
+msgstr "목표 포착 박격포 포탄 Mk 2"
 
 msgid "Target Acquisition Mortar Shells"
 msgstr "표적 포착 박격포 포탄"
@@ -7480,13 +7480,13 @@ msgid "Connect directly to IP/hostname as a spectator"
 msgstr ""
 
 msgid "Connect to lobby game"
-msgstr ""
+msgstr "로비 게임에 연결"
 
 msgid "lobbyGameId"
-msgstr ""
+msgstr "lobbyGameId"
 
 msgid "Connect to lobby game as a spectator"
-msgstr ""
+msgstr "관전자로 로비 게임에 연결"
 
 msgid "Go directly to host screen"
 msgstr ""
@@ -10573,7 +10573,7 @@ msgid "Error:"
 msgstr ""
 
 msgid "Message from Lobby:"
-msgstr ""
+msgstr "로비의 메시지:"
 
 msgid "Join Attempt Rejected"
 msgstr ""
@@ -10600,22 +10600,22 @@ msgid "Connection Error"
 msgstr "연결 에러(Error)"
 
 msgid "Gathering connection details"
-msgstr ""
+msgstr "연결 정보를 수집하는 중"
 
 msgid "Could Not Connect"
-msgstr ""
+msgstr "연결할 수 없음"
 
 msgid "Timeout"
-msgstr ""
+msgstr "시간 초과"
 
 msgid "Error"
-msgstr ""
+msgstr "오류"
 
 msgid "The host has requested additional verification"
-msgstr ""
+msgstr "호스트가 추가 확인을 요청했습니다"
 
 msgid "No supported connection details"
-msgstr ""
+msgstr "지원되는 연결 정보 없음"
 
 msgid "No connections available"
 msgstr ""
@@ -10624,10 +10624,10 @@ msgid "Synchronizing data with host ..."
 msgstr ""
 
 msgid "Waiting for lobby error resolution"
-msgstr ""
+msgstr "로비 오류 해결을 기다리는 중"
 
 msgid "Waiting for join info"
-msgstr ""
+msgstr "참가 정보를 기다리는 중"
 
 msgid "Waiting for correct join password"
 msgstr ""
@@ -11050,34 +11050,34 @@ msgid "\"Classic\" campaign balance"
 msgstr ""
 
 msgid "Pumpkin"
-msgstr ""
+msgstr "Pumpkin"
 
 msgid "\"Pumpkin\" campaign balance"
-msgstr ""
+msgstr "“Pumpkin” 캠페인 밸런스"
 
 msgid "About Balance Options"
-msgstr ""
+msgstr "밸런스 옵션 정보"
 
 msgid "Balance"
-msgstr ""
+msgstr "밸런스"
 
 msgid "Warzone 2100 offers multiple balance options for the Original Campaign, reflecting different experiences over its long history."
-msgstr ""
+msgstr "Warzone 2100은 오랜 역사 속 다양한 경험을 반영하여 오리지널 캠페인에 여러 밸런스 옵션을 제공합니다."
 
 msgid "The remastered campaign experience"
 msgstr ""
 
 msgid "Increases the viability of weaponry and designs on a per mission basis."
-msgstr ""
+msgstr "임무별로 무기와 설계의 실용성을 높입니다."
 
 msgid "Stats of game versions ~2.x - 3.x."
-msgstr ""
+msgstr "게임 버전 ~2.x - 3.x의 수치입니다."
 
 msgid "Unintentionally affected by game patches over the years."
-msgstr ""
+msgstr "수년간 게임 패치의 영향을 의도치 않게 받았습니다."
 
 msgid "Matching game version 1.10, this is the closest representation of stats that the original developers (Pumpkin Studios) intended."
-msgstr ""
+msgstr "게임 버전 1.10과 일치하며, 원 개발사(Pumpkin Studios)가 의도한 수치에 가장 가까운 설정입니다."
 
 msgid "Remastered"
 msgstr ""
@@ -11224,7 +11224,7 @@ msgid "Reset Keys to: Defaults"
 msgstr ""
 
 msgid "Only useful if Enable IPv6 is On."
-msgstr ""
+msgstr "‘IPv6 사용’이 켜져 있을 때만 유용합니다."
 
 #, c-format
 msgid "%u minutes"
@@ -11248,25 +11248,25 @@ msgid "Default AI"
 msgstr ""
 
 msgid "Lobby Options"
-msgstr ""
+msgstr "로비 옵션"
 
 msgid "Enable IPv6"
-msgstr ""
+msgstr "IPv6 사용"
 
 msgid "Whether to list and try connecting via IPv6 (if available)."
-msgstr ""
+msgstr "IPv6(사용 가능한 경우)로 게임을 목록에 표시하고 연결을 시도할지 설정합니다."
 
 msgid "Disable connecting via IPv6, and listing IPv6-only games. Only recommended if your system has issues with IPv6 connectivity."
-msgstr ""
+msgstr "IPv6를 통한 연결과 IPv6 전용 게임 목록 표시를 끕니다. 시스템에 IPv6 연결 문제가 있는 경우에만 권장됩니다."
 
 msgid "Enable IPv6. If your system supports it, this is the recommended option."
-msgstr ""
+msgstr "IPv6를 사용합니다. 시스템이 지원한다면 권장되는 옵션입니다."
 
 msgid "Prefer IPv6 over IPv4"
-msgstr ""
+msgstr "IPv4보다 IPv6 우선"
 
 msgid "Prefer connecting via IPv6 over IPv4 when a game is available via both."
-msgstr ""
+msgstr "게임이 두 방식 모두로 접속 가능할 때 IPv4보다 IPv6로 연결하는 것을 우선합니다."
 
 msgid "Hosting Options"
 msgstr ""
@@ -11356,10 +11356,10 @@ msgid "Draw Shadows"
 msgstr ""
 
 msgid "Terrain Shadows"
-msgstr ""
+msgstr "지형 그림자"
 
 msgid "Whether terrain casts shadows."
-msgstr ""
+msgstr "지형이 그림자를 드리울지 설정합니다."
 
 msgid "Shadow Resolution"
 msgstr ""
@@ -11542,7 +11542,7 @@ msgid "Interface"
 msgstr ""
 
 msgid "Defaults"
-msgstr ""
+msgstr "기본값"
 
 msgid "Graphics"
 msgstr ""
@@ -11642,15 +11642,15 @@ msgid "Waiting Room"
 msgstr ""
 
 msgid "Reset Lobby Address to Default"
-msgstr ""
+msgstr "로비 주소를 기본값으로 재설정"
 
 #, c-format
 msgid "Host Name: %s"
-msgstr ""
+msgstr "호스트 이름: %s"
 
 #, c-format
 msgid "ID: %s"
-msgstr ""
+msgstr "ID: %s"
 
 msgid "FFA"
 msgstr ""
@@ -11686,35 +11686,35 @@ msgid "Spectate Game"
 msgstr ""
 
 msgid "Join as Player"
-msgstr ""
+msgstr "플레이어로 참가"
 
 msgid "Join as Spectator"
-msgstr ""
+msgstr "관전자로 참가"
 
 #, c-format
 msgid "Last IP: %s"
-msgstr ""
+msgstr "마지막 IP: %s"
 
 msgid "Clear Last IP"
-msgstr ""
+msgstr "마지막 IP 지우기"
 
 msgid "GameID or IP:port"
-msgstr ""
+msgstr "게임 ID 또는 IP:port"
 
 msgid "Join"
-msgstr ""
+msgstr "참가"
 
 msgid "There appears to be a game update available!"
 msgstr ""
 
 msgid "Error dispatching request"
-msgstr ""
+msgstr "요청을 전송하는 중 오류가 발생했습니다"
 
 msgid "Failed to connect to lobby server"
 msgstr ""
 
 msgid "This game is IPv6-only, and you have the \"Enable IPv6\" option disabled in Options > Defaults."
-msgstr ""
+msgstr "이 게임은 IPv6 전용이며, 옵션 > 기본값에서 ‘IPv6 사용’ 옵션이 꺼져 있습니다."
 
 msgid "Your version of Warzone is incompatible with this game."
 msgstr ""
@@ -11765,103 +11765,103 @@ msgid "Hide Modded Games"
 msgstr ""
 
 msgid "Hide IPv6-Only"
-msgstr ""
+msgstr "IPv6 전용 숨기기"
 
 msgid "Host Lobby Options"
-msgstr ""
+msgstr "호스트 로비 옵션"
 
 msgid "Game must be listed in lobby to support this option."
-msgstr ""
+msgstr "이 옵션을 사용하려면 게임이 로비에 등록되어 있어야 합니다."
 
 msgid "This option is not supported by the current lobby."
-msgstr ""
+msgstr "현재 로비에서는 이 옵션을 지원하지 않습니다."
 
 msgid "Awaiting lobby information..."
-msgstr ""
+msgstr "로비 정보를 기다리는 중..."
 
 msgid "Slot Options"
-msgstr ""
+msgstr "슬롯 옵션"
 
 msgid "Spectator Join"
-msgstr ""
+msgstr "관전자 참가"
 
 msgid "Locked"
-msgstr ""
+msgstr "잠김"
 
 msgid "Allow Change"
-msgstr ""
+msgstr "변경 허용"
 
 msgid "Position"
-msgstr ""
+msgstr "위치"
 
 msgid "Game Options"
-msgstr ""
+msgstr "게임 옵션"
 
 msgid "Lobby Join Options"
-msgstr ""
+msgstr "로비 참가 옵션"
 
 msgid "Bot Protection"
-msgstr ""
+msgstr "봇 방지"
 
 msgid "Whether automated bots or tools can join or gather host connection info (including your IP address). If you are encountering undesirable joins, spammers, or other abuse, you may wish to enable this option."
-msgstr ""
+msgstr "자동화된 봇이나 도구가 참가하거나 호스트 연결 정보(IP 주소 포함)를 수집할 수 있는지 설정합니다. 원치 않는 참가, 스팸 또는 기타 악용을 겪고 있다면 이 옵션을 켜는 것이 좋습니다."
 
 msgid "Block Known Bots"
-msgstr ""
+msgstr "알려진 봇 차단"
 
 msgid "Block known bots or automated tools."
-msgstr ""
+msgstr "알려진 봇이나 자동화 도구를 차단합니다."
 
 msgid "Proxy / VPN Connections"
-msgstr ""
+msgstr "프록시 / VPN 연결"
 
 msgid "Proxies / VPNs hide the true source of connections. May be used by players trying to evade bans or hide their identity."
-msgstr ""
+msgstr "프록시 / VPN은 연결의 실제 출처를 숨깁니다. 차단을 피하거나 신원을 숨기려는 플레이어가 사용할 수 있습니다."
 
 msgid "Block suspicious connections from proxies / VPNs."
-msgstr ""
+msgstr "프록시 / VPN의 의심스러운 연결을 차단합니다."
 
 msgid "(Recommended)"
-msgstr ""
+msgstr "(권장)"
 
 msgid "Block All"
-msgstr ""
+msgstr "모두 차단"
 
 msgid "Block all connections from proxies / VPNs."
-msgstr ""
+msgstr "프록시 / VPN의 모든 연결을 차단합니다."
 
 msgid "Block Suspicious"
-msgstr ""
+msgstr "의심스러운 연결 차단"
 
 msgid "Hosting Provider IPs"
-msgstr ""
+msgstr "호스팅 업체 IP"
 
 msgid "Server hosting providers. May be used by automated tools, port scanners, or players trying to evade bans."
-msgstr ""
+msgstr "서버 호스팅 업체입니다. 자동화 도구, 포트 스캐너 또는 차단을 피하려는 플레이어가 사용할 수 있습니다."
 
 msgid "Block all connections from hosting provider IPs."
-msgstr ""
+msgstr "호스팅 업체 IP의 모든 연결을 차단합니다."
 
 msgid "Block suspicious connections from hosting provider IPs."
-msgstr ""
+msgstr "호스팅 업체 IP의 의심스러운 연결을 차단합니다."
 
 msgid "Lobby Join Bypass"
-msgstr ""
+msgstr "로비 우회 참가"
 
 msgid "Allow clients to bypass lobby join via direct port:ip connection. (May enable trolls to bypass lobby anti-abuse protections.)"
-msgstr ""
+msgstr "클라이언트가 port:ip 직접 연결로 로비를 거치지 않고 참가할 수 있게 합니다. (악의적인 사용자가 로비의 악용 방지 보호를 우회할 수 있습니다.)"
 
 msgid "Allow any IP to direct join. Bypasses lobby anti-abuse protections."
-msgstr ""
+msgstr "모든 IP의 직접 참가를 허용합니다. 로비의 악용 방지 보호를 우회합니다."
 
 msgid "(Not Recommended)"
-msgstr ""
+msgstr "(권장하지 않음)"
 
 msgid "Do not allow direct joins. Require joining through the lobby."
-msgstr ""
+msgstr "직접 참가를 허용하지 않습니다. 로비를 통해서만 참가할 수 있습니다."
 
 msgid "Allow local / LAN IPs to direct join. Require others to join through the lobby."
-msgstr ""
+msgstr "로컬 / LAN IP의 직접 참가를 허용합니다. 다른 사람은 로비를 통해 참가해야 합니다."
 
 msgid "Joined:"
 msgstr "참여함:"

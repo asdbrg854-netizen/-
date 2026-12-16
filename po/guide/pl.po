@@ -123,7 +123,7 @@ msgid "Whether it's completing new research, building defenses, or recycling & r
 msgstr "Bez względu na to, czy ukończysz nowe badanie, wybudujesz budynki obronne czy będziesz przerabiać jednostki z nowymi broniami i technologią... nie pozwól na marnowanie czasu."
 
 msgid "(If you have the Timer Power Bonus tweak enabled - which is the default - you don't need to wait out the timer to grant power. You'll automatically be granted the power you would have gained if you'd let the timer run. But the rest of the uses still apply!)"
-msgstr ""
+msgstr "(Jeśli masz włączoną poprawkę „Premia energii za licznik” — domyślnie jest włączona — nie musisz czekać na koniec licznika, aby otrzymać energię. Automatycznie otrzymasz energię, którą zdobyłbyś, gdybyś pozwolił liczniku dobiec końca. Pozostałe zastosowania nadal obowiązują!)"
 
 msgid "Power"
 msgstr "Energia"
@@ -141,898 +141,898 @@ msgid "Researching Technology"
 msgstr "Technologia badania"
 
 msgid "Researching technologies is accomplished using Research Facilities."
-msgstr ""
+msgstr "Badania technologii prowadzi się w stacjach badawczych."
 
 msgid "When a Research Facility is selected, all available options are displayed on the left side of the screen."
-msgstr ""
+msgstr "Po wybraniu stacji badawczej wszystkie dostępne opcje są wyświetlane po lewej stronie ekranu."
 
 msgid "Each research project requires a certain amount of power and time to complete. The power investment is non-refundable."
-msgstr ""
+msgstr "Każdy projekt badawczy wymaga określonej ilości energii i czasu. Zainwestowana energia nie podlega zwrotowi."
 
 msgid "But research progress is never lost, even if the Research Facility is destroyed - the project only needs to be re-assigned to another facility."
-msgstr ""
+msgstr "Postęp badań nigdy jednak nie przepada, nawet jeśli stacja badawcza zostanie zniszczona — wystarczy przydzielić projekt do innej stacji."
 
 msgid "Completing research of a new technology may:"
-msgstr ""
+msgstr "Ukończenie badań nowej technologii może:"
 
 msgid "- Make available new weapons, structures, unit bodies, propulsion, etc"
-msgstr ""
+msgstr "- Udostępnić nową broń, budowle, kadłuby jednostek, napędy itp."
 
 msgid "- Upgrade the effectiveness of existing weapons, structures, unit bodies, etc"
-msgstr ""
+msgstr "- Zwiększyć skuteczność istniejącej broni, budowli, kadłubów jednostek itp."
 
 msgid "- Enable the research of additional technologies"
-msgstr ""
+msgstr "- Umożliwić badanie kolejnych technologii"
 
 msgid "General"
-msgstr ""
+msgstr "Ogólne"
 
 msgid "In Warzone 2100, you command the forces of \"The Project\" in a battle to rebuild the world, after mankind has been nearly destroyed by nuclear missiles."
-msgstr ""
+msgstr "W Warzone 2100 dowodzisz siłami „Projektu” w bitwie o odbudowę świata po tym, jak ludzkość niemal wyniszczyły rakiety nuklearne."
 
 msgid "This guide will help walk you through key facets of the game."
-msgstr ""
+msgstr "Ten przewodnik przeprowadzi Cię przez kluczowe elementy gry."
 
 msgid "(If you are playing the campaign, new guide topics may be unlocked as you progress through the game.)"
-msgstr ""
+msgstr "(Jeśli grasz w kampanię, nowe tematy przewodnika mogą odblokowywać się w miarę postępów w grze.)"
 
 msgid "Building Structures"
-msgstr ""
+msgstr "Budowanie budowli"
 
 msgid "Click the \"Build\" button on the Command Panel."
-msgstr ""
+msgstr "Kliknij przycisk „Buduj” na panelu poleceń."
 
 msgid "This will open the Structures menu on the left side of screen, with a button for each structure you can build."
-msgstr ""
+msgstr "Otworzy to menu budowli po lewej stronie ekranu, z przyciskiem dla każdej budowli, którą możesz wznieść."
 
 msgid "Select the desired structure button. A silhouette will appear in the game world - this is where your structure will be placed once you confirm."
-msgstr ""
+msgstr "Wybierz przycisk żądanej budowli. W świecie gry pojawi się sylwetka — tam zostanie umieszczona budowla po zatwierdzeniu."
 
 msgid "Move the silhouette by moving the input device."
-msgstr ""
+msgstr "Przesuwaj sylwetkę, poruszając urządzeniem wejściowym."
 
 msgid "- If a structure is buildable in a location, the silhouette will be colored green when you hover over a location."
-msgstr ""
+msgstr "- Jeśli budowlę można wznieść w danym miejscu, sylwetka będzie zielona po najechaniu na to miejsce."
 
 msgid "- If a structure is not buildable in a location, the silhouette will be colored red."
-msgstr ""
+msgstr "- Jeśli budowli nie można wznieść w danym miejscu, sylwetka będzie czerwona."
 
 msgid "Once you've chosen a viable location, select to confirm the placement of the build site. A truck will move to the location and begin construction."
-msgstr ""
+msgstr "Po wybraniu odpowiedniego miejsca zatwierdź je. Ciężarówka uda się na miejsce i rozpocznie budowę."
 
 msgid "You can order additional trucks to help out (and build the structure faster) by selecting them and ordering them to target the structure under construction."
-msgstr ""
+msgstr "Możesz rozkazać dodatkowym ciężarówkom pomóc (i szybciej ukończyć budowlę), zaznaczając je i każąc im obrać za cel budowlę w trakcie wznoszenia."
 
 msgid "Tip: To build \"walls\" (once they are available), you can click and drag to draw a wall in a line."
-msgstr ""
+msgstr "Wskazówka: aby zbudować „mury” (gdy staną się dostępne), możesz kliknąć i przeciągnąć, by narysować mur w linii prostej."
 
 msgid "Cyborg Factory"
-msgstr ""
+msgstr "Fabryka cyborgów"
 
 msgid "A Cyborg Factory operates similarly to a standard Factory, but exclusively builds Cyborgs."
-msgstr ""
+msgstr "Fabryka cyborgów działa podobnie do zwykłej fabryki, ale produkuje wyłącznie cyborgi."
 
 msgid "Each Factory can build one Cyborg at a time, but you can queue multiple Cyborgs for production."
-msgstr ""
+msgstr "Każda fabryka może produkować jednego cyborga naraz, ale możesz ustawić w kolejce produkcji wielu cyborgów."
 
 msgid "When a Cyborg is produced, it receives the Cyborg Factory’s Unit Orders and proceeds to the factory's Rally Point."
-msgstr ""
+msgstr "Po wyprodukowaniu cyborg otrzymuje rozkazy jednostki fabryki cyborgów i udaje się do punktu zbiórki fabryki."
 
 msgid "Demolishing Structures"
-msgstr ""
+msgstr "Wyburzanie budowli"
 
 msgid "Demolishing a building is almost as simple as building one."
-msgstr ""
+msgstr "Wyburzenie budynku jest niemal tak proste jak jego wzniesienie."
 
 msgid "Select \"Demolish Structure\" in the Structures menu and click a building to demolish."
-msgstr ""
+msgstr "Wybierz „Wyburz budowlę” w menu budowli i kliknij budynek do wyburzenia."
 
 msgid "A unit will move to the building and destroy it."
-msgstr ""
+msgstr "Jednostka uda się do budynku i go zniszczy."
 
 msgid "Demolished structures return half the power used to build the structure."
-msgstr ""
+msgstr "Wyburzone budowle zwracają połowę energii zużytej na ich wzniesienie."
 
 msgid "Factory"
-msgstr ""
+msgstr "Fabryka"
 
 msgid "A Factory is used to build units. Each Factory can build one unit at a time, but you can queue multiple units for production."
-msgstr ""
+msgstr "Fabryka służy do produkcji jednostek. Każda fabryka może produkować jedną jednostkę naraz, ale możesz ustawić w kolejce produkcji wiele jednostek."
 
 msgid "When a unit is produced, it receives the Factory’s Unit Orders and proceeds to the Factory's Rally Point."
-msgstr ""
+msgstr "Po wyprodukowaniu jednostka otrzymuje rozkazy jednostki fabryki i udaje się do punktu zbiórki fabryki."
 
 msgid "Note: The base Factory is only able to produce units with Light bodies. Factory modules must be discovered and built to upgrade Factory production capabilities."
-msgstr ""
+msgstr "Uwaga: podstawowa fabryka może produkować tylko jednostki z lekkimi kadłubami. Aby ulepszyć możliwości produkcyjne fabryki, trzeba odkryć i zbudować moduły fabryki."
 
 msgid "Command Center"
-msgstr ""
+msgstr "Kwatera główna"
 
 msgid "The Command Center is the headquarters of your base."
-msgstr ""
+msgstr "Kwatera główna jest centrum dowodzenia Twojej bazy."
 
 msgid "It provides access to the mini-map / radar, and the ability to design units."
-msgstr ""
+msgstr "Daje dostęp do minimapy / radaru oraz możliwość projektowania jednostek."
 
 msgid "To build a Command Center, click the \"Build\" button on the command panel and select the Command Center structure."
-msgstr ""
+msgstr "Aby zbudować kwaterę główną, kliknij przycisk „Buduj” na panelu poleceń i wybierz budowlę kwatery głównej."
 
 msgid "Then, click where you want your builders to construct it."
-msgstr ""
+msgstr "Następnie kliknij miejsce, w którym budowniczowie mają ją wznieść."
 
 msgid "Structure Modules"
-msgstr ""
+msgstr "Moduły budowli"
 
 msgid "Power Generators, Factories, and Research Facilities can be upgraded with their respective structure modules."
-msgstr ""
+msgstr "Generatory, fabryki i stacje badawcze można ulepszać za pomocą odpowiednich modułów budowli."
 
 msgid "Once researched, you can access these modules from the Build menu to apply them to the structures in question."
-msgstr ""
+msgstr "Po zbadaniu moduły te są dostępne w menu budowy i można je nałożyć na odpowiednie budowle."
 
 msgid "Alternatively, you can select a Truck or a Combat Engineer and click on the structure in order to begin its construction."
-msgstr ""
+msgstr "Możesz też zaznaczyć ciężarówkę lub inżyniera bojowego i kliknąć budowlę, aby rozpocząć budowę modułu."
 
 msgid "Note: While one of these structures is being upgraded, it will temporarily be unavailable until the upgrade is complete."
-msgstr ""
+msgstr "Uwaga: gdy jedna z tych budowli jest ulepszana, tymczasowo jest niedostępna do czasu zakończenia ulepszenia."
 
 msgid "Upgrade Effects:"
-msgstr ""
+msgstr "Efekty ulepszeń:"
 
 msgid "- Power Generator modules increase the rate of power generation"
-msgstr ""
+msgstr "- Moduły generatorów zwiększają tempo wytwarzania energii"
 
 msgid "- Factory modules allow the production of Medium and Heavy units, as well as decreasing the time it takes to produce units"
-msgstr ""
+msgstr "- Moduły fabryk umożliwiają produkcję jednostek średnich i ciężkich oraz skracają czas produkcji jednostek"
 
 msgid "- Research Facility modules decrease the time needed to complete assigned research projects"
-msgstr ""
+msgstr "- Moduły stacji badawczych skracają czas potrzebny na ukończenie przydzielonych projektów badawczych"
 
 msgid "Oil Derrick"
-msgstr ""
+msgstr "Platforma wydobywcza"
 
 msgid "An Oil Derrick can be built by selecting a Truck and targeting an available Oil Resource."
-msgstr ""
+msgstr "Platformę wydobywczą można zbudować, zaznaczając ciężarówkę i obierając za cel dostępne złoże ropy."
 
 msgid "The destruction of an Oil Derrick will temporarily prevent the construction of another at the same spot until the fire subsides."
-msgstr ""
+msgstr "Zniszczenie platformy wydobywczej tymczasowo uniemożliwi zbudowanie kolejnej w tym samym miejscu, dopóki ogień nie wygaśnie."
 
 msgid "To utilize an Oil Derrick and generate power requires a Power Generator."
-msgstr ""
+msgstr "Aby korzystać z platformy wydobywczej i wytwarzać energię, potrzebny jest generator."
 
 msgid "Power Generator"
-msgstr ""
+msgstr "Generator"
 
 msgid "Each Power Generator uses up to 4 Oil Derricks. So, for example, if you have 10 Oil Derricks you would need 3 Power Generators to utilize all of the oil derricks and generate maximum Power."
-msgstr ""
+msgstr "Każdy generator obsługuje do 4 platform wydobywczych. Na przykład przy 10 platformach potrzebujesz 3 generatorów, aby wykorzystać wszystkie platformy i uzyskać maksymalną energię."
 
 msgid "While oil derricks must be built on oil resources, Power Generators can be built anywhere on the map. But keep in mind: additional generators beyond one for every 4 derricks will provide no benefit."
-msgstr ""
+msgstr "Podczas gdy platformy wydobywcze trzeba budować na złożach ropy, generatory można budować w dowolnym miejscu mapy. Pamiętaj jednak: dodatkowe generatory ponad jeden na każde 4 platformy nie dadzą żadnych korzyści."
 
 msgid "Rally Point"
-msgstr ""
+msgstr "Punkt zbiórki"
 
 msgid "When a Factory has finished building a unit, the unit will spawn next to the Factory, and then proceed to the Factory's designated Rally Point."
-msgstr ""
+msgstr "Gdy fabryka skończy produkować jednostkę, ta pojawi się obok fabryki, a następnie uda się do wyznaczonego dla niej punktu zbiórki."
 
 msgid "By default, the Rally Point is placed next to the Factory. Clicking a Rally Point will allow you to move it."
-msgstr ""
+msgstr "Domyślnie punkt zbiórki znajduje się obok fabryki. Kliknięcie punktu zbiórki pozwala go przenieść."
 
 msgid "Note: Moving a Rally Point while a unit is moving to it will not affect the unit's path."
-msgstr ""
+msgstr "Uwaga: przeniesienie punktu zbiórki, gdy jednostka już do niego zmierza, nie wpłynie na jej trasę."
 
 msgid "Repair Facility"
-msgstr ""
+msgstr "Stacja naprawcza"
 
 msgid "Building a Repair Facility creates a fixed structure to which units can retreat to be repaired."
-msgstr ""
+msgstr "Zbudowanie stacji naprawczej tworzy stałą budowlę, do której jednostki mogą się wycofać na naprawę."
 
 msgid "Repair Facilities can repair units faster than mobile units with repair turrets."
-msgstr ""
+msgstr "Stacje naprawcze naprawiają jednostki szybciej niż ruchome jednostki z wieżyczkami naprawczymi."
 
 msgid "Research Facility"
-msgstr ""
+msgstr "Stacja badawcza"
 
 msgid "Research Facilities are required in order to research new technologies."
-msgstr ""
+msgstr "Stacje badawcze są niezbędne do badania nowych technologii."
 
 msgid "Each Research Facility can research one technology at a time."
-msgstr ""
+msgstr "Każda stacja badawcza może badać jedną technologię naraz."
 
 msgid "VTOL Factory"
-msgstr ""
+msgstr "Fabryka VTOL"
 
 msgid "A VTOL Factory is used to build units with VTOL propulsion (i.e. flying units)."
-msgstr ""
+msgstr "Fabryka VTOL służy do produkcji jednostek z napędem VTOL (czyli latających)."
 
 msgid "Each VTOL Factory can build one unit at a time, but you can queue multiple units for production."
-msgstr ""
+msgstr "Każda fabryka VTOL może produkować jedną jednostkę naraz, ale możesz ustawić w kolejce produkcji wiele jednostek."
 
 msgid "When a VTOL Factory is done building a unit, it will order it to fly and land near the factory's Rally Point."
-msgstr ""
+msgstr "Gdy fabryka VTOL skończy produkować jednostkę, rozkaże jej polecieć i wylądować w pobliżu punktu zbiórki fabryki."
 
 msgid "Structures"
-msgstr ""
+msgstr "Budowle"
 
 msgid "Building structures is absolutely vital in Warzone 2100 - from Factories which build units, to Research Facilities that research new technologies."
-msgstr ""
+msgstr "Wznoszenie budowli jest w Warzone 2100 absolutnie kluczowe — od fabryk produkujących jednostki po stacje badawcze badające nowe technologie."
 
 msgid "Building can be done with units with Trucks as turrets and/or Combat Engineers."
-msgstr ""
+msgstr "Budować mogą jednostki z ciężarówkami jako wieżyczkami i/lub inżynierowie bojowi."
 
 msgid "Attack Range"
-msgstr ""
+msgstr "Zasięg ataku"
 
 msgid "You can use the Unit Orders menu to configure unit \"Attack Range\"."
-msgstr ""
+msgstr "Za pomocą menu rozkazów jednostki możesz ustawić „Zasięg ataku” jednostki."
 
 msgid "- Optimum Range: Fires at the most accurate range"
-msgstr ""
+msgstr "- Optymalny zasięg: Strzela z zasięgu o największej celności"
 
 msgid "- Short Range: Moves to short range and attacks"
-msgstr ""
+msgstr "- Krótki zasięg: Podchodzi na krótki zasięg i atakuje"
 
 msgid "- Long Range: Attacks at long range (default)"
-msgstr ""
+msgstr "- Daleki zasięg: Atakuje z dalekiego zasięgu (domyślnie)"
 
 msgid "Firing Mode"
-msgstr ""
+msgstr "Tryb ognia"
 
 msgid "You can use the Unit Orders menu to configure unit \"Firing Mode\"."
-msgstr ""
+msgstr "Za pomocą menu rozkazów jednostki możesz ustawić „Tryb ognia” jednostki."
 
 msgid "- Fire At Will: Fires at any enemy (default)"
-msgstr ""
+msgstr "- Ogień dowolny: Strzela do każdego wroga (domyślnie)"
 
 msgid "- Return Fire: Only fire if fired at"
-msgstr ""
+msgstr "- Odpowiadaj ogniem: Strzela tylko wtedy, gdy ktoś strzela do niej"
 
 msgid "- Do Not Fire: Units will not fire"
-msgstr ""
+msgstr "- Wstrzymaj ogień: Jednostki nie strzelają"
 
 msgid "Movement"
-msgstr ""
+msgstr "Ruch"
 
 msgid "You can use the Unit Orders menu to configure unit \"Movement\"."
-msgstr ""
+msgstr "Za pomocą menu rozkazów jednostki możesz ustawić „Ruch” jednostki."
 
 msgid "- Patrol: Move between two points. Just click a point on the map after selecting it"
-msgstr ""
+msgstr "- Patrol: Porusza się między dwoma punktami. Po zaznaczeniu jednostki wystarczy kliknąć punkt na mapie"
 
 msgid "- Circle: (VTOLs only) Move in a circle over a position. Just click an area after selecting it"
-msgstr ""
+msgstr "- Krążenie: (tylko VTOL) Porusza się po okręgu nad wybranym miejscem. Po zaznaczeniu jednostki wystarczy kliknąć obszar"
 
 msgid "- Pursue: Pursue enemy"
-msgstr ""
+msgstr "- Pościg: Ściga wroga"
 
 msgid "- Guard: Stay near an area or structure. (default)"
-msgstr ""
+msgstr "- Straż: Pozostaje w pobliżu obszaru lub budowli. (domyślnie)"
 
 msgid "- Hold Position: Do not move under any circumstances"
-msgstr ""
+msgstr "- Utrzymaj pozycję: Nie rusza się w żadnych okolicznościach"
 
 msgid "Recycling"
-msgstr ""
+msgstr "Recykling"
 
 msgid "Recycling a unit will send it to the nearest Factory or Repair Facility, where it will be removed from play."
-msgstr ""
+msgstr "Recykling jednostki wysyła ją do najbliższej fabryki lub stacji naprawczej, gdzie zostaje usunięta z gry."
 
 msgid "Half the power used in making the unit will be refunded to you (although this will be reduced if the unit is damaged)."
-msgstr ""
+msgstr "Zwracana jest połowa energii zużytej na wyprodukowanie jednostki (choć kwota ta jest mniejsza, jeśli jednostka jest uszkodzona)."
 
 msgid "The experience points of the recycled unit will be transferred to the next unit that is manufactured."
-msgstr ""
+msgstr "Punkty doświadczenia poddanej recyklingowi jednostki przechodzą na następną wyprodukowaną jednostkę."
 
 msgid "When multiple experienced units are recycled, the highest amount of experience points is transferred first."
-msgstr ""
+msgstr "Gdy poddanych recyklingowi zostanie wiele doświadczonych jednostek, jako pierwsza przekazywana jest największa liczba punktów doświadczenia."
 
 msgid "You can order the selected units to return for recycling via the Unit Orders menu or the \"Return for Recycling\" keybind."
-msgstr ""
+msgstr "Możesz rozkazać zaznaczonym jednostkom powrót na recykling za pomocą menu rozkazów jednostki lub skrótu „Wróć na recykling”."
 
 msgid "Retreating"
-msgstr ""
+msgstr "Odwrót"
 
 msgid "Losing units (especially units with experience levels) can be a real hit to a force's ability to successfully wage battle."
-msgstr ""
+msgstr "Utrata jednostek (zwłaszcza tych z poziomami doświadczenia) może poważnie osłabić zdolność sił do skutecznego prowadzenia walki."
 
 msgid "You can use the Unit Orders menu to choose a \"Retreat Threshold\", which will cause units to automatically retreat from the battle when they reach a specified damage level."
-msgstr ""
+msgstr "Za pomocą menu rozkazów jednostki możesz wybrać „Próg odwrotu”, który sprawi, że jednostki będą automatycznie wycofywać się z walki po osiągnięciu określonego poziomu uszkodzeń."
 
 msgid "- Do or Die: Your unit will not retreat unless ordered to. (default)"
-msgstr ""
+msgstr "- Wóz albo przewóz: Twoja jednostka nie wycofa się, dopóki nie otrzyma rozkazu. (domyślnie)"
 
 msgid "- Retreat at Medium Damage: Your unit will retreat at medium (yellow) damage"
-msgstr ""
+msgstr "- Odwrót przy średnich uszkodzeniach: Jednostka wycofa się przy średnich (żółtych) uszkodzeniach"
 
 msgid "- Retreat at Heavy Damage: Your unit will retreat at heavy (red) damage"
-msgstr ""
+msgstr "- Odwrót przy ciężkich uszkodzeniach: Jednostka wycofa się przy ciężkich (czerwonych) uszkodzeniach"
 
 msgid "Retreating units will return to the nearest repair facility, repair unit, HQ, or LZ."
-msgstr ""
+msgstr "Wycofujące się jednostki wrócą do najbliższej stacji naprawczej, jednostki naprawczej, kwatery głównej lub strefy lądowania."
 
 msgid "Return To"
-msgstr ""
+msgstr "Wróć do"
 
 msgid "You can use the Unit Orders menu to quickly order units to return to a specific location."
-msgstr ""
+msgstr "Za pomocą menu rozkazów jednostki możesz szybko rozkazać jednostkom powrót do określonego miejsca."
 
 msgid "- Return for Repair: Unit will return to a Repair Facility"
-msgstr ""
+msgstr "- Wróć na naprawę: Jednostka wróci do stacji naprawczej"
 
 msgid "- Return to HQ: Unit will return to Command Center or LZ (campaign)"
-msgstr ""
+msgstr "- Wróć do kwatery głównej: Jednostka wróci do kwatery głównej lub strefy lądowania (kampania)"
 
 msgid "- Go To Transport: Unit will go to and board transport"
-msgstr ""
+msgstr "- Idź do transportu: Jednostka uda się do transportu i na niego wejdzie"
 
 msgid "Unit Orders"
-msgstr ""
+msgstr "Rozkazy jednostki"
 
 msgid "Right-click a unit or group of units to show their current Unit Orders."
-msgstr ""
+msgstr "Przytrzymaj lub kliknij prawym przyciskiem myszy jednostkę albo grupę jednostek, aby wyświetlić ich bieżące rozkazy."
 
 msgid "The Unit Orders panel allows you to customize the behavior of your units, from patrolling an area to retreating at low health."
-msgstr ""
+msgstr "Panel rozkazów jednostki pozwala dostosować zachowanie jednostek — od patrolowania obszaru po wycofywanie się przy niskim poziomie zdrowia."
 
 msgid "Right-click a Factory to adjust the Unit Orders for all future units produced by the Factory."
-msgstr ""
+msgstr "Przytrzymaj lub kliknij prawym przyciskiem myszy fabrykę, aby ustawić rozkazy jednostki dla wszystkich jednostek, które fabryka wyprodukuje w przyszłości."
 
 msgid "Building Units"
-msgstr ""
+msgstr "Produkcja jednostek"
 
 msgid "To build units, either select a Factory, or select the \"Manufacturing\" button on the Command Panel - this will open the Manufacturing panel on the left side of the screen."
-msgstr ""
+msgstr "Aby produkować jednostki, zaznacz fabrykę lub wybierz przycisk „Produkcja” na panelu poleceń — otworzy to panel produkcji po lewej stronie ekranu."
 
 msgid "The Manufacturing panel will display the unit designs which are buildable by the currently-selected Factory. Factories may be limited to producing certain types of units (or may only be able to produce certain units if upgraded with modules)."
-msgstr ""
+msgstr "Panel produkcji wyświetla projekty jednostek, które może produkować aktualnie zaznaczona fabryka. Fabryki mogą być ograniczone do produkcji określonych typów jednostek (lub mogą produkować niektóre jednostki dopiero po ulepszeniu modułami)."
 
 msgid "To select a different Factory, either click on the Factory in the game world, or click on the appropriate button in the Factories panel on the bottom-center of the screen."
-msgstr ""
+msgstr "Aby wybrać inną fabrykę, kliknij ją w świecie gry lub kliknij odpowiedni przycisk na panelu fabryk na dole pośrodku ekranu."
 
 msgid "To manufacture a unit in a Factory, click the desired unit design button in the Manufacturing panel. You can queue multiples of the same unit by repeatedly clicking the unit design button."
-msgstr ""
+msgstr "Aby wyprodukować jednostkę w fabryce, kliknij żądany przycisk projektu jednostki na panelu produkcji. Możesz ustawić w kolejce wiele jednostek tego samego typu, klikając wielokrotnie przycisk projektu."
 
 msgid "While a unit is building, the unit will be shown in the Factories panel above the Factory that is building it. If the bar is green, the Factory is gathering power to build the unit. If the bar is yellow, the unit is being built."
-msgstr ""
+msgstr "Podczas produkcji jednostka jest wyświetlana na panelu fabryk nad fabryką, która ją wytwarza. Jeśli pasek jest zielony, fabryka gromadzi energię potrzebną do produkcji. Jeśli pasek jest żółty, jednostka jest w trakcie produkcji."
 
 msgid "When a Factory is done building a unit, it will order the unit to proceed to the Factory's Rally Point."
-msgstr ""
+msgstr "Gdy fabryka skończy produkować jednostkę, rozkaże jej udać się do punktu zbiórki fabryki."
 
 msgid "Attaching Units"
-msgstr ""
+msgstr "Przydzielanie jednostek"
 
 msgid "To attach units to a Commander, select the unit(s), then left-click the Commander you want to attach them to. A symbol will appear next to the assigned unit(s) to signify the attachment."
-msgstr ""
+msgstr "Aby przydzielić jednostki do dowódcy, zaznacz je, a następnie kliknij lewym przyciskiem dowódcę, do którego chcesz je przydzielić. Obok przydzielonych jednostek pojawi się symbol oznaczający przydział."
 
 msgid "## Limits:"
-msgstr ""
+msgstr "## Limity:"
 
 msgid "Commanders have a limit to the amount of units they can control, which is affected by their rank. Promotions are earned by the Commander reaching a dedicated amount of experience points."
-msgstr ""
+msgstr "Dowódcy mają limit liczby jednostek, którymi mogą dowodzić, zależny od ich rangi. Awanse zdobywa się po osiągnięciu przez dowódcę określonej liczby punktów doświadczenia."
 
 msgid "After each promotion, the Commander is able to control 2 more units."
-msgstr ""
+msgstr "Po każdym awansie dowódca może kontrolować o 2 jednostki więcej."
 
 msgid "Detaching Units"
-msgstr ""
+msgstr "Odłączanie jednostek"
 
 msgid "To detach a unit from a Commander:"
-msgstr ""
+msgstr "Aby odłączyć jednostkę od dowódcy:"
 
 msgid "1. Right-click the unit (or hold the \"Shift\" key while selecting the unit) to select only that unit (instead of the whole commander group)"
-msgstr ""
+msgstr "1. Przytrzymaj lub kliknij prawym przyciskiem jednostkę (albo przytrzymaj klawisz „Shift” podczas zaznaczania), aby zaznaczyć tylko tę jednostkę (a nie całą grupę dowódcy)"
 
 msgid "2. Give the unit a new order (eg. move)"
-msgstr ""
+msgstr "2. Wydaj jednostce nowy rozkaz (np. ruch)"
 
 msgid "Going for repairs, BRB"
-msgstr ""
+msgstr "Jadę na naprawę, zaraz wracam"
 
 msgid "A unit that retreats from the battle to go to a repair facility, will stay connected to its Commander group."
-msgstr ""
+msgstr "Jednostka, która wycofuje się z walki do stacji naprawczej, pozostaje połączona z grupą swojego dowódcy."
 
 msgid "When it is done repairing, it will return to its Commander."
-msgstr ""
+msgstr "Po zakończeniu naprawy wróci do swojego dowódcy."
 
 msgid "Targeting"
-msgstr ""
+msgstr "Namierzanie"
 
 msgid "When you select a Commander and target an enemy unit or structure, attached units will move to fire on the target."
-msgstr ""
+msgstr "Gdy zaznaczysz dowódcę i obierzesz za cel wrogą jednostkę lub budowlę, przydzielone jednostki ruszą, by otworzyć ogień do celu."
 
 msgid "The attached units will have greater accuracy when firing."
-msgstr ""
+msgstr "Przydzielone jednostki będą strzelać z większą celnością."
 
 msgid "Commanders"
-msgstr ""
+msgstr "Dowódcy"
 
 msgid "Command turrets are used much like sensors, except they can command any attacking unit, not just artillery."
-msgstr ""
+msgstr "Wieżyczki dowodzenia są używane podobnie jak czujniki, z tą różnicą, że mogą dowodzić dowolną jednostką atakującą, nie tylko artylerią."
 
 msgid "Commanders provide an accuracy, armor, and movement speed bonus to all units assigned to them, which increases as the commander's rank increases."
-msgstr ""
+msgstr "Dowódcy zapewniają wszystkim przydzielonym jednostkom premię do celności, pancerza i prędkości ruchu, rosnącą wraz z rangą dowódcy."
 
 msgid "They are limited to having 6 attacking units assigned to them at first, but this limit rises by 2 each time the commander gains a rank."
-msgstr ""
+msgstr "Początkowo mogą mieć przydzielonych 6 jednostek atakujących, ale limit ten rośnie o 2 za każdym razem, gdy dowódca zdobywa rangę."
 
 msgid "Designing Units"
-msgstr ""
+msgstr "Projektowanie jednostek"
 
 msgid "You will need to design new units if you want to overpower your enemies and get that sweet taste of victory. This is a key aspect of Warzone 2100's gameplay."
-msgstr ""
+msgstr "Musisz projektować nowe jednostki, jeśli chcesz pokonać wrogów i zasmakować słodyczy zwycięstwa. To kluczowy element rozgrywki w Warzone 2100."
 
 msgid "To start designing a unit, select the Design button in the Command Panel. This will make two columns appear on the left of the screen."
-msgstr ""
+msgstr "Aby zacząć projektować jednostkę, wybierz przycisk Projekt na panelu poleceń. Po lewej stronie ekranu pojawią się dwie kolumny."
 
 msgid "To make a new design, select the \"blank\" green body in the top-left. To edit an existing unit design, just select it instead."
-msgstr ""
+msgstr "Aby stworzyć nowy projekt, wybierz „pusty” zielony kadłub w lewym górnym rogu. Aby edytować istniejący projekt jednostki, po prostu go wybierz."
 
 msgid "Designing a new unit is a simple three-step procedure: selecting a body, a propulsion system, and a turret. Those three selections will result in a new unit."
-msgstr ""
+msgstr "Zaprojektowanie nowej jednostki to prosta procedura w trzech krokach: wybór kadłuba, układu napędowego i wieżyczki. Te trzy wybory dadzą nową jednostkę."
 
 msgid "Once you have designed a unit, you will need a Factory to build it."
-msgstr ""
+msgstr "Po zaprojektowaniu jednostki będziesz potrzebować fabryki, aby ją zbudować."
 
 msgid "Experience & Ranks"
-msgstr ""
+msgstr "Doświadczenie i rangi"
 
 msgid "Units gain experience when they successfully dispatch enemies."
-msgstr ""
+msgstr "Jednostki zdobywają doświadczenie, gdy skutecznie eliminują wrogów."
 
 msgid "A higher experience level means that a unit is more accurate, moves faster, and takes less damage."
-msgstr ""
+msgstr "Wyższy poziom doświadczenia oznacza, że jednostka jest celniejsza, szybsza i otrzymuje mniej obrażeń."
 
 msgid "An icon displaying a unit’s rank is displayed next to the unit’s health bar."
-msgstr ""
+msgstr "Ikona rangi jednostki jest wyświetlana obok jej paska zdrowia."
 
 msgid "Units with higher experience levels can make all the difference in battle!"
-msgstr ""
+msgstr "Jednostki z wyższymi poziomami doświadczenia mogą przesądzić o wyniku bitwy!"
 
 msgid "Cyborgs"
-msgstr ""
+msgstr "Cyborgi"
 
 msgid "Cyborgs are your main infantry units."
-msgstr ""
+msgstr "Cyborgi to Twoje główne jednostki piechoty."
 
 msgid "They are fast and reliable units, and are extremely resistant to Anti-Tank weapons."
-msgstr ""
+msgstr "Są szybkie i niezawodne oraz wyjątkowo odporne na broń przeciwpancerną."
 
 msgid "However, they are more vulnerable to Anti-Personnel and Artillery weapons."
-msgstr ""
+msgstr "Są jednak bardziej podatne na broń przeciwpiechotną i artylerię."
 
 msgid "Note that Cyborgs cannot be designed. Cyborg templates are researched independently, and require a Cyborg Factory to produce."
-msgstr ""
+msgstr "Zwróć uwagę, że cyborgów nie można projektować. Szablony cyborgów są badane niezależnie i wymagają fabryki cyborgów do produkcji."
 
 msgid "Half-tracks"
-msgstr ""
+msgstr "Pół-gąsienice"
 
 msgid "Half-tracks are a hybrid propulsion between Wheels and Tracks."
-msgstr ""
+msgstr "Pół-gąsienice to hybrydowy układ napędowy łączący koła i gąsienice."
 
 msgid "They have a moderate cost and speed, and provide a moderate amount of hitpoints."
-msgstr ""
+msgstr "Mają umiarkowany koszt i prędkość oraz zapewniają umiarkowaną liczbę punktów wytrzymałości."
 
 msgid "They also provide resistance against Anti-Personnel and Artillery damage, but are still quite vulnerable to Anti-Tank weapons."
-msgstr ""
+msgstr "Zapewniają też odporność na obrażenia od broni przeciwpiechotnej i artylerii, ale nadal są dość podatne na broń przeciwpancerną."
 
 msgid "Half-tracks are excellent for general-purpose units, but don't quite provide the high durability of Tracks or the high speeds of Wheels."
-msgstr ""
+msgstr "Pół-gąsienice świetnie sprawdzają się w jednostkach ogólnego przeznaczenia, ale nie dorównują wysokiej wytrzymałości gąsienic ani dużej prędkości kół."
 
 msgid "Hover"
-msgstr ""
+msgstr "Poduszkowiec"
 
 msgid "Hover is a fast, amphibious propulsion for vehicles."
-msgstr ""
+msgstr "Poduszkowiec to szybki, amfibijny układ napędowy pojazdów."
 
 msgid "Hover propulsion provides very high maximum speeds and the ability to freely traverse water, which can be indispensable for finding unique attack routes."
-msgstr ""
+msgstr "Napęd poduszkowy zapewnia bardzo wysokie prędkości maksymalne i możliwość swobodnego pokonywania wody, co może być nieocenione przy wyszukiwaniu nietypowych tras ataku."
 
 msgid "However, they come at a higher production cost, provide little hitpoints, and are vulnerable to most types of damage."
-msgstr ""
+msgstr "Mają jednak wyższy koszt produkcji, zapewniają niewiele punktów wytrzymałości i są podatne na większość rodzajów obrażeń."
 
 msgid "Hover's high speeds and ability to traverse over water make it suited to hit-and-run tactics."
-msgstr ""
+msgstr "Wysoka prędkość poduszkowca i zdolność pokonywania wody czynią go dobrym do taktyki „uderz i uciekaj”."
 
 msgid "Similarly to Wheels, however, they are poorly-suited for prolonged fights on the front line."
-msgstr ""
+msgstr "Podobnie jak koła, są jednak słabo przystosowane do długotrwałych walk na linii frontu."
 
 msgid "Tracks"
-msgstr ""
+msgstr "Gąsienice"
 
 msgid "Tracks are a highly-armored propulsion for vehicles."
-msgstr ""
+msgstr "Gąsienice to mocno opancerzony układ napędowy pojazdów."
 
 msgid "They provide a large amount of hitpoints, as well as high resistances against Anti-Personnel and Artillery damage."
-msgstr ""
+msgstr "Zapewniają dużą liczbę punktów wytrzymałości oraz wysoką odporność na obrażenia od broni przeciwpiechotnej i artylerii."
 
 msgid "However, they come at a higher production cost, have longer build times, and are still very vulnerable to Anti-Tank weapons."
-msgstr ""
+msgstr "Mają jednak wyższy koszt produkcji, dłuższy czas budowy i nadal są bardzo podatne na broń przeciwpancerną."
 
 msgid "Additionally, Tracks come with a hefty penalty to their maximum speed."
-msgstr ""
+msgstr "Dodatkowo gąsienice wiążą się z dużą karą do prędkości maksymalnej."
 
 msgid "Due to their high durability, Tracks are perfect for vehicles designed for combat on the front lines."
-msgstr ""
+msgstr "Dzięki wysokiej wytrzymałości gąsienice idealnie nadają się do pojazdów przeznaczonych do walki na pierwszej linii."
 
 msgid "Care must be taken, however. Their slow movement speed can make escaping unfavorable situations very difficult."
-msgstr ""
+msgstr "Trzeba jednak uważać. Powolny ruch może bardzo utrudnić wydostanie się z niekorzystnej sytuacji."
 
 msgid "Attacking with VTOLs"
-msgstr ""
+msgstr "Atakowanie jednostkami VTOL"
 
 msgid "To attack with a VTOL, select it and click an enemy like normal."
-msgstr ""
+msgstr "Aby zaatakować jednostką VTOL, zaznacz ją i kliknij wroga jak zwykle."
 
 msgid "However, you may noticed the white ammo bar below its health bar as you start attacking."
-msgstr ""
+msgstr "Możesz jednak zauważyć biały pasek amunicji pod paskiem zdrowia, gdy zaczniesz atakować."
 
 msgid "Unlike ground units, which reload automatically, VTOLs carry a limited amount of ammo. Once that ammo runs out, the VTOL can’t attack until it refuels."
-msgstr ""
+msgstr "W przeciwieństwie do jednostek naziemnych, które przeładowują się automatycznie, jednostki VTOL przenoszą ograniczoną ilość amunicji. Gdy się skończy, jednostka VTOL nie może atakować, dopóki nie uzupełni zapasów."
 
 msgid "A VTOL out of ammo will automatically find a VTOL rearming pad to rearm and repair itself (and will resume attacking once fully rearmed), or it can be manually rearmed by selecting it and clicking on a rearming pad."
-msgstr ""
+msgstr "Jednostka VTOL bez amunicji automatycznie znajdzie lądowisko do uzupełniania amunicji, aby się uzbroić i naprawić (po pełnym uzbrojeniu wznowi atak), albo można ją uzbroić ręcznie, zaznaczając ją i klikając lądowisko."
 
 msgid "Unlike other units which usually attack the nearest target, VTOLs will not attack anything automatically. However, by selecting a VTOL and alt+clicking on an area, a VTOL will patrol the area between its current location and the clicked location, and attack anything in the vicinity."
-msgstr ""
+msgstr "W przeciwieństwie do innych jednostek, które zwykle atakują najbliższy cel, jednostki VTOL nie atakują niczego automatycznie. Jeśli jednak zaznaczysz jednostkę VTOL i klikniesz obszar z wciśniętym Alt, będzie patrolować obszar między swoim obecnym położeniem a klikniętym miejscem i atakować wszystko w pobliżu."
 
 msgid "Alternatively, VTOLs can be assigned to VTOL Strike Towers and VTOL CB Towers, which will cause them to function similarly to artillery assigned to sensor towers."
-msgstr ""
+msgstr "Można też przydzielić jednostki VTOL do wież uderzeniowych VTOL i wież VTOL CB, co sprawi, że będą działać podobnie do artylerii przydzielonej do wież radarowych."
 
 msgid "Defending with VTOLs"
-msgstr ""
+msgstr "Obrona jednostkami VTOL"
 
 msgid "VTOL units may also be used to defend areas of the map."
-msgstr ""
+msgstr "Jednostek VTOL można również używać do obrony obszarów mapy."
 
 msgid "VTOLs can be assigned to a VTOL Strike Turret or VTOL Radar Tower, and will automatically attack anything targeted by the sensor (much like artillery assigned to a standard sensor)."
-msgstr ""
+msgstr "Jednostki VTOL można przydzielić do wieżyczki uderzeniowej VTOL lub wieży radarowej VTOL, a będą automatycznie atakować wszystko, co wskaże czujnik (podobnie jak artyleria przydzielona do zwykłego czujnika)."
 
 msgid "VTOLs can also be ordered to Patrol or Circle an area. When doing so, they will automatically attack any enemy encountered along their path."
-msgstr ""
+msgstr "Jednostkom VTOL można też rozkazać Patrol lub Krążenie nad obszarem. W takim przypadku będą automatycznie atakować każdego wroga napotkanego na trasie."
 
 msgid "Defending Against VTOLs"
-msgstr ""
+msgstr "Obrona przed jednostkami VTOL"
 
 msgid "What's that in the sky? ... It's a VTOL unit"
-msgstr ""
+msgstr "Co to jest na niebie? ... To jednostka VTOL"
 
 msgid "Since VTOLs are not ground-based units, most ground weapons cannot hit them."
-msgstr ""
+msgstr "Ponieważ jednostki VTOL nie są jednostkami naziemnymi, większość broni naziemnej nie może ich trafić."
 
 msgid "They can only be hit by either anti-air (often abbreviated \"AA\") or versatile (can hit air or ground) weapons."
-msgstr ""
+msgstr "Można je trafić tylko bronią przeciwlotniczą (często skracaną do „AA”) lub wielozadaniową (mogącą trafiać cele powietrzne i naziemne)."
 
 msgid "There are only a few weapons that are versatile: machineguns, lasers, and Mini-Rocket Pod."
-msgstr ""
+msgstr "Jest tylko kilka rodzajów broni wielozadaniowej: karabiny maszynowe, lasery i wyrzutnia mini-rakiet."
 
 msgid "(Rockets and missiles are also versatile, but only when mounted on a cyborg or VTOL.)"
-msgstr ""
+msgstr "(Rakiety i pociski są również wielozadaniowe, ale tylko po zamontowaniu na cyborgu lub jednostce VTOL.)"
 
 msgid "In addition to being uncommon, versatile weapons do not do as much damage to VTOLs as dedicated anti-air, so having some AA is recommended against VTOLs."
-msgstr ""
+msgstr "Poza tym, że jest rzadka, broń wielozadaniowa zadaje jednostkom VTOL mniejsze obrażenia niż wyspecjalizowana broń przeciwlotnicza, dlatego zaleca się posiadanie pewnej ilości AA do walki z jednostkami VTOL."
 
 msgid "Using VTOLs"
-msgstr ""
+msgstr "Używanie jednostek VTOL"
 
 msgid "Designing VTOL units is similar to designing ground units."
-msgstr ""
+msgstr "Projektowanie jednostek VTOL przypomina projektowanie jednostek naziemnych."
 
 msgid "When choosing a propulsion, simply pick \"VTOL\" propulsion."
-msgstr ""
+msgstr "Wybierając napęd, po prostu wybierz napęd „VTOL”."
 
 msgid "You will then be able to select from the available VTOL Weapons."
-msgstr ""
+msgstr "Następnie będziesz mógł wybierać spośród dostępnej broni VTOL."
 
 msgid "To produce your VTOL designs, you will need to construct a VTOL Factory."
-msgstr ""
+msgstr "Aby produkować zaprojektowane jednostki VTOL, musisz zbudować fabrykę VTOL."
 
 msgid "In order to repair, rearm, and maintain your VTOL units, you will need to construct one or more VTOL Rearming Pads."
-msgstr ""
+msgstr "Aby naprawiać, uzbrajać i konserwować jednostki VTOL, musisz zbudować jedno lub więcej lądowisk do uzbrajania VTOL."
 
 msgid "VTOL Weapons"
-msgstr ""
+msgstr "Broń VTOL"
 
 msgid "Most weapons have a VTOL equivalent, which does increased damage, but has limited ammo."
-msgstr ""
+msgstr "Większość broni ma odpowiednik VTOL, który zadaje większe obrażenia, ale ma ograniczoną amunicję."
 
 msgid "VTOL versions of regular weapons do not need to be researched separately."
-msgstr ""
+msgstr "Wersje VTOL zwykłej broni nie wymagają osobnych badań."
 
 msgid "In addition to VTOL versions of ground-based direct weapons, VTOLs can also use bomb weapons. These weapons are the equivalent of artillery, and are very powerful."
-msgstr ""
+msgstr "Oprócz wersji VTOL naziemnej broni bezpośredniej jednostki VTOL mogą używać bomb. Ta broń jest odpowiednikiem artylerii i jest bardzo potężna."
 
 msgid "VTOL"
-msgstr ""
+msgstr "VTOL"
 
 msgid "VTOL (Vertical Take-Off and Landing) units are the main aerial instruments in dominating the skies."
-msgstr ""
+msgstr "Jednostki VTOL (pionowego startu i lądowania) to główne narzędzia do panowania w przestworzach."
 
 msgid "VTOLs have an extremely high maximum speed and can traverse all types of terrain."
-msgstr ""
+msgstr "Jednostki VTOL mają niezwykle wysoką prędkość maksymalną i mogą pokonywać wszystkie rodzaje terenu."
 
 msgid "Additionally, they cannot be targeted by most weapons while airborne."
-msgstr ""
+msgstr "Ponadto w powietrzu nie mogą być celem większości broni."
 
 msgid "Note that while VTOL units can be designed like other vehicles, they can only be produced from a specialized VTOL Factory."
-msgstr ""
+msgstr "Pamiętaj, że choć jednostki VTOL można projektować jak inne pojazdy, produkować je można wyłącznie w wyspecjalizowanej fabryce VTOL."
 
 msgid "Wheels"
-msgstr ""
+msgstr "Koła"
 
 msgid "Wheels are the most basic vehicle propulsion."
-msgstr ""
+msgstr "Koła to najprostszy układ napędowy pojazdów."
 
 msgid "They are inexpensive and fast to produce, and also have a high maximum speed."
-msgstr ""
+msgstr "Są tanie i szybkie w produkcji, a także mają wysoką prędkość maksymalną."
 
 msgid "However, they are vulnerable to most types of damage, and don't provide many hitpoints."
-msgstr ""
+msgstr "Są jednak podatne na większość rodzajów obrażeń i nie zapewniają wielu punktów wytrzymałości."
 
 msgid "Wheels are best used on vehicles that operate behind the front lines, or vehicles that exploit their high speed for hit-and-run attacks."
-msgstr ""
+msgstr "Koła najlepiej sprawdzają się w pojazdach działających za linią frontu lub wykorzystujących dużą prędkość do ataków „uderz i uciekaj”."
 
 msgid "Propulsions"
-msgstr ""
+msgstr "Układy napędowe"
 
 msgid "Just as with weapons, you may also discover new types of vehicle propulsions that can be used in designs."
-msgstr ""
+msgstr "Podobnie jak w przypadku broni, możesz odkrywać nowe typy układów napędowych pojazdów, których można używać w projektach."
 
 msgid "When you complete research on a new propulsion, an Intelligence Display message will provide some information on its attributes."
-msgstr ""
+msgstr "Po ukończeniu badań nowego układu napędowego komunikat w danych wywiadu przekaże informacje o jego właściwościach."
 
 msgid "Additionally, you can find descriptions of each propulsion in this guide."
-msgstr ""
+msgstr "Opisy każdego układu napędowego znajdziesz też w tym przewodniku."
 
 msgid "Understanding the advantages and disadvantages of each propulsion is essential to both designing your own units and combating enemy units."
-msgstr ""
+msgstr "Zrozumienie zalet i wad każdego układu napędowego jest niezbędne zarówno do projektowania własnych jednostek, jak i do walki z jednostkami wroga."
 
 msgid "Repairing Units"
-msgstr ""
+msgstr "Naprawianie jednostek"
 
 msgid "You can design a unit with a repair turret instead of a weapon, and it can be ordered to repair your other units."
-msgstr ""
+msgstr "Możesz zaprojektować jednostkę z wieżyczką naprawczą zamiast broni i rozkazać jej naprawianie innych jednostek."
 
 msgid "You can also keep the repair units back from the battle, and use the Retreat Options to set your offensive units to retreat to them for repair at a certain damage level."
-msgstr ""
+msgstr "Możesz też trzymać jednostki naprawcze z dala od walki i użyć opcji odwrotu, aby jednostki bojowe wycofywały się do nich na naprawę po osiągnięciu określonego poziomu uszkodzeń."
 
 msgid "Retreating and repairing units is often far preferable to losing experienced units on the battlefield."
-msgstr ""
+msgstr "Wycofanie się i naprawa jednostek jest często znacznie lepsze niż utrata doświadczonych jednostek na polu bitwy."
 
 msgid "CB Sensors"
-msgstr ""
+msgstr "Czujniki CB"
 
 msgid "Counter-Battery (CB) Sensors dramatically alter the battlefield by allowing artillery units to directly target distant artillery platforms - provided they have the range."
-msgstr ""
+msgstr "Czujniki przeciwbateryjne (CB) radykalnie zmieniają pole bitwy, pozwalając jednostkom artylerii bezpośrednio namierzać odległe platformy artyleryjskie — o ile mają wystarczający zasięg."
 
 msgid "Identified structures or units will be colored red in the fog of war once a CB Sensor detects the launch of any enemy artillery."
-msgstr ""
+msgstr "Zidentyfikowane budowle lub jednostki zostaną oznaczone na czerwono we mgle wojny, gdy czujnik CB wykryje wystrzał wrogiej artylerii."
 
 msgid "If active, artillery units prioritize CB Sensor targets over targets revealed by normal Sensors."
-msgstr ""
+msgstr "Jeśli jest aktywny, artyleria nadaje priorytet celom czujnika CB nad celami ujawnionymi przez zwykłe czujniki."
 
 msgid "Un-Assigning"
-msgstr ""
+msgstr "Cofanie przydziału"
 
 msgid "To un-assign a unit from a sensor, the easiest way is to right-click the unit, and then tell it to move somewhere."
-msgstr ""
+msgstr "Aby cofnąć przydział jednostki do czujnika, najłatwiej przytrzymać lub kliknąć ją prawym przyciskiem myszy, a następnie rozkazać jej gdzieś się udać."
 
 msgid "Multiple units can be selected by holding CTRL while clicking."
-msgstr ""
+msgstr "Wiele jednostek można zaznaczyć, przytrzymując CTRL podczas klikania."
 
 msgid "Using Sensors"
-msgstr ""
+msgstr "Używanie czujników"
 
 msgid "Artillery structures are the easiest. Simply build a sensor tower, and if the sensor tower is targeting something within your artillery structures' weapon range, they will fire at it."
-msgstr ""
+msgstr "Budowle artyleryjskie są najprostsze. Po prostu zbuduj wieżę radarową, a jeśli wieża obiera za cel coś w zasięgu broni Twoich budowli artyleryjskich, otworzą one do tego ogień."
 
 msgid "An artillery tank, however, needs to be explicitly assigned to a sensor to function. Select the artillery tanks, then click on a sensor to assign the tanks to the sensor."
-msgstr ""
+msgstr "Czołg artyleryjski natomiast musi zostać wyraźnie przydzielony do czujnika, aby działać. Zaznacz czołgi artyleryjskie, a następnie kliknij czujnik, aby przydzielić do niego czołgi."
 
 msgid "Once the artillery is assigned, if it is assigned to a sensor tower, that tower will target enemies that come in range automatically."
-msgstr ""
+msgstr "Po przydzieleniu artylerii, jeśli jest przydzielona do wieży radarowej, wieża ta będzie automatycznie namierzać wrogów, którzy wejdą w zasięg."
 
 msgid "If it is assigned to a sensor tank, the sensor can be used to attack enemies by selecting the sensor and targeting an enemy. All artillery assigned to the sensor will attack its target."
-msgstr ""
+msgstr "Jeśli jest przydzielona do czołgu z czujnikiem, można go użyć do atakowania wrogów, zaznaczając czujnik i obierając wroga za cel. Cała artyleria przydzielona do czujnika zaatakuje jego cel."
 
 msgid "Sensors"
-msgstr ""
+msgstr "Czujniki"
 
 msgid "Sensors can be used for scouting and surveillance, but they also have a more important usage: to spot for artillery."
-msgstr ""
+msgstr "Czujników można używać do zwiadu i obserwacji, ale mają też ważniejsze zastosowanie: wskazywanie celów artylerii."
 
 msgid "Artillery weapons, by themselves, cannot fire more than their own sensor range (8 tiles without upgrades)."
-msgstr ""
+msgstr "Artyleria sama w sobie nie może strzelać dalej niż zasięg własnego czujnika (8 pól bez ulepszeń)."
 
 msgid "However, even the most basic artillery weapon has a weapon range that exceeds its built-in sensor range. To use it, you will need to build and deploy sensors on the battlefield (either sensor towers or tanks with sensor turrets)."
-msgstr ""
+msgstr "Jednak nawet najprostsza artyleria ma zasięg broni przekraczający wbudowany zasięg czujnika. Aby z niego skorzystać, musisz zbudować i rozmieścić na polu bitwy czujniki (wieże radarowe lub czołgi z wieżyczkami czujników)."
 
 msgid "Kinetic & Thermal Damage"
-msgstr ""
+msgstr "Obrażenia kinetyczne i termiczne"
 
 msgid "Most weapons deal damage through kinetic means (bullets, rockets, etc.), and are therefore affected by standard kinetic armor plating."
-msgstr ""
+msgstr "Większość broni zadaje obrażenia metodami kinetycznymi (pociski, rakiety itp.), więc podlega standardowemu pancerzowi kinetycznemu."
 
 msgid "However, some weapons instead deal thermal damage, which is unaffected by a target's kinetic armor."
-msgstr ""
+msgstr "Niektóre rodzaje broni zadają jednak obrażenia termiczne, na które nie wpływa pancerz kinetyczny celu."
 
 msgid "Instead, thermal weapons are mitigated by a target's thermal armor."
-msgstr ""
+msgstr "Zamiast tego broń termiczna jest osłabiana przez pancerz termiczny celu."
 
 msgid "A unit's kinetic and thermal armor can be seen in the design menu, on the body selection screen."
-msgstr ""
+msgstr "Pancerz kinetyczny i termiczny jednostki widać w menu projektowania, na ekranie wyboru kadłuba."
 
 msgid "Note that all units have less thermal armor than kinetic armor. This means thermal damage will be reduced less than kinetic damage!"
-msgstr ""
+msgstr "Pamiętaj, że wszystkie jednostki mają mniejszy pancerz termiczny niż kinetyczny. Oznacza to, że obrażenia termiczne zostaną zmniejszone mniej niż kinetyczne!"
 
 msgid "Attacking"
-msgstr ""
+msgstr "Atakowanie"
 
 msgid "Designing VTOLs"
-msgstr ""
+msgstr "Projektowanie jednostek VTOL"
 
 msgid "Remember: You will need a \"VTOL Factory\" to actually build VTOL unit designs."
-msgstr ""
+msgstr "Pamiętaj: aby faktycznie zbudować zaprojektowane jednostki VTOL, potrzebna jest „fabryka VTOL”."
 
 msgid "Weapons"
-msgstr ""
+msgstr "Broń"
 
 msgid "Most weapons have a VTOL equivalent, which does at least twice as much damage, but has limited ammo."
-msgstr ""
+msgstr "Większość broni ma odpowiednik VTOL, który zadaje co najmniej dwukrotnie większe obrażenia, ale ma ograniczoną amunicję."
 
 msgid "VTOLs"
-msgstr ""
+msgstr "Jednostki VTOL"
 
 msgid "To produce VTOL units, you will need to have discovered & researched the \"VTOL Propulsion\" and \"VTOL Factory\"."
-msgstr ""
+msgstr "Aby produkować jednostki VTOL, musisz odkryć i zbadać „napęd VTOL” oraz „fabrykę VTOL”."
 
 msgid "You should also research and build a few \"VTOL Rearming Pads\", so your VTOL units can reload ammo."
-msgstr ""
+msgstr "Powinieneś też zbadać i zbudować kilka „lądowisk do uzbrajania VTOL”, aby jednostki VTOL mogły uzupełniać amunicję."
 
 msgid "Weapon Selection"
-msgstr ""
+msgstr "Wybór broni"
 
 msgid "As you discover and research more weapons, you'll also discover that certain weapons may work dramatically better for certain situations than others (or versus certain enemy units or structures)."
-msgstr ""
+msgstr "W miarę odkrywania i badania kolejnej broni przekonasz się, że niektóre rodzaje działają znacznie lepiej w określonych sytuacjach (lub przeciwko określonym jednostkom czy budowlom wroga)."
 
 msgid "When you complete research on a new weapon, an Intelligence Display message will provide some information on its attributes."
-msgstr ""
+msgstr "Po ukończeniu badań nowej broni komunikat w danych wywiadu przekaże informacje o jej właściwościach."
 
 msgid "It is to your advantage to experiment with different weapon types. If you're having trouble and haven't re-evaluated your force's composition in a while, it might be time to consider changing the weapons for stronger ones, or new varieties!"
-msgstr ""
+msgstr "Warto eksperymentować z różnymi rodzajami broni. Jeśli masz trudności i od dawna nie oceniałeś składu swoich sił, być może czas rozważyć zmianę broni na mocniejszą lub nowego rodzaju!"
 
 msgid "Units"
-msgstr ""
+msgstr "Jednostki"
 
 msgid "You will need to design and build new units if you want to overpower your enemies and get that sweet taste of victory."
-msgstr ""
+msgstr "Musisz projektować i budować nowe jednostki, jeśli chcesz pokonać wrogów i zasmakować słodyczy zwycięstwa."
 
 msgid "This aspect of the game is what makes Warzone 2100 unique in its own way."
-msgstr ""
+msgstr "Ten element gry sprawia, że Warzone 2100 jest wyjątkowa na swój sposób."
 
 msgid "To be able to design units, a Command Center is required."
-msgstr ""
+msgstr "Aby móc projektować jednostki, potrzebna jest kwatera główna."
 
 msgid "All-Rounder"
-msgstr ""
+msgstr "Uniwersalna"
 
 msgid "\"All-Rounder\" weapons are less effective than specialized weapons."
-msgstr ""
+msgstr "Broń „uniwersalna” jest mniej skuteczna niż broń wyspecjalizowana."
 
 msgid "However, All-Rounder weapons are moderately effective against all target types, unlike specialized weapons."
-msgstr ""
+msgstr "Jednak w przeciwieństwie do broni wyspecjalizowanej broń uniwersalna jest umiarkowanie skuteczna przeciwko wszystkim typom celów."
 
 msgid "All-Rounder weapons also give significant bonus hitpoints to the unit that it's equipped to, at the cost of having higher weight values."
-msgstr ""
+msgstr "Broń uniwersalna daje też jednostce, na której jest zamontowana, znaczną premię do punktów wytrzymałości, kosztem większej wagi."
 
 msgid "Anti-Air"
-msgstr ""
+msgstr "Przeciwlotnicza"
 
 msgid "Anti-Air (or AA) weapons are specialized againt all types of flying units."
-msgstr ""
+msgstr "Broń przeciwlotnicza (AA) jest wyspecjalizowana przeciwko wszystkim typom jednostek latających."
 
 msgid "However, AA weapons are incapable of attacking structures or units on the ground."
-msgstr ""
+msgstr "Jednak broń AA nie może atakować budowli ani jednostek naziemnych."
 
 msgid "While AA weapons are excellent for dealing with airborne threats, they must be protected from threats on the ground."
-msgstr ""
+msgstr "Choć broń AA doskonale radzi sobie z zagrożeniami powietrznymi, trzeba ją chronić przed zagrożeniami naziemnymi."
 
 msgid "Anti-Personnel"
-msgstr ""
+msgstr "Przeciwpiechotna"
 
 msgid "Anti-Personnel weapons are extremely effective at mowing down enemy infantry and light vehicles."
-msgstr ""
+msgstr "Broń przeciwpiechotna jest niezwykle skuteczna w koszeniu wrogiej piechoty i lekkich pojazdów."
 
 msgid "However, these weapons are less effective against structures and heavily armored targets."
-msgstr ""
+msgstr "Jest jednak mniej skuteczna przeciwko budowlom i silnie opancerzonym celom."
 
 msgid "Anti-Tank"
-msgstr ""
+msgstr "Przeciwpancerna"
 
 msgid "Anti-Tank weapons are specialized against all types of enemy vehicles."
-msgstr ""
+msgstr "Broń przeciwpancerna jest wyspecjalizowana przeciwko wszystkim typom pojazdów wroga."
 
 msgid "However, Anti-Tank weapons are less effective against structures, and especially ineffective against infantry."
-msgstr ""
+msgstr "Jest jednak mniej skuteczna przeciwko budowlom, a szczególnie nieskuteczna przeciwko piechocie."
 
 msgid "Generally, Anti-Tank weapons are lightweight, but provide very little hitpoints. Vehicles with these weapons will be more frail than ones equipped with most other weapon types."
-msgstr ""
+msgstr "Zazwyczaj broń przeciwpancerna jest lekka, ale zapewnia bardzo mało punktów wytrzymałości. Pojazdy z taką bronią będą bardziej kruche niż te wyposażone w większość innych rodzajów broni."
 
 msgid "Artillery"
-msgstr ""
+msgstr "Artyleria"
 
 msgid "Artillery weapons are devastating against infantry and most structures."
-msgstr ""
+msgstr "Artyleria jest druzgocąca przeciwko piechocie i większości budowli."
 
 msgid "However, Artillery weapons are less effective against bunkers and tracked vehicles."
-msgstr ""
+msgstr "Jest jednak mniej skuteczna przeciwko bunkrom i pojazdom gąsienicowym."
 
 msgid "Most (but not all) Artillery weapons must be stationary in order to fire. This combined with the very low amount of hitpoints provided by Artillery weapons means Artillery-equipped units are vulnerable on their own."
-msgstr ""
+msgstr "Większość (choć nie całość) artylerii musi stać w miejscu, aby strzelać. W połączeniu z bardzo małą liczbą punktów wytrzymałości, jaką zapewnia artyleria, oznacza to, że jednostki z artylerią są same w sobie podatne na ataki."
 
 msgid "Thus, Artillery weapons are best used to support other units or structures while avoiding direct confrontation."
-msgstr ""
+msgstr "Dlatego artylerię najlepiej wykorzystywać do wspierania innych jednostek lub budowli, unikając bezpośredniej konfrontacji."
 
 msgid "High-Explosive Bombs"
-msgstr ""
+msgstr "Bomby burzące"
 
 msgid "Explosive bombs act similarly to ground-based Artillery weapons (such as Mortars)."
-msgstr ""
+msgstr "Bomby burzące działają podobnie do naziemnej artylerii (takiej jak moździerze)."
 
 msgid "These bombs explode on impact, damaging everything caught in the blast."
-msgstr ""
+msgstr "Bomby te wybuchają przy uderzeniu, raniąc wszystko, co znajdzie się w zasięgu wybuchu."
 
 msgid "Like Artillery weapons, explosive bombs excel at destroying most structures and groups of infantry and light vehicles, but struggle against bunkers and heavily armored tanks."
-msgstr ""
+msgstr "Podobnie jak artyleria, bomby burzące doskonale niszczą większość budowli oraz grupy piechoty i lekkich pojazdów, ale mają problemy z bunkrami i silnie opancerzonymi czołgami."
 
 msgid "Just make sure your own units and structures aren't caught in the blast!"
-msgstr ""
+msgstr "Uważaj tylko, by własne jednostki i budowle nie znalazły się w zasięgu wybuchu!"
 
 msgid "Incendiary Bombs"
-msgstr ""
+msgstr "Bomby zapalające"
 
 msgid "Incendiary bombs act somewhat similarly to ground-based Flamer weapons."
-msgstr ""
+msgstr "Bomby zapalające działają nieco podobnie do naziemnych miotaczy ognia."
 
 msgid "Incendiary bombs deal low damage on impact, but will instantly ignite a large area around the impact site."
-msgstr ""
+msgstr "Bomby zapalające zadają niewielkie obrażenia przy uderzeniu, ale natychmiast podpalają duży obszar wokół miejsca trafienia."
 
 msgid "Enemy units and structures that linger within this area will take a large amount of damage over time."
-msgstr ""
+msgstr "Wrogie jednostki i budowle, które pozostaną na tym obszarze, otrzymają z czasem duże obrażenia."
 
 msgid "Like Flamer weapons, incendiary bombs are excellent againt all unit types and bunkers, but are weak against hardened structures."
-msgstr ""
+msgstr "Podobnie jak miotacze ognia, bomby zapalające doskonale sprawdzają się przeciwko wszystkim typom jednostek i bunkrom, ale są słabe przeciwko wzmocnionym budowlom."
 
 msgid "Bomb Bays"
-msgstr ""
+msgstr "Komory bombowe"
 
 msgid "Bomb bays are a unique weapon type that can only be equipped onto VTOLs."
-msgstr ""
+msgstr "Komory bombowe to wyjątkowy rodzaj broni, który można montować wyłącznie na jednostkach VTOL."
 
 msgid "While their attack range is short and their ammo capacity is low, bomb bays grant bonus hitpoints and generally pack a more powerful payload compared to other VTOL weapons."
-msgstr ""
+msgstr "Choć ich zasięg ataku jest krótki, a pojemność amunicji niewielka, komory bombowe dają dodatkowe punkty wytrzymałości i zazwyczaj przenoszą potężniejszy ładunek niż inna broń VTOL."
 
 msgid "Like all other weapons, different bombs have different effects, strengths, and applications."
-msgstr ""
+msgstr "Jak każda broń, różne bomby mają różne efekty, mocne strony i zastosowania."
 
 msgid "Bunker Buster"
-msgstr ""
+msgstr "Niszczyciel bunkrów"
 
 msgid "The Bunker Buster is a unique weapon that is exceptionally effective against all structures."
-msgstr ""
+msgstr "Niszczyciel bunkrów to wyjątkowa broń, wyjątkowo skuteczna przeciwko wszystkim budowlom."
 
 msgid "However, the Bunker Buster is extremely weak against any non-structure target."
-msgstr ""
+msgstr "Jest jednak skrajnie słaby przeciwko każdemu celowi niebędącemu budowlą."
 
 msgid "Flamer"
-msgstr ""
+msgstr "Miotacz ognia"
 
 msgid "Incendiary \"Flamer\" weapons are effective against infantry and weaker propulsion tanks."
-msgstr ""
+msgstr "Zapalające „miotacze ognia” są skuteczne przeciwko piechocie i czołgom ze słabszym napędem."
 
 msgid "Flamer weapons are also excellent against bunkers and scavenger structures, but weaker against other structures."
-msgstr ""
+msgstr "Miotacze ognia są też doskonałe przeciwko bunkrom i budowlom szabrowników, ale słabsze przeciwko innym budowlom."
 
 msgid "Flamers can \"penetrate\" units, damaging and possibly igniting multiple units in a single burst, thus making Flamer weapons excellent crowd-killers."
-msgstr ""
+msgstr "Miotacze ognia mogą „przenikać” przez jednostki, raniąc i potencjalnie podpalając wiele jednostek jedną salwą, co czyni je doskonałymi do zwalczania tłumów."
 
 msgid "However, due to their short attack ranges, Flamer weapons can be risky to use."
-msgstr ""
+msgstr "Jednak ze względu na krótki zasięg ataku używanie miotaczy ognia może być ryzykowne."
