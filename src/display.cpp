@@ -1193,6 +1193,34 @@ void processMouseClickInput()
 	updateGamepadCursorMagnet();
 }
 
+#if defined(__ANDROID__)
+// Move the camera so that the ground point that was under the finger's previous position is now under its
+// current position (anchor = current position, delta = how far it moved), whatever the zoom, tilt or rotation.
+// Returns false if the screen points do not land on terrain.
+static bool panCameraFollowingFinger(float anchorX, float anchorY, float dX, float dY)
+{
+	const Vector2i cur(static_cast<int>(std::lround(anchorX)), static_cast<int>(std::lround(anchorY)));
+	const Vector2i prev(static_cast<int>(std::lround(anchorX - dX)), static_cast<int>(std::lround(anchorY - dY)));
+	if (cur == prev)
+	{
+		return true; // less than a pixel: nothing visible to move
+	}
+	Vector2i worldPrev(0, 0), worldCur(0, 0);
+	SDWORD tileXPrev = -1, tileYPrev = -1, tileXCur = -1, tileYCur = -1;
+	screenCoordToWorld(prev, worldPrev, tileXPrev, tileYPrev);
+	screenCoordToWorld(cur, worldCur, tileXCur, tileYCur);
+	if (tileXPrev < 0 || tileYPrev < 0 || tileXCur < 0 || tileYCur < 0)
+	{
+		return false;
+	}
+	playerPos.p.x += worldPrev.x - worldCur.x;
+	playerPos.p.z += worldPrev.y - worldCur.y;
+	setWarCamActive(false); // Don't let this thing override the user trying to scroll.
+	CheckScrollLimits(gameWorld.map);
+	return true;
+}
+#endif
+
 void processGestureInput()
 {
 	// don't want to process gestures whilst in the Intelligence Screen
@@ -1224,6 +1252,38 @@ void processGestureInput()
 
 	// consume pan gesture updates and continuous edge scrolling
 	auto panDeltaUpdate = consumePanGestureDeltaUpdate();
+#if defined(__ANDROID__)
+	// Finger drag (plus the glide that follows a flick): the ground point under the finger stays under the finger.
+	if (auto flingDelta = consumeTouchFlingDelta())
+	{
+		auto combinedDelta = panDeltaUpdate.value_or(PanGestureDeltaScreenPts{0.f, 0.f});
+		combinedDelta.deltaX += flingDelta->deltaX;
+		combinedDelta.deltaY += flingDelta->deltaY;
+		panDeltaUpdate = combinedDelta;
+	}
+	if (panDeltaUpdate && bPanTouchGesture)
+	{
+		if (panDeltaUpdate->deltaX != 0.f || panDeltaUpdate->deltaY != 0.f)
+		{
+			const auto anchor = getTouchPanAnchor();
+			if (!panCameraFollowingFinger(anchor.x, anchor.y, panDeltaUpdate->deltaX, panDeltaUpdate->deltaY))
+			{
+				// Anchor is off the terrain: fall back to the old approximation
+				const double panZoomFactor = 1.0 + ((getViewDistance() - MINDISTANCE) / static_cast<double>(MAXDISTANCE - MINDISTANCE));
+				const double worldDeltaX = panDeltaUpdate->deltaX * panZoomFactor;
+				const double worldDeltaY = panDeltaUpdate->deltaY * panZoomFactor;
+				const double rot = static_cast<double>(-playerPos.r.y) * (M_PI / 32768.0);
+				playerPos.p.x -= static_cast<int>(cos(rot) * worldDeltaX - sin(rot) * worldDeltaY);
+				playerPos.p.z -= static_cast<int>(sin(rot) * worldDeltaX + cos(rot) * worldDeltaY);
+				setWarCamActive(false);
+				CheckScrollLimits(gameWorld.map);
+			}
+		}
+		processedGesture = true;
+	}
+	// Edge scrolling keeps its previous behaviour
+	panDeltaUpdate = consumeTouchEdgeScrollDelta();
+#else
 	if (auto edgeScrollDelta = consumeTouchEdgeScrollDelta())
 	{
 		auto combinedDelta = panDeltaUpdate.value_or(PanGestureDeltaScreenPts{0.f, 0.f});
@@ -1231,6 +1291,7 @@ void processGestureInput()
 		combinedDelta.deltaY += edgeScrollDelta->deltaY;
 		panDeltaUpdate = combinedDelta;
 	}
+#endif
 	if (panDeltaUpdate)
 	{
 		if (bPanTouchGesture)
