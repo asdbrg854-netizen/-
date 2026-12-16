@@ -249,6 +249,15 @@ optional<PanGestureDeltaScreenPts> consumePanGestureDeltaUpdate();
 /** Android touch gestures: camera rotation, edge scroll, click suppression, and long press. */
 optional<float> consumeTouchCameraRotationDelta();
 optional<PanGestureDeltaScreenPts> consumeTouchEdgeScrollDelta();
+/** Android: momentum ("fling") scrolling that continues after a one-finger map drag is released. */
+optional<PanGestureDeltaScreenPts> consumeTouchFlingDelta();
+/** Android: where the dragging finger (or the centre of the two fingers) is, in logical screen pixels. */
+struct TouchPanAnchorScreenPts
+{
+	float x;
+	float y;
+};
+TouchPanAnchorScreenPts getTouchPanAnchor();
 bool consumeTouchGestureClickSuppression();
 bool consumeTouchLongPressRequest();
 void synthesizeTouchRightClick();

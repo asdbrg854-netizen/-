@@ -976,6 +976,21 @@ void RadarWidget::released(W_CONTEXT *context, WIDGET_KEY key)
 	m_handlingDrag = false;
 }
 
+#if defined(__ANDROID__)
+// Touch input: a finger on the minimap moves the camera there immediately (see main_sdl.cpp).
+bool androidTouchRadarHit(int x, int y)
+{
+	return pRadarWidget != nullptr && radarVisible() && CoordInRadar(x, y);
+}
+
+void androidTouchRadarJump(int x, int y)
+{
+	int PosX, PosY;
+	CalcRadarPosition(gameWorld.map, x, y, &PosX, &PosY);
+	setViewPos(PosX, PosY, true);
+}
+#endif
+
 bool isMouseOverRadar()
 {
 	if (!pRadarWidget) { return false; }

@@ -39,6 +39,10 @@
 #include "src/warzoneconfig.h"
 #include "src/game.h"
 #include "src/main.h"
+#if defined(__ANDROID__)
+bool androidTouchRadarHit(int x, int y);  // src/radar.cpp
+void androidTouchRadarJump(int x, int y); // src/radar.cpp
+#endif
 #include "gfx_api_sdl.h"
 #include "gfx_api_gl_sdl.h"
 #include "sdl_backend_private.h"
@@ -311,10 +315,10 @@ static constexpr Uint64 kAndroidTapMaxMs = 300;    // was 200: slower deliberate
 static constexpr Uint64 kAndroidHoldMs = 300;      // hold this long: release = command (right-click), drag = box select
 // Two-finger gesture lock: decide once whether the gesture is zoom, rotate or pan, then apply only that.
 // (Without this, the natural twist and drift of two fingers rotated/moved the camera while pinch-zooming.)
-static constexpr float kAndroidZoomStartPx = 12.f;     // finger spread change that starts a zoom
-static constexpr float kAndroidRotateStartPx = 36.f;   // arc length that starts a rotation...
+static constexpr float kAndroidZoomStartPx = 6.f;      // finger spread change that starts a zoom (was 12: felt laggy; the gesture catches up on the distance so nothing is lost)
+static constexpr float kAndroidRotateStartPx = 28.f;   // arc length that starts a rotation... (was 36)
 static constexpr float kAndroidRotateDominance = 2.5f; // ...and it must beat the zoom amount by this factor
-static constexpr float kAndroidPanStartPx = 28.f;      // two-finger centre movement that starts a pan
+static constexpr float kAndroidPanStartPx = 14.f;      // two-finger centre movement that starts a pan (was 28)
 static constexpr float kAndroidRotateGain = 0.7f;      // rotation speed relative to the finger twist
 enum class AndroidTwoFingerMode { Undecided, ZoomPan, Rotate, PanOnly };
 static AndroidTwoFingerMode androidTwoFingerMode = AndroidTwoFingerMode::Undecided;
@@ -324,6 +328,29 @@ static float androidTwoFingerStartAngle = 0.f;
 static float androidTwoFingerStartCenterX = 0.f; // normalized 0..1
 static float androidTwoFingerStartCenterY = 0.f;
 static const Vector2i kAndroidOffscreenPos(-10000, -10000);
+// Map drag feel (like Rise of Kingdoms): the ground follows the finger 1:1 and keeps gliding after a flick.
+static constexpr float kAndroidFlingMinSpeedPx = 250.f;   // px/s at release needed to start a glide
+static constexpr float kAndroidFlingMaxSpeedPx = 5500.f;  // cap, px/s
+static constexpr float kAndroidFlingStopSpeedPx = 40.f;   // glide ends below this, px/s
+static constexpr float kAndroidFlingTimeConstantS = 0.40f; // bigger = glides longer
+static constexpr Uint64 kAndroidFlingSampleWindowMs = 110; // measure release speed over this window
+static constexpr Uint64 kAndroidFlingStaleMs = 70;         // finger rested this long before lifting: no glide
+struct AndroidPanSample
+{
+	Uint64 ticks;
+	float x; // logical px
+	float y;
+};
+static AndroidPanSample androidPanSamples[8];
+static unsigned androidPanSampleCount = 0;
+static bool androidFlingActive = false;
+static float androidFlingVx = 0.f; // px/s, finger-movement convention
+static float androidFlingVy = 0.f;
+static Uint64 androidFlingLastTicks = 0;
+static float androidPanAnchorX = 0.5f; // normalized 0..1
+static float androidPanAnchorY = 0.5f;
+// A touch that starts on the minimap moves the camera there (tap = jump, drag = scrub) instead of ordering units.
+static bool androidTouchRadarActive = false;
 #endif
 static unsigned int androidTouchReleaseSuppressionFrames = 0;
 static optional<float> androidTouchRotationCumulative = nullopt;
@@ -1886,9 +1913,11 @@ static bool androidTouchPointIsNearEdge(const TrackedFinger &finger)
 	return x <= edgeBand || y <= edgeBand || x >= static_cast<float>(screenWidth) - edgeBand || y >= static_cast<float>(screenHeight) - edgeBand;
 }
 
-static void androidTouchAccumulatePan(float dx, float dy)
+static void androidTouchAccumulatePan(float dx, float dy, float anchorX, float anchorY)
 {
 	if (screenWidth == 0 || screenHeight == 0) return;
+	androidPanAnchorX = anchorX;
+	androidPanAnchorY = anchorY;
 	auto delta = panScreenPointsCumulative.value_or(PanGestureDeltaScreenPts{0.f, 0.f});
 	delta.deltaX += dx * screenWidth;
 	delta.deltaY += dy * screenHeight;
@@ -1934,9 +1963,46 @@ static void androidTouchVibrate(int milliseconds)
 	env->DeleteLocalRef(activity);
 }
 
+static void androidTouchRecordPanSample(const TrackedFinger &finger, Uint64 now)
+{
+	if (androidPanSampleCount == 8)
+	{
+		for (unsigned i = 1; i < 8; ++i) androidPanSamples[i - 1] = androidPanSamples[i];
+		androidPanSampleCount = 7;
+	}
+	androidPanSamples[androidPanSampleCount++] = {now, finger.currentX * static_cast<float>(screenWidth), finger.currentY * static_cast<float>(screenHeight)};
+}
+
+// Called when a dragging finger is lifted: measure its speed and keep the map gliding.
+static void androidTouchStartFling(Uint64 now)
+{
+	androidFlingActive = false;
+	if (androidPanSampleCount < 2) return;
+	const AndroidPanSample &last = androidPanSamples[androidPanSampleCount - 1];
+	if (now < last.ticks || now - last.ticks > kAndroidFlingStaleMs) return;
+	unsigned first = androidPanSampleCount - 1;
+	while (first > 0 && last.ticks - androidPanSamples[first - 1].ticks <= kAndroidFlingSampleWindowMs) --first;
+	const AndroidPanSample &a = androidPanSamples[first];
+	const float dt = static_cast<float>(last.ticks - a.ticks) / 1000.f;
+	if (dt < 0.016f) return;
+	float vx = (last.x - a.x) / dt;
+	float vy = (last.y - a.y) / dt;
+	const float speed = std::hypot(vx, vy);
+	if (speed < kAndroidFlingMinSpeedPx) return;
+	if (speed > kAndroidFlingMaxSpeedPx)
+	{
+		vx *= kAndroidFlingMaxSpeedPx / speed;
+		vy *= kAndroidFlingMaxSpeedPx / speed;
+	}
+	androidFlingVx = vx;
+	androidFlingVy = vy;
+	androidFlingLastTicks = now;
+	androidFlingActive = true;
+}
+
 static void androidTouchUpdateHoldGesture()
 {
-	if (!androidTouchGameIsActive() || touchPoints.size() != 1 || androidTouchGestureConsumed) return;
+	if (!androidTouchGameIsActive() || touchPoints.size() != 1 || androidTouchGestureConsumed || androidTouchRadarActive) return;
 	auto &finger = touchPoints.front();
 	if (finger.movedBeyondTapDeadzone) return;
 	const Uint64 now = SDL_GetTicks();
@@ -1972,8 +2038,11 @@ static void inputHandleAndroidTouchFingerEvent(const SDL_TouchFingerEvent &event
 	case SDL_EVENT_FINGER_DOWN:
 	{
 		lastPointerInputWasTouch = true;
+		androidFlingActive = false; // touching the screen stops a glide, like every modern map game
 		if (touchPoints.empty())
 		{
+			androidPanSampleCount = 0;
+			androidTouchRadarActive = false;
 			androidTouchGestureConsumed = false;
 			androidTouchSingleFingerPan = false;
 			androidTouchPanReleasePending = false;
@@ -1999,6 +2068,21 @@ static void inputHandleAndroidTouchFingerEvent(const SDL_TouchFingerEvent &event
 			// A second finger turns the touch into a gesture: cancel the menu press without clicking.
 			androidTouchMenuPressActive = false;
 			inputSetMouseButton(MOUSE_LMB, false, kAndroidOffscreenPos);
+		}
+		if (gameActive && touchPoints.size() == 1)
+		{
+			const auto radarPos = androidTouchLogicalPosition(event.x, event.y);
+			if (androidTouchRadarHit(radarPos.x, radarPos.y))
+			{
+				// Touching the minimap: jump the camera there right away (drag to scrub). No unit order, no tap click.
+				androidTouchRadarActive = true;
+				androidTouchGestureConsumed = true;
+				androidTouchRadarJump(radarPos.x, radarPos.y);
+			}
+		}
+		else if (touchPoints.size() == 2)
+		{
+			androidTouchRadarActive = false; // a second finger turns it into a camera gesture
 		}
 		if (touchPoints.size() == 2 && androidTouchBoxSelectActive)
 		{
@@ -2031,7 +2115,12 @@ static void inputHandleAndroidTouchFingerEvent(const SDL_TouchFingerEvent &event
 		const float travelledX = (fingerIt->currentX - fingerIt->startX) * screenWidth;
 		const float travelledY = (fingerIt->currentY - fingerIt->startY) * screenHeight;
 		if (travelledX * travelledX + travelledY * travelledY > kAndroidTapMovePx * kAndroidTapMovePx) fingerIt->movedBeyondTapDeadzone = true;
-		if (gameActive && touchPoints.size() == 1)
+		bool androidPanStartedThisEvent = false;
+		if (gameActive && touchPoints.size() == 1 && androidTouchRadarActive)
+		{
+			androidTouchRadarJump(position.x, position.y);
+		}
+		else if (gameActive && touchPoints.size() == 1)
 		{
 			if (fingerIt->movedBeyondTapDeadzone && !androidTouchGestureConsumed)
 			{
@@ -2051,11 +2140,20 @@ static void inputHandleAndroidTouchFingerEvent(const SDL_TouchFingerEvent &event
 				else
 				{
 					androidTouchSingleFingerPan = true;
+					androidPanStartedThisEvent = true;
+					androidPanSampleCount = 0;
+					// Catch up on the distance travelled inside the tap dead zone, so the map does not lag
+					// behind the finger by that distance.
+					androidTouchAccumulatePan(fingerIt->currentX - fingerIt->startX, fingerIt->currentY - fingerIt->startY, fingerIt->currentX, fingerIt->currentY);
 				}
 			}
 			if (androidTouchSingleFingerPan)
 			{
-				androidTouchAccumulatePan(fingerIt->currentX - fingerIt->previousX, fingerIt->currentY - fingerIt->previousY);
+				if (!androidPanStartedThisEvent)
+				{
+					androidTouchAccumulatePan(fingerIt->currentX - fingerIt->previousX, fingerIt->currentY - fingerIt->previousY, fingerIt->currentX, fingerIt->currentY);
+				}
+				androidTouchRecordPanSample(*fingerIt, now);
 			}
 			if (!fingerIt->movedBeyondTapDeadzone && androidTouchPointIsNearEdge(*fingerIt))
 			{
@@ -2132,12 +2230,12 @@ static void inputHandleAndroidTouchFingerEvent(const SDL_TouchFingerEvent &event
 					|| (panPx >= kAndroidPanStartPx && panPx >= 0.8f * std::max(zoomPx, rotatePx))))
 			{
 				androidTwoFingerPanLatched = true;
-				androidTouchAccumulatePan(centerX - androidTwoFingerStartCenterX, centerY - androidTwoFingerStartCenterY); // catch up
+				androidTouchAccumulatePan(centerX - androidTwoFingerStartCenterX, centerY - androidTwoFingerStartCenterY, centerX, centerY); // catch up
 			}
 			else if (androidTwoFingerPanLatched && !decidedNow)
 			{
 				androidTouchAccumulatePan((f1.currentX + f2.currentX - f1.previousX - f2.previousX) * 0.5f,
-					(f1.currentY + f2.currentY - f1.previousY - f2.previousY) * 0.5f);
+					(f1.currentY + f2.currentY - f1.previousY - f2.previousY) * 0.5f, centerX, centerY);
 			}
 		}
 		break;
@@ -2187,8 +2285,14 @@ static void inputHandleAndroidTouchFingerEvent(const SDL_TouchFingerEvent &event
 			}
 		}
 		if (canceled) androidTouchGestureConsumed = true;
+		if (lastFinger && androidTouchRadarActive)
+		{
+			androidTouchRadarActive = false;
+			androidTouchGestureConsumed = true;
+		}
 		if (lastFinger && androidTouchSingleFingerPan)
 		{
+			if (!canceled) androidTouchStartFling(now);
 			androidTouchSingleFingerPan = false;
 			androidTouchPanReleasePending = true;
 			panActive = true;
@@ -2373,6 +2477,40 @@ optional<float> consumeTouchCameraRotationDelta()
 	return result;
 #else
 	return nullopt;
+#endif
+}
+
+optional<PanGestureDeltaScreenPts> consumeTouchFlingDelta()
+{
+#if defined(__ANDROID__)
+	if (!androidFlingActive) return nullopt;
+	if (!androidTouchGameIsActive() || !touchPoints.empty() || screenWidth == 0 || screenHeight == 0)
+	{
+		androidFlingActive = false;
+		return nullopt;
+	}
+	const Uint64 now = SDL_GetTicks();
+	const float dt = std::min(0.05f, static_cast<float>(now >= androidFlingLastTicks ? now - androidFlingLastTicks : 0) / 1000.f);
+	androidFlingLastTicks = now;
+	if (dt <= 0.f) return PanGestureDeltaScreenPts{0.f, 0.f};
+	const float decay = std::exp(-dt / kAndroidFlingTimeConstantS);
+	const float distanceFactor = kAndroidFlingTimeConstantS * (1.f - decay); // integral of exp(-t/tau) over dt
+	PanGestureDeltaScreenPts delta{androidFlingVx * distanceFactor, androidFlingVy * distanceFactor};
+	androidFlingVx *= decay;
+	androidFlingVy *= decay;
+	if (std::hypot(androidFlingVx, androidFlingVy) < kAndroidFlingStopSpeedPx) androidFlingActive = false;
+	return delta;
+#else
+	return nullopt;
+#endif
+}
+
+TouchPanAnchorScreenPts getTouchPanAnchor()
+{
+#if defined(__ANDROID__)
+	return TouchPanAnchorScreenPts{androidPanAnchorX * static_cast<float>(screenWidth), androidPanAnchorY * static_cast<float>(screenHeight)};
+#else
+	return TouchPanAnchorScreenPts{static_cast<float>(screenWidth) * 0.5f, static_cast<float>(screenHeight) * 0.5f};
 #endif
 }
 
