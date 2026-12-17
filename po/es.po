@@ -2949,19 +2949,19 @@ msgid "System locale"
 msgstr "Idioma del sistema"
 
 msgid "This host has disallowed joins from certain hosting providers, VPNs, and/or proxies."
-msgstr "Este anfitrión no permite uniones desde ciertos proveedores de alojamiento, VPN y/o proxies."
+msgstr "Este host no permite uniones desde ciertos proveedores de alojamiento, VPN y/o proxies."
 
 msgid "Please try another room or disable any proxies / VPNs and try again."
 msgstr "Pruebe con otra sala o desactive los proxies / VPN e inténtelo de nuevo."
 
 msgid "Game not found in lobby."
-msgstr "Partida no encontrada en el vestíbulo."
+msgstr "Partida no encontrada en la sala de espera."
 
 msgid "The game may have already started, or the host may have disbanded the game lobby."
 msgstr "Es posible que la partida ya haya comenzado, o que el anfitrión haya disuelto la sala del juego."
 
 msgid "Error hosting game in lobby server"
-msgstr "Error al alojar la partida en el servidor del vestíbulo"
+msgstr "Error al alojar la partida en el servidor de la sala de espera"
 
 #, c-format
 msgid "Make sure port %d can receive incoming connections."
@@ -2996,16 +2996,16 @@ msgid "Client failed to ack player index swap"
 msgstr "El cliente falló al confirmar el intercambio de índice de jugadores"
 
 msgid "Game is listed in the lobby"
-msgstr "La partida figura en el vestíbulo"
+msgstr "La partida figura en la sala de espera"
 
 msgid "Lobby GameId"
-msgstr "ID de partida del vestíbulo"
+msgstr "ID de partida de la sala de espera"
 
 msgid "Game not listed in the lobby."
-msgstr "La partida no figura en el vestíbulo."
+msgstr "La partida no figura en la sala de espera."
 
 msgid "Error connecting to the lobby server."
-msgstr "Error al conectar con el servidor del vestíbulo."
+msgstr "Error al conectar con el servidor de la sala de espera."
 
 msgid "Please check your internet connection, or wait a short while and try hosting again."
 msgstr "Compruebe su conexión a Internet o espere un momento e intente alojar la partida de nuevo."
@@ -3014,10 +3014,10 @@ msgid "Your game will only be accessible via direct connection (or local LAN)."
 msgstr "Su partida solo será accesible mediante conexión directa (o LAN local)."
 
 msgid "Multiplayer lobby support unavailable. Please update your client."
-msgstr "Compatibilidad con el vestíbulo multijugador no disponible. Actualice su cliente."
+msgstr "Compatibilidad con la sala de espera multijugador no disponible. Actualice su cliente."
 
 msgid "Game not listed in the lobby:"
-msgstr "La partida no figura en el vestíbulo:"
+msgstr "La partida no figura en la sala de espera:"
 
 msgid "Failed to create game listing. Check WZ logs."
 msgstr "No se pudo crear el listado de la partida. Revise los registros de WZ."
@@ -7486,13 +7486,13 @@ msgid "Connect directly to IP/hostname as a spectator"
 msgstr "Conectarse como espectador a IP/nombre de máquina directamente"
 
 msgid "Connect to lobby game"
-msgstr "Conectarse a la partida del vestíbulo"
+msgstr "Conectarse a la partida de la sala de espera"
 
 msgid "lobbyGameId"
 msgstr "lobbyGameId"
 
 msgid "Connect to lobby game as a spectator"
-msgstr "Conectarse a la partida del vestíbulo como espectador"
+msgstr "Conectarse a la partida de la sala de espera como espectador"
 
 msgid "Go directly to host screen"
 msgstr "Ir directamente a pantalla de anfitrión"
@@ -10590,7 +10590,7 @@ msgid "Error:"
 msgstr "Error:"
 
 msgid "Message from Lobby:"
-msgstr "Mensaje del vestíbulo:"
+msgstr "Mensaje de la sala de espera:"
 
 msgid "Join Attempt Rejected"
 msgstr "Intento de unión rechazado"
@@ -10629,7 +10629,7 @@ msgid "Error"
 msgstr "Error"
 
 msgid "The host has requested additional verification"
-msgstr "El anfitrión ha solicitado una verificación adicional"
+msgstr "El host ha solicitado una verificación adicional"
 
 msgid "No supported connection details"
 msgstr "No hay detalles de conexión compatibles"
@@ -10641,7 +10641,7 @@ msgid "Synchronizing data with host ..."
 msgstr "Sincronizando datos con el anfitrión ..."
 
 msgid "Waiting for lobby error resolution"
-msgstr "Esperando la resolución del error del vestíbulo"
+msgstr "Esperando la resolución del error de la sala de espera"
 
 msgid "Waiting for join info"
 msgstr "Esperando información de unión"
@@ -11267,7 +11267,7 @@ msgid "Default AI"
 msgstr "IA predeterminada"
 
 msgid "Lobby Options"
-msgstr "Opciones del vestíbulo"
+msgstr "Opciones de la sala de espera"
 
 msgid "Enable IPv6"
 msgstr "Activar IPv6"
@@ -11661,11 +11661,11 @@ msgid "Waiting Room"
 msgstr "Sala de espera"
 
 msgid "Reset Lobby Address to Default"
-msgstr "Restablecer la dirección del vestíbulo a la predeterminada"
+msgstr "Restablecer la dirección de la sala de espera a la predeterminada"
 
 #, c-format
 msgid "Host Name: %s"
-msgstr "Nombre del anfitrión: %s"
+msgstr "Nombre del host: %s"
 
 #, c-format
 msgid "ID: %s"
@@ -11787,16 +11787,16 @@ msgid "Hide IPv6-Only"
 msgstr "Ocultar partidas solo IPv6"
 
 msgid "Host Lobby Options"
-msgstr "Opciones de vestíbulo del anfitrión"
+msgstr "Opciones de sala de espera del host"
 
 msgid "Game must be listed in lobby to support this option."
-msgstr "La partida debe figurar en el vestíbulo para admitir esta opción."
+msgstr "La partida debe figurar en la sala de espera para admitir esta opción."
 
 msgid "This option is not supported by the current lobby."
-msgstr "El vestíbulo actual no admite esta opción."
+msgstr "La sala de espera actual no admite esta opción."
 
 msgid "Awaiting lobby information..."
-msgstr "Esperando información del vestíbulo..."
+msgstr "Esperando información de la sala de espera..."
 
 msgid "Slot Options"
 msgstr "Opciones de casilla"
@@ -11817,13 +11817,13 @@ msgid "Game Options"
 msgstr "Opciones de la partida"
 
 msgid "Lobby Join Options"
-msgstr "Opciones de unión al vestíbulo"
+msgstr "Opciones de unión a la sala de espera"
 
 msgid "Bot Protection"
 msgstr "Protección contra bots"
 
 msgid "Whether automated bots or tools can join or gather host connection info (including your IP address). If you are encountering undesirable joins, spammers, or other abuse, you may wish to enable this option."
-msgstr "Define si bots o herramientas automatizadas pueden unirse u obtener la información de conexión del anfitrión (incluida su dirección IP). Si sufre uniones no deseadas, spammers u otros abusos, puede que le interese activar esta opción."
+msgstr "Define si bots o herramientas automatizadas pueden unirse u obtener la información de conexión del host (incluida su dirección IP). Si sufre uniones no deseadas, spammers u otros abusos, puede que le interese activar esta opción."
 
 msgid "Block Known Bots"
 msgstr "Bloquear bots conocidos"
@@ -11865,22 +11865,22 @@ msgid "Block suspicious connections from hosting provider IPs."
 msgstr "Bloquea las conexiones sospechosas de IP de proveedores de alojamiento."
 
 msgid "Lobby Join Bypass"
-msgstr "Omitir vestíbulo"
+msgstr "Omitir sala de espera"
 
 msgid "Allow clients to bypass lobby join via direct port:ip connection. (May enable trolls to bypass lobby anti-abuse protections.)"
-msgstr "Permite que los clientes eviten el vestíbulo mediante una conexión directa port:ip. (Puede permitir que los trolls omitan las protecciones contra abusos del vestíbulo.)"
+msgstr "Permite que los clientes eviten la sala de espera mediante una conexión directa port:ip. (Puede permitir que los trolls omitan las protecciones contra abusos de la sala de espera.)"
 
 msgid "Allow any IP to direct join. Bypasses lobby anti-abuse protections."
-msgstr "Permite que cualquier IP se una directamente. Omite las protecciones contra abusos del vestíbulo."
+msgstr "Permite que cualquier IP se una directamente. Omite las protecciones contra abusos de la sala de espera."
 
 msgid "(Not Recommended)"
 msgstr "(No recomendado)"
 
 msgid "Do not allow direct joins. Require joining through the lobby."
-msgstr "No permite uniones directas. Hay que unirse a través del vestíbulo."
+msgstr "No permite uniones directas. Hay que unirse a través de la sala de espera."
 
 msgid "Allow local / LAN IPs to direct join. Require others to join through the lobby."
-msgstr "Permite que las IP locales / LAN se unan directamente. Los demás deben unirse a través del vestíbulo."
+msgstr "Permite que las IP locales / LAN se unan directamente. Los demás deben unirse a través de la sala de espera."
 
 msgid "Joined:"
 msgstr "Unido:"

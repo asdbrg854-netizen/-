@@ -2955,13 +2955,13 @@ msgid "Please try another room or disable any proxies / VPNs and try again."
 msgstr "Tente outra sala ou desative quaisquer proxies / VPNs e tente novamente."
 
 msgid "Game not found in lobby."
-msgstr "Jogo não encontrado na sala de espera."
+msgstr "Jogo não encontrado no saguão."
 
 msgid "The game may have already started, or the host may have disbanded the game lobby."
 msgstr "A partida pode já ter começado, ou o anfitrião pode ter fechado o saguão da partida."
 
 msgid "Error hosting game in lobby server"
-msgstr "Erro ao hospedar o jogo no servidor da sala de espera"
+msgstr "Erro ao hospedar o jogo no servidor do saguão"
 
 #, c-format
 msgid "Make sure port %d can receive incoming connections."
@@ -2996,16 +2996,16 @@ msgid "Client failed to ack player index swap"
 msgstr "O cliente não conseguiu confirmar a troca do índice do jogador"
 
 msgid "Game is listed in the lobby"
-msgstr "O jogo está listado na sala de espera"
+msgstr "O jogo está listado no saguão"
 
 msgid "Lobby GameId"
-msgstr "ID do jogo na sala de espera"
+msgstr "ID do jogo no saguão"
 
 msgid "Game not listed in the lobby."
-msgstr "O jogo não está listado na sala de espera."
+msgstr "O jogo não está listado no saguão."
 
 msgid "Error connecting to the lobby server."
-msgstr "Erro ao conectar ao servidor da sala de espera."
+msgstr "Erro ao conectar ao servidor do saguão."
 
 msgid "Please check your internet connection, or wait a short while and try hosting again."
 msgstr "Verifique sua conexão com a internet ou aguarde um instante e tente hospedar novamente."
@@ -3014,10 +3014,10 @@ msgid "Your game will only be accessible via direct connection (or local LAN)."
 msgstr "Seu jogo só estará acessível por conexão direta (ou LAN local)."
 
 msgid "Multiplayer lobby support unavailable. Please update your client."
-msgstr "Suporte à sala de espera multijogador indisponível. Atualize o seu cliente."
+msgstr "Suporte à saguão multijogador indisponível. Atualize o seu cliente."
 
 msgid "Game not listed in the lobby:"
-msgstr "O jogo não está listado na sala de espera:"
+msgstr "O jogo não está listado no saguão:"
 
 msgid "Failed to create game listing. Check WZ logs."
 msgstr "Falha ao criar a listagem do jogo. Verifique os registros do WZ."
@@ -7486,13 +7486,13 @@ msgid "Connect directly to IP/hostname as a spectator"
 msgstr "Conectar diretamente ao IP/nome do anfitrião como um espectador"
 
 msgid "Connect to lobby game"
-msgstr "Conectar ao jogo da sala de espera"
+msgstr "Conectar ao jogo do saguão"
 
 msgid "lobbyGameId"
 msgstr "lobbyGameId"
 
 msgid "Connect to lobby game as a spectator"
-msgstr "Conectar ao jogo da sala de espera como espectador"
+msgstr "Conectar ao jogo do saguão como espectador"
 
 msgid "Go directly to host screen"
 msgstr "Ir diretamente à tela de hospedeiro"
@@ -10590,7 +10590,7 @@ msgid "Error:"
 msgstr "Erro:"
 
 msgid "Message from Lobby:"
-msgstr "Mensagem da sala de espera:"
+msgstr "Mensagem do saguão:"
 
 msgid "Join Attempt Rejected"
 msgstr "Tentativa de adesão rejeitada"
@@ -10641,7 +10641,7 @@ msgid "Synchronizing data with host ..."
 msgstr "Sincronizando dados com o host ..."
 
 msgid "Waiting for lobby error resolution"
-msgstr "Aguardando a resolução do erro da sala de espera"
+msgstr "Aguardando a resolução do erro do saguão"
 
 msgid "Waiting for join info"
 msgstr "Aguardando informações de entrada"
@@ -11267,7 +11267,7 @@ msgid "Default AI"
 msgstr "AI Padrão"
 
 msgid "Lobby Options"
-msgstr "Opções da sala de espera"
+msgstr "Opções do saguão"
 
 msgid "Enable IPv6"
 msgstr "Ativar IPv6"
@@ -11661,7 +11661,7 @@ msgid "Waiting Room"
 msgstr "Sala de Espera"
 
 msgid "Reset Lobby Address to Default"
-msgstr "Redefinir o endereço da sala de espera para o padrão"
+msgstr "Redefinir o endereço do saguão para o padrão"
 
 #, c-format
 msgid "Host Name: %s"
@@ -11787,16 +11787,16 @@ msgid "Hide IPv6-Only"
 msgstr "Ocultar jogos somente IPv6"
 
 msgid "Host Lobby Options"
-msgstr "Opções da sala de espera do anfitrião"
+msgstr "Opções do saguão do anfitrião"
 
 msgid "Game must be listed in lobby to support this option."
-msgstr "O jogo precisa estar listado na sala de espera para oferecer suporte a esta opção."
+msgstr "O jogo precisa estar listado no saguão para oferecer suporte a esta opção."
 
 msgid "This option is not supported by the current lobby."
-msgstr "Esta opção não é compatível com a sala de espera atual."
+msgstr "Esta opção não é compatível com o saguão atual."
 
 msgid "Awaiting lobby information..."
-msgstr "Aguardando informações da sala de espera..."
+msgstr "Aguardando informações do saguão..."
 
 msgid "Slot Options"
 msgstr "Opções de vaga"
@@ -11817,7 +11817,7 @@ msgid "Game Options"
 msgstr "Opções do jogo"
 
 msgid "Lobby Join Options"
-msgstr "Opções de entrada na sala de espera"
+msgstr "Opções de entrada no saguão"
 
 msgid "Bot Protection"
 msgstr "Proteção contra bots"
@@ -11865,22 +11865,22 @@ msgid "Block suspicious connections from hosting provider IPs."
 msgstr "Bloqueia conexões suspeitas de IPs de provedores de hospedagem."
 
 msgid "Lobby Join Bypass"
-msgstr "Ignorar sala de espera"
+msgstr "Ignorar saguão"
 
 msgid "Allow clients to bypass lobby join via direct port:ip connection. (May enable trolls to bypass lobby anti-abuse protections.)"
-msgstr "Permite que os clientes ignorem a sala de espera usando uma conexão direta port:ip. (Pode permitir que trolls ignorem as proteções contra abuso da sala de espera.)"
+msgstr "Permite que os clientes ignorem o saguão usando uma conexão direta port:ip. (Pode permitir que trolls ignorem as proteções contra abuso do saguão.)"
 
 msgid "Allow any IP to direct join. Bypasses lobby anti-abuse protections."
-msgstr "Permite que qualquer IP entre diretamente. Ignora as proteções contra abuso da sala de espera."
+msgstr "Permite que qualquer IP entre diretamente. Ignora as proteções contra abuso do saguão."
 
 msgid "(Not Recommended)"
 msgstr "(Não recomendado)"
 
 msgid "Do not allow direct joins. Require joining through the lobby."
-msgstr "Não permite entradas diretas. É necessário entrar pela sala de espera."
+msgstr "Não permite entradas diretas. É necessário entrar pelo saguão."
 
 msgid "Allow local / LAN IPs to direct join. Require others to join through the lobby."
-msgstr "Permite que IPs locais / de LAN entrem diretamente. Os demais precisam entrar pela sala de espera."
+msgstr "Permite que IPs locais / de LAN entrem diretamente. Os demais precisam entrar pelo saguão."
 
 msgid "Joined:"
 msgstr "Entrou:"

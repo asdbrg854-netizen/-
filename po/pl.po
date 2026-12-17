@@ -2955,13 +2955,13 @@ msgid "Please try another room or disable any proxies / VPNs and try again."
 msgstr "Wypróbuj inny pokój lub wyłącz serwery proxy / VPN i spróbuj ponownie."
 
 msgid "Game not found in lobby."
-msgstr "Nie znaleziono gry w lobby."
+msgstr "Nie znaleziono gry w poczekalni."
 
 msgid "The game may have already started, or the host may have disbanded the game lobby."
 msgstr "Gra została już rozpoczęta lub host zamknął lobby gry."
 
 msgid "Error hosting game in lobby server"
-msgstr "Błąd podczas hostowania gry na serwerze lobby"
+msgstr "Błąd podczas hostowania gry na serwerze poczekalni"
 
 #, c-format
 msgid "Make sure port %d can receive incoming connections."
@@ -2996,16 +2996,16 @@ msgid "Client failed to ack player index swap"
 msgstr ""
 
 msgid "Game is listed in the lobby"
-msgstr "Gra jest widoczna w lobby"
+msgstr "Gra jest widoczna w poczekalni"
 
 msgid "Lobby GameId"
-msgstr "ID gry w lobby"
+msgstr "ID gry w poczekalni"
 
 msgid "Game not listed in the lobby."
-msgstr "Gra nie jest widoczna w lobby."
+msgstr "Gra nie jest widoczna w poczekalni."
 
 msgid "Error connecting to the lobby server."
-msgstr "Błąd połączenia z serwerem lobby."
+msgstr "Błąd połączenia z serwerem poczekalni."
 
 msgid "Please check your internet connection, or wait a short while and try hosting again."
 msgstr "Sprawdź połączenie z internetem lub chwilę poczekaj i spróbuj ponownie utworzyć grę."
@@ -3014,10 +3014,10 @@ msgid "Your game will only be accessible via direct connection (or local LAN)."
 msgstr "Twoja gra będzie dostępna tylko przez bezpośrednie połączenie (lub lokalną sieć LAN)."
 
 msgid "Multiplayer lobby support unavailable. Please update your client."
-msgstr "Obsługa lobby gry wieloosobowej jest niedostępna. Zaktualizuj klienta."
+msgstr "Obsługa poczekalni gry wieloosobowej jest niedostępna. Zaktualizuj klienta."
 
 msgid "Game not listed in the lobby:"
-msgstr "Gra nie jest widoczna w lobby:"
+msgstr "Gra nie jest widoczna w poczekalni:"
 
 msgid "Failed to create game listing. Check WZ logs."
 msgstr "Nie udało się utworzyć wpisu gry. Sprawdź logi WZ."
@@ -7486,13 +7486,13 @@ msgid "Connect directly to IP/hostname as a spectator"
 msgstr ""
 
 msgid "Connect to lobby game"
-msgstr "Połącz z grą z lobby"
+msgstr "Połącz z grą z poczekalni"
 
 msgid "lobbyGameId"
-msgstr "lobbyGameId"
+msgstr "poczekalniGameId"
 
 msgid "Connect to lobby game as a spectator"
-msgstr "Połącz z grą z lobby jako obserwator"
+msgstr "Połącz z grą z poczekalni jako obserwator"
 
 msgid "Go directly to host screen"
 msgstr "Przejdź bezpośrednio do ekranu hosta"
@@ -10604,7 +10604,7 @@ msgid "Error:"
 msgstr ""
 
 msgid "Message from Lobby:"
-msgstr "Wiadomość z lobby:"
+msgstr "Wiadomość z poczekalni:"
 
 msgid "Join Attempt Rejected"
 msgstr ""
@@ -10655,7 +10655,7 @@ msgid "Synchronizing data with host ..."
 msgstr ""
 
 msgid "Waiting for lobby error resolution"
-msgstr "Oczekiwanie na rozwiązanie błędu lobby"
+msgstr "Oczekiwanie na rozwiązanie błędu poczekalni"
 
 msgid "Waiting for join info"
 msgstr "Oczekiwanie na dane dołączenia"
@@ -11285,7 +11285,7 @@ msgid "Default AI"
 msgstr ""
 
 msgid "Lobby Options"
-msgstr "Opcje lobby"
+msgstr "Opcje poczekalni"
 
 msgid "Enable IPv6"
 msgstr "Włącz IPv6"
@@ -11679,7 +11679,7 @@ msgid "Waiting Room"
 msgstr ""
 
 msgid "Reset Lobby Address to Default"
-msgstr "Przywróć domyślny adres lobby"
+msgstr "Przywróć domyślny adres poczekalni"
 
 #, c-format
 msgid "Host Name: %s"
@@ -11805,16 +11805,16 @@ msgid "Hide IPv6-Only"
 msgstr "Ukryj gry tylko IPv6"
 
 msgid "Host Lobby Options"
-msgstr "Opcje lobby hosta"
+msgstr "Opcje poczekalni hosta"
 
 msgid "Game must be listed in lobby to support this option."
-msgstr "Aby ta opcja działała, gra musi być widoczna w lobby."
+msgstr "Aby ta opcja działała, gra musi być widoczna w poczekalni."
 
 msgid "This option is not supported by the current lobby."
-msgstr "Ta opcja nie jest obsługiwana przez bieżące lobby."
+msgstr "Ta opcja nie jest obsługiwana przez bieżącą poczekalnię."
 
 msgid "Awaiting lobby information..."
-msgstr "Oczekiwanie na informacje z lobby..."
+msgstr "Oczekiwanie na informacje z poczekalni..."
 
 msgid "Slot Options"
 msgstr "Opcje slotu"
@@ -11835,7 +11835,7 @@ msgid "Game Options"
 msgstr "Opcje gry"
 
 msgid "Lobby Join Options"
-msgstr "Opcje dołączania przez lobby"
+msgstr "Opcje dołączania przez poczekalnię"
 
 msgid "Bot Protection"
 msgstr "Ochrona przed botami"
@@ -11883,22 +11883,22 @@ msgid "Block suspicious connections from hosting provider IPs."
 msgstr "Blokuje podejrzane połączenia z adresów IP dostawców hostingu."
 
 msgid "Lobby Join Bypass"
-msgstr "Omijanie lobby"
+msgstr "Omijanie poczekalni"
 
 msgid "Allow clients to bypass lobby join via direct port:ip connection. (May enable trolls to bypass lobby anti-abuse protections.)"
-msgstr "Pozwala klientom omijać lobby przez bezpośrednie połączenie port:ip. (Może umożliwić trollom ominięcie zabezpieczeń lobby przed nadużyciami.)"
+msgstr "Pozwala klientom omijać poczekalnię przez bezpośrednie połączenie port:ip. (Może umożliwić trollom ominięcie zabezpieczeń poczekalni przed nadużyciami.)"
 
 msgid "Allow any IP to direct join. Bypasses lobby anti-abuse protections."
-msgstr "Zezwala na bezpośrednie dołączanie z dowolnego adresu IP. Omija zabezpieczenia lobby przed nadużyciami."
+msgstr "Zezwala na bezpośrednie dołączanie z dowolnego adresu IP. Omija zabezpieczenia poczekalni przed nadużyciami."
 
 msgid "(Not Recommended)"
 msgstr "(Niezalecane)"
 
 msgid "Do not allow direct joins. Require joining through the lobby."
-msgstr "Nie zezwala na bezpośrednie dołączanie. Wymagane jest dołączanie przez lobby."
+msgstr "Nie zezwala na bezpośrednie dołączanie. Wymagane jest dołączanie przez poczekalnię."
 
 msgid "Allow local / LAN IPs to direct join. Require others to join through the lobby."
-msgstr "Zezwala na bezpośrednie dołączanie z lokalnych adresów IP / LAN. Pozostali muszą dołączać przez lobby."
+msgstr "Zezwala na bezpośrednie dołączanie z lokalnych adresów IP / LAN. Pozostali muszą dołączać przez poczekalnię."
 
 msgid "Joined:"
 msgstr ""
