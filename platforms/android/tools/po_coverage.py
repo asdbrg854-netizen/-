@@ -49,7 +49,8 @@ def main():
             continue
         catalog = gettext.GNUTranslations(open(path, 'rb'))._catalog
         everything = ids + mobile_ids()
-        missing = [m for m in everything if not catalog.get(m)]
+        # Plural-form messages are stored under the key (msgid, form) in the catalog
+        missing = [m for m in everything if not (catalog.get(m) or catalog.get((m, 0)))]
         rows.append((lang, len(everything) - len(missing), len(everything)))
         if show_missing:
             for m in missing:
