@@ -1,0 +1,1539 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: warzone2100\n"
+"Report-Msgid-Bugs-To: warzone2100-project@lists.sourceforge.net\n"
+"POT-Creation-Date: 2025-11-26 19:48+0000\n"
+"PO-Revision-Date: 2026-12-15 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: Korean\n"
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. TRANSLATORS:
+#. The guide topic title - please maintain original capitalization
+#: po/guide/extracted/wz2100-general-artifacts.txt:3
+msgid "Artifacts"
+msgstr "유물"
+
+#: po/guide/extracted/wz2100-general-artifacts.txt:4
+msgid "As you progress through the campaign, you will collect Artifacts from enemy bases (and specific enemy units)."
+msgstr "캠페인을 진행하면서 적 기지(그리고 특정 적 유닛)에서 유물을 수집하게 됩니다."
+
+#: po/guide/extracted/wz2100-general-artifacts.txt:5
+msgid "These will unlock valuable technologies that you can research in a Research Facility."
+msgstr "유물은 연구 시설에서 연구할 수 있는 귀중한 기술을 해금해 줍니다."
+
+#: po/guide/extracted/wz2100-general-artifacts.txt:6
+msgid "Artifacts are small white boxes with a green indicator above, and can be picked up by moving any unit close enough."
+msgstr "유물은 위에 녹색 표시가 있는 작은 흰색 상자이며, 아무 유닛이나 충분히 가까이 이동시키면 획득할 수 있습니다."
+
+#: po/guide/extracted/wz2100-general-artifacts.txt:7
+msgid "All artifacts must be picked up as part of each level's victory conditions."
+msgstr "각 레벨의 승리 조건으로 모든 유물을 획득해야 합니다."
+
+#. TRANSLATORS:
+#. The guide topic title - please maintain original capitalization
+#: po/guide/extracted/wz2100-general-backstory.txt:3
+msgid "Backstory"
+msgstr "배경 이야기"
+
+#: po/guide/extracted/wz2100-general-backstory.txt:4
+msgid "In the late 21st century, NASDA (the North American Strategic Defense Agency) developed and deployed a massive missile defense system, including a network of nuclear-equipped satellites and ground-based launch sites."
+msgstr "21세기 후반, NASDA(북미 전략 방위청)는 핵무기를 탑재한 위성망과 지상 발사 기지를 포함한 거대한 미사일 방어 체계를 개발해 배치했습니다."
+
+#: po/guide/extracted/wz2100-general-backstory.txt:5
+msgid "However, during a routine maintenance check, something went terribly wrong..."
+msgstr "하지만 정기 점검 도중 무언가 끔찍하게 잘못되고 말았습니다..."
+
+#: po/guide/extracted/wz2100-general-backstory.txt:6
+msgid "The Collapse came fast and hard. Following a technical error in the satellite defense system, nuclear warheads were ﬁred at major cites across the world."
+msgstr "붕괴는 빠르고 가혹하게 찾아왔습니다. 위성 방어 체계의 기술적 오류로 전 세계 주요 도시에 핵탄두가 발사되었습니다."
+
+#: po/guide/extracted/wz2100-general-backstory.txt:7
+msgid "Minutes later, ground based sites ﬁred in response to the launch. Millions died as nuclear ﬁrestorms wiped out the world’s cities. Billions more died as plagues and epidemics swept away what remained of civilization."
+msgstr "몇 분 뒤 지상 기지들이 이에 대응해 발사했습니다. 핵 화염 폭풍이 세계의 도시들을 쓸어버리며 수백만 명이 죽었고, 역병과 전염병이 문명의 잔재를 휩쓸면서 수십억 명이 더 목숨을 잃었습니다."
+
+#: po/guide/extracted/wz2100-general-backstory.txt:8
+msgid "Less than a million people survived the Collapse."
+msgstr "붕괴에서 살아남은 사람은 100만 명도 채 되지 않았습니다."
+
+#: po/guide/extracted/wz2100-general-backstory.txt:9
+msgid "Earth broke into hundreds of small scavenger bands battling each other for the remnants of the former civilization. Only a few had the vision to attempt to rebuild a new world from the ashes."
+msgstr "지구는 옛 문명의 잔해를 두고 서로 싸우는 수백 개의 작은 약탈자 무리로 갈라졌습니다. 재 속에서 새로운 세상을 다시 세우려는 비전을 가진 이들은 극소수에 불과했습니다."
+
+#: po/guide/extracted/wz2100-general-backstory.txt:10
+msgid "## Present Day:"
+msgstr "## 현재:"
+
+#: po/guide/extracted/wz2100-general-backstory.txt:11
+msgid "The player (referred to as \"the Commander\") is part of a group of survivors that sought shelter in a military base in the Rocky Mountains."
+msgstr "플레이어(\"사령관\"이라 불림)는 로키산맥의 군사 기지로 피신한 생존자 집단의 일원입니다."
+
+#: po/guide/extracted/wz2100-general-backstory.txt:12
+msgid "They emerge from the base with the goal of rebuilding the world, adopting the name \"The Project\"."
+msgstr "그들은 세상을 재건한다는 목표로 기지를 나서며 \"프로젝트\"라는 이름을 택합니다."
+
+#: po/guide/extracted/wz2100-general-backstory.txt:13
+msgid "The Project dispatches three teams with the objective of reclaiming artifacts, thus allowing the research and application of pre-Collapse technologies."
+msgstr "프로젝트는 유물을 회수하기 위해 세 개의 팀을 파견하며, 이를 통해 붕괴 이전의 기술을 연구하고 활용할 수 있게 됩니다."
+
+#: po/guide/extracted/wz2100-general-backstory.txt:14
+msgid "- Team Alpha is sent to an Arizona desert location southeast of Project HQ"
+msgstr "- 알파 팀은 프로젝트 본부 남동쪽의 애리조나 사막 지역으로 파견됩니다"
+
+#: po/guide/extracted/wz2100-general-backstory.txt:15
+msgid "- Beta team is sent to the remains of Chicago"
+msgstr "- 베타 팀은 시카고의 잔해로 파견됩니다"
+
+#: po/guide/extracted/wz2100-general-backstory.txt:16
+msgid "- Gamma team is sent into the northern Rockies in Colorado"
+msgstr "- 감마 팀은 콜로라도 북부 로키산맥으로 파견됩니다"
+
+#. TRANSLATORS:
+#. The guide topic title - please maintain original capitalization
+#: po/guide/extracted/wz2100-general-commandpanel.txt:3
+msgid "Command Panel"
+msgstr "명령 패널"
+
+#: po/guide/extracted/wz2100-general-commandpanel.txt:4
+msgid "There are six different command panel interfaces, plus a central button. You open up a command interface by pressing the appropriate button."
+msgstr "여섯 가지 명령 패널 인터페이스와 중앙 버튼이 있습니다. 해당 버튼을 눌러 명령 인터페이스를 엽니다."
+
+#: po/guide/extracted/wz2100-general-commandpanel.txt:5
+msgid "The middle / central button closes any open command interface."
+msgstr "가운데 / 중앙 버튼은 열려 있는 모든 명령 인터페이스를 닫습니다."
+
+#. TRANSLATORS:
+#. The guide topic title - please maintain original capitalization
+#: po/guide/extracted/wz2100-general-defendingbase.txt:3
+msgid "Defending Your Base"
+msgstr "기지 방어하기"
+
+#: po/guide/extracted/wz2100-general-defendingbase.txt:4
+msgid "In Warzone 2100, your home base persists throughout the campaign."
+msgstr "Warzone 2100에서 본거지는 캠페인 내내 유지됩니다."
+
+#: po/guide/extracted/wz2100-general-defendingbase.txt:5
+msgid "As such, preparing for the future defense of your home base is essential."
+msgstr "따라서 본거지를 앞으로 방어할 준비를 하는 것이 필수적입니다."
+
+#: po/guide/extracted/wz2100-general-defendingbase.txt:6
+msgid "While units are obviously helpful to defend your base, the design of your base is also critical."
+msgstr "유닛도 기지 방어에 분명 도움이 되지만, 기지의 설계 또한 매우 중요합니다."
+
+#: po/guide/extracted/wz2100-general-defendingbase.txt:7
+msgid "Build defensive structures that provide cover, restrict access, sense enemies, and dispense damage, so that you can better counter enemy attacks."
+msgstr "엄폐물을 제공하고, 접근을 제한하고, 적을 감지하고, 피해를 입히는 방어 구조물을 지어 적의 공격에 더 잘 대응하세요."
+
+#. TRANSLATORS:
+#. The guide topic title - please maintain original capitalization
+#: po/guide/extracted/wz2100-general-intelmap.txt:3
+msgid "Intelligence Display"
+msgstr "보도 디스플레이"
+
+#: po/guide/extracted/wz2100-general-intelmap.txt:4
+msgid "The Intelligence Display is where you can find your current mission objectives, replay your current mission briefing, and read more about completed research projects."
+msgstr "보도 디스플레이에서는 현재 임무 목표를 확인하고, 현재 임무 브리핑을 다시 보고, 완료한 연구 프로젝트에 대해 더 자세히 읽을 수 있습니다."
+
+#: po/guide/extracted/wz2100-general-intelmap.txt:5
+msgid "When you open the Intelligence Display, two rows of icons appear on the bottom of the screen."
+msgstr "보도 디스플레이를 열면 화면 하단에 두 줄의 아이콘이 나타납니다."
+
+#: po/guide/extracted/wz2100-general-intelmap.txt:6
+msgid "Selecting an icon will display information about that research or mission objective in the middle of the screen."
+msgstr "아이콘을 선택하면 해당 연구 또는 임무 목표에 대한 정보가 화면 중앙에 표시됩니다."
+
+#. TRANSLATORS:
+#. The guide topic title - please maintain original capitalization
+#: po/guide/extracted/wz2100-general-missiontimer.txt:3
+msgid "Using the Mission Timer"
+msgstr "임무 타이머 사용하기"
+
+#: po/guide/extracted/wz2100-general-missiontimer.txt:4
+msgid "Much of the time, you'll be on the clock. Sometimes, you'll find yourself wishing you had more time. Other times you might think you have too much."
+msgstr "대부분의 시간 동안 시간에 쫓기게 됩니다. 때로는 시간이 더 있었으면 하고 바랄 때도 있고, 반대로 너무 많다고 느낄 때도 있습니다."
+
+#: po/guide/extracted/wz2100-general-missiontimer.txt:5
+msgid "There are always smart ways to make use of extra time to prepare for battles ahead."
+msgstr "남는 시간을 앞으로의 전투를 준비하는 데 똑똑하게 활용할 방법은 언제나 있습니다."
+
+#: po/guide/extracted/wz2100-general-missiontimer.txt:6
+msgid "Whether it's completing new research, building defenses, or recycling & replacing units with new weapons and technologies... don't let good time go to waste."
+msgstr "새로운 연구를 마치든, 방어 시설을 짓든, 유닛을 재활용해 새로운 무기와 기술로 교체하든... 좋은 시간을 낭비하지 마세요."
+
+#: po/guide/extracted/wz2100-general-missiontimer.txt:7
+msgid "(If you have the Timer Power Bonus tweak enabled - which is the default - you don't need to wait out the timer to grant power. You'll automatically be granted the power you would have gained if you'd let the timer run. But the rest of the uses still apply!)"
+msgstr "(\"타이머 전력 보너스\" 조정이 켜져 있다면(기본값) 전력을 받기 위해 타이머가 끝나길 기다릴 필요가 없습니다. 타이머를 끝까지 돌렸다면 얻었을 전력을 자동으로 받게 됩니다. 하지만 나머지 용도는 그대로 유효합니다!)"
+
+#. TRANSLATORS:
+#. The guide topic title - please maintain original capitalization
+#: po/guide/extracted/wz2100-general-power.txt:3
+msgid "Power"
+msgstr "전력"
+
+#: po/guide/extracted/wz2100-general-power.txt:4
+msgid "In Warzone 2100, power is your key resource."
+msgstr "Warzone 2100에서 전력은 핵심 자원입니다."
+
+#: po/guide/extracted/wz2100-general-power.txt:5
+msgid "You spend power to build structures, manufacture units, and research upgrades / new technology."
+msgstr "전력은 구조물 건설, 유닛 생산, 업그레이드 / 신기술 연구에 사용됩니다."
+
+#: po/guide/extracted/wz2100-general-power.txt:6
+#: po/guide/extracted/wz2100-structures-powergenerator.txt:4
+msgid "Power is generated by Power Generators that are fed by Oil Derricks."
+msgstr "전력은 유정 탑에서 공급받는 전력 발전소가 생산합니다."
+
+#. TRANSLATORS:
+#. The guide topic title - please maintain original capitalization
+#: po/guide/extracted/wz2100-general-researching.txt:3
+msgid "Researching Technology"
+msgstr "기술 연구"
+
+#: po/guide/extracted/wz2100-general-researching.txt:4
+msgid "Researching technologies is accomplished using Research Facilities."
+msgstr "기술 연구는 연구 시설에서 진행합니다."
+
+#: po/guide/extracted/wz2100-general-researching.txt:5
+msgid "When a Research Facility is selected, all available options are displayed on the left side of the screen."
+msgstr "연구 시설을 선택하면 사용 가능한 모든 선택지가 화면 왼쪽에 표시됩니다."
+
+#: po/guide/extracted/wz2100-general-researching.txt:6
+msgid "Each research project requires a certain amount of power and time to complete. The power investment is non-refundable."
+msgstr "각 연구 프로젝트를 완료하려면 일정량의 전력과 시간이 필요합니다. 투입한 전력은 환불되지 않습니다."
+
+#: po/guide/extracted/wz2100-general-researching.txt:7
+msgid "But research progress is never lost, even if the Research Facility is destroyed - the project only needs to be re-assigned to another facility."
+msgstr "하지만 연구 시설이 파괴되어도 연구 진행도는 사라지지 않습니다. 프로젝트를 다른 시설에 다시 지정하기만 하면 됩니다."
+
+#: po/guide/extracted/wz2100-general-researching.txt:8
+msgid "Completing research of a new technology may:"
+msgstr "새로운 기술의 연구를 완료하면 다음과 같은 일이 생길 수 있습니다:"
+
+#: po/guide/extracted/wz2100-general-researching.txt:9
+msgid "- Make available new weapons, structures, unit bodies, propulsion, etc"
+msgstr "- 새로운 무기, 구조물, 유닛 차체, 추진 장치 등이 사용 가능해집니다"
+
+#: po/guide/extracted/wz2100-general-researching.txt:10
+msgid "- Upgrade the effectiveness of existing weapons, structures, unit bodies, etc"
+msgstr "- 기존 무기, 구조물, 유닛 차체 등의 효율이 향상됩니다"
+
+#: po/guide/extracted/wz2100-general-researching.txt:11
+msgid "- Enable the research of additional technologies"
+msgstr "- 추가 기술을 연구할 수 있게 됩니다"
+
+#. TRANSLATORS:
+#. The guide topic title - please maintain original capitalization
+#: po/guide/extracted/wz2100-general.txt:3
+msgid "General"
+msgstr "일반"
+
+#: po/guide/extracted/wz2100-general.txt:4
+msgid "In Warzone 2100, you command the forces of \"The Project\" in a battle to rebuild the world, after mankind has been nearly destroyed by nuclear missiles."
+msgstr "Warzone 2100에서 당신은 핵미사일로 인류가 거의 멸망한 뒤 세상을 재건하기 위해 싸우는 \"프로젝트\"의 군대를 지휘합니다."
+
+#: po/guide/extracted/wz2100-general.txt:5
+msgid "This guide will help walk you through key facets of the game."
+msgstr "이 가이드는 게임의 핵심 요소들을 차근차근 안내해 드립니다."
+
+#: po/guide/extracted/wz2100-general.txt:6
+msgid "(If you are playing the campaign, new guide topics may be unlocked as you progress through the game.)"
+msgstr "(캠페인을 플레이 중이라면 게임을 진행하면서 새로운 가이드 항목이 해금될 수 있습니다.)"
+
+#. TRANSLATORS:
+#. The guide topic title - please maintain original capitalization
+#: po/guide/extracted/wz2100-structures-building.txt:3
+msgid "Building Structures"
+msgstr "구조물 건설"
+
+#: po/guide/extracted/wz2100-structures-building.txt:4
+msgid "Click the \"Build\" button on the Command Panel."
+msgstr "명령 패널에서 \"건축\" 버튼을 누르세요."
+
+#: po/guide/extracted/wz2100-structures-building.txt:5
+msgid "This will open the Structures menu on the left side of screen, with a button for each structure you can build."
+msgstr "화면 왼쪽에 구조물 메뉴가 열리며, 건설할 수 있는 각 구조물마다 버튼이 있습니다."
+
+#: po/guide/extracted/wz2100-structures-building.txt:6
+msgid "Select the desired structure button. A silhouette will appear in the game world - this is where your structure will be placed once you confirm."
+msgstr "원하는 구조물 버튼을 선택하세요. 게임 세계에 윤곽이 나타나며, 확정하면 이 위치에 구조물이 놓입니다."
+
+#: po/guide/extracted/wz2100-structures-building.txt:7
+msgid "Move the silhouette by moving the input device."
+msgstr "입력 장치를 움직여 윤곽을 이동하세요."
+
+#: po/guide/extracted/wz2100-structures-building.txt:8
+msgid "- If a structure is buildable in a location, the silhouette will be colored green when you hover over a location."
+msgstr "- 건설 가능한 위치 위로 이동하면 윤곽이 녹색으로 표시됩니다."
+
+#: po/guide/extracted/wz2100-structures-building.txt:9
+msgid "- If a structure is not buildable in a location, the silhouette will be colored red."
+msgstr "- 건설할 수 없는 위치라면 윤곽이 빨간색으로 표시됩니다."
+
+#: po/guide/extracted/wz2100-structures-building.txt:10
+msgid "Once you've chosen a viable location, select to confirm the placement of the build site. A truck will move to the location and begin construction."
+msgstr "적합한 위치를 정했다면 선택해서 건설 부지 배치를 확정하세요. 트럭이 해당 위치로 이동해 건설을 시작합니다."
+
+#: po/guide/extracted/wz2100-structures-building.txt:11
+msgid "You can order additional trucks to help out (and build the structure faster) by selecting them and ordering them to target the structure under construction."
+msgstr "트럭을 추가로 선택하고 건설 중인 구조물을 목표로 지정하면, 도움을 받아 구조물을 더 빨리 지을 수 있습니다."
+
+#: po/guide/extracted/wz2100-structures-building.txt:12
+msgid "Tip: To build \"walls\" (once they are available), you can click and drag to draw a wall in a line."
+msgstr "팁: \"벽\"(사용 가능해지면)을 지으려면 클릭한 채 드래그해 직선으로 벽을 그릴 수 있습니다."
+
+#. TRANSLATORS:
+#. The guide topic title - please maintain original capitalization
+#: po/guide/extracted/wz2100-structures-cyborgfactory.txt:3
+msgid "Cyborg Factory"
+msgstr "사이보그 공장"
+
+#: po/guide/extracted/wz2100-structures-cyborgfactory.txt:4
+msgid "A Cyborg Factory operates similarly to a standard Factory, but exclusively builds Cyborgs."
+msgstr "사이보그 공장은 일반 공장과 비슷하게 작동하지만 사이보그만 생산합니다."
+
+#: po/guide/extracted/wz2100-structures-cyborgfactory.txt:5
+msgid "Each Factory can build one Cyborg at a time, but you can queue multiple Cyborgs for production."
+msgstr "각 공장은 한 번에 사이보그 한 기만 생산할 수 있지만, 여러 기를 생산 대기열에 넣을 수 있습니다."
+
+#: po/guide/extracted/wz2100-structures-cyborgfactory.txt:6
+msgid "When a Cyborg is produced, it receives the Cyborg Factory’s Unit Orders and proceeds to the factory's Rally Point."
+msgstr "사이보그가 생산되면 사이보그 공장의 유닛 명령을 받아 공장의 집결지로 이동합니다."
+
+#. TRANSLATORS:
+#. The guide topic title - please maintain original capitalization
+#: po/guide/extracted/wz2100-structures-demolishing.txt:3
+msgid "Demolishing Structures"
+msgstr "구조물 철거"
+
+#: po/guide/extracted/wz2100-structures-demolishing.txt:4
+msgid "Demolishing a building is almost as simple as building one."
+msgstr "건물을 철거하는 일은 짓는 것만큼이나 간단합니다."
+
+#: po/guide/extracted/wz2100-structures-demolishing.txt:5
+msgid "Select \"Demolish Structure\" in the Structures menu and click a building to demolish."
+msgstr "구조물 메뉴에서 \"구조물 철거\"를 선택한 뒤 철거할 건물을 클릭하세요."
+
+#: po/guide/extracted/wz2100-structures-demolishing.txt:6
+msgid "A unit will move to the building and destroy it."
+msgstr "유닛 하나가 건물로 이동해 이를 파괴합니다."
+
+#: po/guide/extracted/wz2100-structures-demolishing.txt:7
+msgid "Demolished structures return half the power used to build the structure."
+msgstr "철거한 구조물은 건설에 사용한 전력의 절반을 돌려줍니다."
+
+#. TRANSLATORS:
+#. The guide topic title - please maintain original capitalization
+#: po/guide/extracted/wz2100-structures-factory.txt:3
+msgid "Factory"
+msgstr "공장"
+
+#: po/guide/extracted/wz2100-structures-factory.txt:4
+msgid "A Factory is used to build units. Each Factory can build one unit at a time, but you can queue multiple units for production."
+msgstr "공장은 유닛을 생산하는 데 쓰입니다. 각 공장은 한 번에 유닛 하나만 생산할 수 있지만, 여러 유닛을 생산 대기열에 넣을 수 있습니다."
+
+#: po/guide/extracted/wz2100-structures-factory.txt:5
+msgid "When a unit is produced, it receives the Factory’s Unit Orders and proceeds to the Factory's Rally Point."
+msgstr "유닛이 생산되면 공장의 유닛 명령을 받아 공장의 집결지로 이동합니다."
+
+#: po/guide/extracted/wz2100-structures-factory.txt:6
+msgid "Note: The base Factory is only able to produce units with Light bodies. Factory modules must be discovered and built to upgrade Factory production capabilities."
+msgstr "참고: 기본 공장은 가벼운 차체의 유닛만 생산할 수 있습니다. 공장의 생산 능력을 높이려면 공장 모듈을 발견하고 건설해야 합니다."
+
+#. TRANSLATORS:
+#. The guide topic title - please maintain original capitalization
+#: po/guide/extracted/wz2100-structures-hq.txt:3
+msgid "Command Center"
+msgstr "명령 센터"
+
+#: po/guide/extracted/wz2100-structures-hq.txt:4
+msgid "The Command Center is the headquarters of your base."
+msgstr "명령 센터는 기지의 사령부입니다."
+
+#: po/guide/extracted/wz2100-structures-hq.txt:5
+msgid "It provides access to the mini-map / radar, and the ability to design units."
+msgstr "미니맵 / 레이더를 사용할 수 있게 해 주며, 유닛을 디자인할 수 있게 해 줍니다."
+
+#: po/guide/extracted/wz2100-structures-hq.txt:6
+msgid "To build a Command Center, click the \"Build\" button on the command panel and select the Command Center structure."
+msgstr "명령 센터를 건설하려면 명령 패널의 \"건축\" 버튼을 누르고 명령 센터 구조물을 선택하세요."
+
+#: po/guide/extracted/wz2100-structures-hq.txt:7
+msgid "Then, click where you want your builders to construct it."
+msgstr "그런 다음 건설 유닛이 지을 위치를 클릭하세요."
+
+#. TRANSLATORS:
+#. The guide topic title - please maintain original capitalization
+#: po/guide/extracted/wz2100-structures-modules.txt:3
+msgid "Structure Modules"
+msgstr "구조물 모듈"
+
+#: po/guide/extracted/wz2100-structures-modules.txt:4
+msgid "Power Generators, Factories, and Research Facilities can be upgraded with their respective structure modules."
+msgstr "전력 발전소, 공장, 연구 시설은 각각의 구조물 모듈로 업그레이드할 수 있습니다."
+
+#: po/guide/extracted/wz2100-structures-modules.txt:5
+msgid "Once researched, you can access these modules from the Build menu to apply them to the structures in question."
+msgstr "연구를 마치면 건설 메뉴에서 이 모듈에 접근해 해당 구조물에 적용할 수 있습니다."
+
+#: po/guide/extracted/wz2100-structures-modules.txt:6
+msgid "Alternatively, you can select a Truck or a Combat Engineer and click on the structure in order to begin its construction."
+msgstr "또는 트럭이나 전투 공병을 선택한 뒤 해당 구조물을 클릭해 모듈 건설을 시작할 수도 있습니다."
+
+#: po/guide/extracted/wz2100-structures-modules.txt:7
+msgid "Note: While one of these structures is being upgraded, it will temporarily be unavailable until the upgrade is complete."
+msgstr "참고: 이러한 구조물이 업그레이드되는 동안에는 업그레이드가 끝날 때까지 일시적으로 사용할 수 없습니다."
+
+#: po/guide/extracted/wz2100-structures-modules.txt:8
+msgid "Upgrade Effects:"
+msgstr "업그레이드 효과:"
+
+#: po/guide/extracted/wz2100-structures-modules.txt:9
+msgid "- Power Generator modules increase the rate of power generation"
+msgstr "- 전력 발전소 모듈은 전력 생산 속도를 높입니다"
+
+#: po/guide/extracted/wz2100-structures-modules.txt:10
+msgid "- Factory modules allow the production of Medium and Heavy units, as well as decreasing the time it takes to produce units"
+msgstr "- 공장 모듈은 중형 및 중량 유닛의 생산을 가능하게 하고 유닛 생산 시간을 줄여 줍니다"
+
+#: po/guide/extracted/wz2100-structures-modules.txt:11
+msgid "- Research Facility modules decrease the time needed to complete assigned research projects"
+msgstr "- 연구 시설 모듈은 지정된 연구 프로젝트를 완료하는 데 필요한 시간을 줄여 줍니다"
+
+#. TRANSLATORS:
+#. The guide topic title - please maintain original capitalization
+#: po/guide/extracted/wz2100-structures-oilderrick.txt:3
+msgid "Oil Derrick"
+msgstr "유정 탑"
+
+#: po/guide/extracted/wz2100-structures-oilderrick.txt:4
+msgid "An Oil Derrick can be built by selecting a Truck and targeting an available Oil Resource."
+msgstr "트럭을 선택하고 사용 가능한 석유 자원을 목표로 지정하면 유정 탑을 건설할 수 있습니다."
+
+#: po/guide/extracted/wz2100-structures-oilderrick.txt:5
+msgid "The destruction of an Oil Derrick will temporarily prevent the construction of another at the same spot until the fire subsides."
+msgstr "유정 탑이 파괴되면 불이 꺼질 때까지 같은 자리에 다른 유정 탑을 일시적으로 건설할 수 없습니다."
+
+#: po/guide/extracted/wz2100-structures-oilderrick.txt:6
+msgid "To utilize an Oil Derrick and generate power requires a Power Generator."
+msgstr "유정 탑을 활용해 전력을 생산하려면 전력 발전소가 필요합니다."
+
+#. TRANSLATORS:
+#. The guide topic title - please maintain original capitalization
+#: po/guide/extracted/wz2100-structures-powergenerator.txt:3
+msgid "Power Generator"
+msgstr "전력 발전소"
+
+#: po/guide/extracted/wz2100-structures-powergenerator.txt:5
+msgid "Each Power Generator uses up to 4 Oil Derricks. So, for example, if you have 10 Oil Derricks you would need 3 Power Generators to utilize all of the oil derricks and generate maximum Power."
+msgstr "전력 발전소 하나는 유정 탑을 최대 4개까지 사용합니다. 예를 들어 유정 탑이 10개라면 모든 유정 탑을 활용해 최대 전력을 생산하려면 발전소가 3개 필요합니다."
+
+#: po/guide/extracted/wz2100-structures-powergenerator.txt:6
+msgid "While oil derricks must be built on oil resources, Power Generators can be built anywhere on the map. But keep in mind: additional generators beyond one for every 4 derricks will provide no benefit."
+msgstr "유정 탑은 석유 자원 위에 지어야 하지만, 전력 발전소는 지도 어디에나 지을 수 있습니다. 다만 유정 탑 4개당 발전소 1개를 넘는 추가 발전소는 아무런 이점이 없다는 점을 기억하세요."
+
+#. TRANSLATORS:
+#. The guide topic title - please maintain original capitalization
+#: po/guide/extracted/wz2100-structures-rallypoint.txt:3
+msgid "Rally Point"
+msgstr "집결지"
+
+#: po/guide/extracted/wz2100-structures-rallypoint.txt:4
+msgid "When a Factory has finished building a unit, the unit will spawn next to the Factory, and then proceed to the Factory's designated Rally Point."
+msgstr "공장이 유닛 생산을 마치면 유닛이 공장 옆에 나타난 뒤 공장에 지정된 집결지로 이동합니다."
+
+#: po/guide/extracted/wz2100-structures-rallypoint.txt:5
+msgid "By default, the Rally Point is placed next to the Factory. Clicking a Rally Point will allow you to move it."
+msgstr "기본적으로 집결지는 공장 옆에 놓입니다. 집결지를 클릭하면 옮길 수 있습니다."
+
+#: po/guide/extracted/wz2100-structures-rallypoint.txt:6
+msgid "Note: Moving a Rally Point while a unit is moving to it will not affect the unit's path."
+msgstr "참고: 유닛이 집결지로 이동하는 도중에 집결지를 옮겨도 해당 유닛의 경로에는 영향을 주지 않습니다."
+
+#. TRANSLATORS:
+#. The guide topic title - please maintain original capitalization
+#: po/guide/extracted/wz2100-structures-repairfacility.txt:3
+msgid "Repair Facility"
+msgstr "수리 시설"
+
+#: po/guide/extracted/wz2100-structures-repairfacility.txt:4
+msgid "Building a Repair Facility creates a fixed structure to which units can retreat to be repaired."
+msgstr "수리 시설을 지으면 유닛이 후퇴해 수리를 받을 수 있는 고정 구조물이 생깁니다."
+
+#: po/guide/extracted/wz2100-structures-repairfacility.txt:5
+msgid "Repair Facilities can repair units faster than mobile units with repair turrets."
+msgstr "수리 시설은 수리 포탑을 단 이동형 유닛보다 더 빠르게 유닛을 수리할 수 있습니다."
+
+#. TRANSLATORS:
+#. The guide topic title - please maintain original capitalization
+#: po/guide/extracted/wz2100-structures-researchfacility.txt:3
+msgid "Research Facility"
+msgstr "연구 시설"
+
+#: po/guide/extracted/wz2100-structures-researchfacility.txt:4
+msgid "Research Facilities are required in order to research new technologies."
+msgstr "새로운 기술을 연구하려면 연구 시설이 필요합니다."
+
+#: po/guide/extracted/wz2100-structures-researchfacility.txt:5
+msgid "Each Research Facility can research one technology at a time."
+msgstr "각 연구 시설은 한 번에 하나의 기술만 연구할 수 있습니다."
+
+#. TRANSLATORS:
+#. The guide topic title - please maintain original capitalization
+#: po/guide/extracted/wz2100-structures-vtolfactory.txt:3
+msgid "VTOL Factory"
+msgstr "VTOL 공장"
+
+#: po/guide/extracted/wz2100-structures-vtolfactory.txt:4
+msgid "A VTOL Factory is used to build units with VTOL propulsion (i.e. flying units)."
+msgstr "VTOL 공장은 VTOL 추진 장치를 가진 유닛(즉, 비행 유닛)을 생산하는 데 쓰입니다."
+
+#: po/guide/extracted/wz2100-structures-vtolfactory.txt:5
+msgid "Each VTOL Factory can build one unit at a time, but you can queue multiple units for production."
+msgstr "각 VTOL 공장은 한 번에 유닛 하나만 생산할 수 있지만, 여러 유닛을 생산 대기열에 넣을 수 있습니다."
+
+#: po/guide/extracted/wz2100-structures-vtolfactory.txt:6
+msgid "When a VTOL Factory is done building a unit, it will order it to fly and land near the factory's Rally Point."
+msgstr "VTOL 공장이 유닛 생산을 마치면 공장의 집결지 근처로 날아가 착륙하도록 명령합니다."
+
+#. TRANSLATORS:
+#. The guide topic title - please maintain original capitalization
+#: po/guide/extracted/wz2100-structures.txt:3
+msgid "Structures"
+msgstr "구조물"
+
+#: po/guide/extracted/wz2100-structures.txt:4
+msgid "Building structures is absolutely vital in Warzone 2100 - from Factories which build units, to Research Facilities that research new technologies."
+msgstr "구조물 건설은 Warzone 2100에서 절대적으로 중요합니다. 유닛을 생산하는 공장부터 새로운 기술을 연구하는 연구 시설까지 모두 해당합니다."
+
+#: po/guide/extracted/wz2100-structures.txt:5
+msgid "Building can be done with units with Trucks as turrets and/or Combat Engineers."
+msgstr "건설은 트럭을 포탑으로 단 유닛 및/또는 전투 공병으로 할 수 있습니다."
+
+#. TRANSLATORS:
+#. The guide topic title - please maintain original capitalization
+#: po/guide/extracted/wz2100-unitorders-attackrange.txt:3
+msgid "Attack Range"
+msgstr "공격 사거리"
+
+#: po/guide/extracted/wz2100-unitorders-attackrange.txt:4
+msgid "You can use the Unit Orders menu to configure unit \"Attack Range\"."
+msgstr "유닛 명령 메뉴에서 유닛의 \"공격 사거리\"를 설정할 수 있습니다."
+
+#: po/guide/extracted/wz2100-unitorders-attackrange.txt:5
+msgid "- Optimum Range: Fires at the most accurate range"
+msgstr "- 최적 사거리: 가장 정확한 거리에서 사격합니다"
+
+#: po/guide/extracted/wz2100-unitorders-attackrange.txt:6
+msgid "- Short Range: Moves to short range and attacks"
+msgstr "- 단거리: 단거리까지 이동해 공격합니다"
+
+#: po/guide/extracted/wz2100-unitorders-attackrange.txt:7
+msgid "- Long Range: Attacks at long range (default)"
+msgstr "- 장거리: 장거리에서 공격합니다 (기본값)"
+
+#. TRANSLATORS:
+#. The guide topic title - please maintain original capitalization
+#: po/guide/extracted/wz2100-unitorders-firing.txt:3
+msgid "Firing Mode"
+msgstr "사격 모드"
+
+#: po/guide/extracted/wz2100-unitorders-firing.txt:4
+msgid "You can use the Unit Orders menu to configure unit \"Firing Mode\"."
+msgstr "유닛 명령 메뉴에서 유닛의 \"사격 모드\"를 설정할 수 있습니다."
+
+#: po/guide/extracted/wz2100-unitorders-firing.txt:5
+msgid "- Fire At Will: Fires at any enemy (default)"
+msgstr "- 자유 사격: 모든 적에게 사격합니다 (기본값)"
+
+#: po/guide/extracted/wz2100-unitorders-firing.txt:6
+msgid "- Return Fire: Only fire if fired at"
+msgstr "- 응사: 공격받았을 때만 사격합니다"
+
+#: po/guide/extracted/wz2100-unitorders-firing.txt:7
+msgid "- Do Not Fire: Units will not fire"
+msgstr "- 사격 금지: 유닛이 사격하지 않습니다"
+
+#. TRANSLATORS:
+#. The guide topic title - please maintain original capitalization
+#: po/guide/extracted/wz2100-unitorders-movement.txt:3
+msgid "Movement"
+msgstr "이동"
+
+#: po/guide/extracted/wz2100-unitorders-movement.txt:4
+msgid "You can use the Unit Orders menu to configure unit \"Movement\"."
+msgstr "유닛 명령 메뉴에서 유닛의 \"이동\"을 설정할 수 있습니다."
+
+#: po/guide/extracted/wz2100-unitorders-movement.txt:5
+msgid "- Patrol: Move between two points. Just click a point on the map after selecting it"
+msgstr "- 순찰: 두 지점 사이를 이동합니다. 유닛을 선택한 뒤 지도의 한 지점을 클릭하세요"
+
+#: po/guide/extracted/wz2100-unitorders-movement.txt:6
+msgid "- Circle: (VTOLs only) Move in a circle over a position. Just click an area after selecting it"
+msgstr "- 선회: (VTOL 전용) 한 위치 위에서 원을 그리며 이동합니다. 유닛을 선택한 뒤 지역을 클릭하세요"
+
+#: po/guide/extracted/wz2100-unitorders-movement.txt:7
+msgid "- Pursue: Pursue enemy"
+msgstr "- 추격: 적을 추격합니다"
+
+#: po/guide/extracted/wz2100-unitorders-movement.txt:8
+msgid "- Guard: Stay near an area or structure. (default)"
+msgstr "- 경비: 한 지역이나 구조물 근처에 머뭅니다. (기본값)"
+
+#: po/guide/extracted/wz2100-unitorders-movement.txt:9
+msgid "- Hold Position: Do not move under any circumstances"
+msgstr "- 위치 고수: 어떤 상황에서도 움직이지 않습니다"
+
+#. TRANSLATORS:
+#. The guide topic title - please maintain original capitalization
+#: po/guide/extracted/wz2100-unitorders-recycling.txt:3
+msgid "Recycling"
+msgstr "재활용"
+
+#: po/guide/extracted/wz2100-unitorders-recycling.txt:4
+msgid "Recycling a unit will send it to the nearest Factory or Repair Facility, where it will be removed from play."
+msgstr "유닛을 재활용하면 가장 가까운 공장이나 수리 시설로 보내져 게임에서 제거됩니다."
+
+#: po/guide/extracted/wz2100-unitorders-recycling.txt:5
+msgid "Half the power used in making the unit will be refunded to you (although this will be reduced if the unit is damaged)."
+msgstr "유닛 생산에 사용한 전력의 절반이 환급됩니다 (다만 유닛이 손상되었다면 줄어듭니다)."
+
+#: po/guide/extracted/wz2100-unitorders-recycling.txt:6
+msgid "The experience points of the recycled unit will be transferred to the next unit that is manufactured."
+msgstr "재활용된 유닛의 경험치는 다음에 생산되는 유닛에게 이전됩니다."
+
+#: po/guide/extracted/wz2100-unitorders-recycling.txt:7
+msgid "When multiple experienced units are recycled, the highest amount of experience points is transferred first."
+msgstr "경험이 있는 유닛을 여러 기 재활용하면 가장 높은 경험치부터 먼저 이전됩니다."
+
+#: po/guide/extracted/wz2100-unitorders-recycling.txt:8
+msgid "You can order the selected units to return for recycling via the Unit Orders menu or the \"Return for Recycling\" keybind."
+msgstr "유닛 명령 메뉴나 \"재활용하러 복귀\" 단축키로 선택한 유닛을 재활용하러 복귀시킬 수 있습니다."
+
+#. TRANSLATORS:
+#. The guide topic title - please maintain original capitalization
+#: po/guide/extracted/wz2100-unitorders-retreating.txt:3
+msgid "Retreating"
+msgstr "후퇴"
+
+#: po/guide/extracted/wz2100-unitorders-retreating.txt:4
+msgid "Losing units (especially units with experience levels) can be a real hit to a force's ability to successfully wage battle."
+msgstr "유닛(특히 경험 레벨이 있는 유닛)을 잃으면 부대의 전투 수행 능력에 큰 타격이 될 수 있습니다."
+
+#: po/guide/extracted/wz2100-unitorders-retreating.txt:5
+msgid "You can use the Unit Orders menu to choose a \"Retreat Threshold\", which will cause units to automatically retreat from the battle when they reach a specified damage level."
+msgstr "유닛 명령 메뉴에서 \"후퇴 기준\"을 선택하면, 유닛이 지정한 손상 수준에 도달했을 때 전투에서 자동으로 후퇴합니다."
+
+#: po/guide/extracted/wz2100-unitorders-retreating.txt:6
+msgid "- Do or Die: Your unit will not retreat unless ordered to. (default)"
+msgstr "- 죽기 아니면 살기: 명령이 없으면 유닛이 후퇴하지 않습니다. (기본값)"
+
+#: po/guide/extracted/wz2100-unitorders-retreating.txt:7
+msgid "- Retreat at Medium Damage: Your unit will retreat at medium (yellow) damage"
+msgstr "- 중간 손상 시 후퇴: 중간(노란색) 손상에서 후퇴합니다"
+
+#: po/guide/extracted/wz2100-unitorders-retreating.txt:8
+msgid "- Retreat at Heavy Damage: Your unit will retreat at heavy (red) damage"
+msgstr "- 심한 손상 시 후퇴: 심한(빨간색) 손상에서 후퇴합니다"
+
+#: po/guide/extracted/wz2100-unitorders-retreating.txt:9
+msgid "Retreating units will return to the nearest repair facility, repair unit, HQ, or LZ."
+msgstr "후퇴하는 유닛은 가장 가까운 수리 시설, 수리 유닛, 사령부 또는 착륙 지점으로 돌아갑니다."
+
+#. TRANSLATORS:
+#. The guide topic title - please maintain original capitalization
+#: po/guide/extracted/wz2100-unitorders-return.txt:3
+msgid "Return To"
+msgstr "복귀 대상"
+
+#: po/guide/extracted/wz2100-unitorders-return.txt:4
+msgid "You can use the Unit Orders menu to quickly order units to return to a specific location."
+msgstr "유닛 명령 메뉴에서 유닛을 특정 위치로 빠르게 복귀시킬 수 있습니다."
+
+#: po/guide/extracted/wz2100-unitorders-return.txt:5
+msgid "- Return for Repair: Unit will return to a Repair Facility"
+msgstr "- 수리하러 복귀: 유닛이 수리 시설로 돌아갑니다"
+
+#: po/guide/extracted/wz2100-unitorders-return.txt:6
+msgid "- Return to HQ: Unit will return to Command Center or LZ (campaign)"
+msgstr "- 사령부로 복귀: 유닛이 명령 센터 또는 착륙 지점(캠페인)으로 돌아갑니다"
+
+#: po/guide/extracted/wz2100-unitorders-return.txt:7
+msgid "- Go To Transport: Unit will go to and board transport"
+msgstr "- 수송기로 이동: 유닛이 수송기로 이동해 탑승합니다"
+
+#. TRANSLATORS:
+#. The guide topic title - please maintain original capitalization
+#: po/guide/extracted/wz2100-unitorders.txt:3
+msgid "Unit Orders"
+msgstr "유닛 명령"
+
+#: po/guide/extracted/wz2100-unitorders.txt:4
+msgid "Right-click a unit or group of units to show their current Unit Orders."
+msgstr "유닛이나 유닛 그룹을 길게 누르거나 오른쪽 클릭하면 현재 유닛 명령이 표시됩니다."
+
+#: po/guide/extracted/wz2100-unitorders.txt:5
+msgid "The Unit Orders panel allows you to customize the behavior of your units, from patrolling an area to retreating at low health."
+msgstr "유닛 명령 패널에서는 지역 순찰부터 체력이 낮을 때 후퇴하기까지 유닛의 행동을 세부적으로 설정할 수 있습니다."
+
+#: po/guide/extracted/wz2100-unitorders.txt:6
+msgid "Right-click a Factory to adjust the Unit Orders for all future units produced by the Factory."
+msgstr "공장을 길게 누르거나 오른쪽 클릭하면 그 공장에서 앞으로 생산되는 모든 유닛의 유닛 명령을 조정할 수 있습니다."
+
+#. TRANSLATORS:
+#. The guide topic title - please maintain original capitalization
+#: po/guide/extracted/wz2100-units-building.txt:3
+msgid "Building Units"
+msgstr "유닛 생산"
+
+#: po/guide/extracted/wz2100-units-building.txt:4
+msgid "To build units, either select a Factory, or select the \"Manufacturing\" button on the Command Panel - this will open the Manufacturing panel on the left side of the screen."
+msgstr "유닛을 생산하려면 공장을 선택하거나 명령 패널의 \"생산\" 버튼을 선택하세요. 화면 왼쪽에 생산 패널이 열립니다."
+
+#: po/guide/extracted/wz2100-units-building.txt:5
+msgid "The Manufacturing panel will display the unit designs which are buildable by the currently-selected Factory. Factories may be limited to producing certain types of units (or may only be able to produce certain units if upgraded with modules)."
+msgstr "생산 패널에는 현재 선택한 공장에서 생산 가능한 유닛 디자인이 표시됩니다. 공장에 따라 생산할 수 있는 유닛 종류가 제한되거나, 모듈로 업그레이드해야만 특정 유닛을 생산할 수 있을 수 있습니다."
+
+#: po/guide/extracted/wz2100-units-building.txt:6
+msgid "To select a different Factory, either click on the Factory in the game world, or click on the appropriate button in the Factories panel on the bottom-center of the screen."
+msgstr "다른 공장을 선택하려면 게임 세계에서 해당 공장을 클릭하거나, 화면 하단 중앙의 공장 패널에서 해당 버튼을 클릭하세요."
+
+#: po/guide/extracted/wz2100-units-building.txt:7
+msgid "To manufacture a unit in a Factory, click the desired unit design button in the Manufacturing panel. You can queue multiples of the same unit by repeatedly clicking the unit design button."
+msgstr "공장에서 유닛을 생산하려면 생산 패널에서 원하는 유닛 디자인 버튼을 클릭하세요. 유닛 디자인 버튼을 반복해서 클릭하면 같은 유닛을 여러 기 대기열에 넣을 수 있습니다."
+
+#: po/guide/extracted/wz2100-units-building.txt:8
+msgid "While a unit is building, the unit will be shown in the Factories panel above the Factory that is building it. If the bar is green, the Factory is gathering power to build the unit. If the bar is yellow, the unit is being built."
+msgstr "유닛이 생산되는 동안, 해당 유닛은 생산 중인 공장 위의 공장 패널에 표시됩니다. 막대가 녹색이면 공장이 유닛 생산에 필요한 전력을 모으는 중이고, 노란색이면 유닛을 생산하는 중입니다."
+
+#: po/guide/extracted/wz2100-units-building.txt:9
+msgid "When a Factory is done building a unit, it will order the unit to proceed to the Factory's Rally Point."
+msgstr "공장이 유닛 생산을 마치면 유닛에게 공장의 집결지로 이동하도록 명령합니다."
+
+#. TRANSLATORS:
+#. The guide topic title - please maintain original capitalization
+#: po/guide/extracted/wz2100-units-commanders-attaching.txt:3
+msgid "Attaching Units"
+msgstr "유닛 배속"
+
+#: po/guide/extracted/wz2100-units-commanders-attaching.txt:4
+msgid "To attach units to a Commander, select the unit(s), then left-click the Commander you want to attach them to. A symbol will appear next to the assigned unit(s) to signify the attachment."
+msgstr "유닛을 사령관에게 배속하려면 유닛을 선택한 뒤 배속할 사령관을 왼쪽 클릭하세요. 배속된 유닛 옆에 배속을 나타내는 기호가 나타납니다."
+
+#: po/guide/extracted/wz2100-units-commanders-attaching.txt:5
+msgid "## Limits:"
+msgstr "## 제한:"
+
+#: po/guide/extracted/wz2100-units-commanders-attaching.txt:6
+msgid "Commanders have a limit to the amount of units they can control, which is affected by their rank. Promotions are earned by the Commander reaching a dedicated amount of experience points."
+msgstr "사령관이 통제할 수 있는 유닛 수에는 한계가 있으며, 이는 계급의 영향을 받습니다. 사령관이 일정량의 경험치를 얻으면 진급합니다."
+
+#: po/guide/extracted/wz2100-units-commanders-attaching.txt:7
+msgid "After each promotion, the Commander is able to control 2 more units."
+msgstr "진급할 때마다 사령관은 유닛을 2기 더 통제할 수 있습니다."
+
+#. TRANSLATORS:
+#. The guide topic title - please maintain original capitalization
+#: po/guide/extracted/wz2100-units-commanders-detaching.txt:3
+msgid "Detaching Units"
+msgstr "유닛 배속 해제"
+
+#: po/guide/extracted/wz2100-units-commanders-detaching.txt:4
+msgid "To detach a unit from a Commander:"
+msgstr "사령관에게서 유닛을 분리하려면:"
+
+#: po/guide/extracted/wz2100-units-commanders-detaching.txt:5
+msgid "1. Right-click the unit (or hold the \"Shift\" key while selecting the unit) to select only that unit (instead of the whole commander group)"
+msgstr "1. 유닛을 길게 누르거나 오른쪽 클릭하세요 (또는 \"Shift\" 키를 누른 채 유닛을 선택하세요). 그러면 사령관 그룹 전체가 아닌 해당 유닛만 선택됩니다"
+
+#: po/guide/extracted/wz2100-units-commanders-detaching.txt:6
+msgid "2. Give the unit a new order (eg. move)"
+msgstr "2. 유닛에게 새 명령을 내리세요 (예: 이동)"
+
+#. TRANSLATORS:
+#. The guide topic title - please maintain original capitalization
+#: po/guide/extracted/wz2100-units-commanders-repairs.txt:3
+msgid "Going for repairs, BRB"
+msgstr "수리하러 갑니다, 금방 돌아올게요"
+
+#: po/guide/extracted/wz2100-units-commanders-repairs.txt:4
+msgid "A unit that retreats from the battle to go to a repair facility, will stay connected to its Commander group."
+msgstr "전투에서 후퇴해 수리 시설로 가는 유닛은 사령관 그룹과의 연결이 유지됩니다."
+
+#: po/guide/extracted/wz2100-units-commanders-repairs.txt:5
+msgid "When it is done repairing, it will return to its Commander."
+msgstr "수리가 끝나면 사령관에게 돌아옵니다."
+
+#. TRANSLATORS:
+#. The guide topic title - please maintain original capitalization
+#: po/guide/extracted/wz2100-units-commanders-targeting.txt:3
+msgid "Targeting"
+msgstr "목표 지정"
+
+#: po/guide/extracted/wz2100-units-commanders-targeting.txt:4
+msgid "When you select a Commander and target an enemy unit or structure, attached units will move to fire on the target."
+msgstr "사령관을 선택하고 적 유닛이나 구조물을 목표로 지정하면, 배속된 유닛들이 이동해 목표를 사격합니다."
+
+#: po/guide/extracted/wz2100-units-commanders-targeting.txt:5
+msgid "The attached units will have greater accuracy when firing."
+msgstr "배속된 유닛은 사격 시 명중률이 더 높아집니다."
+
+#. TRANSLATORS:
+#. The guide topic title - please maintain original capitalization
+#: po/guide/extracted/wz2100-units-commanders.txt:3
+msgid "Commanders"
+msgstr "사령관"
+
+#: po/guide/extracted/wz2100-units-commanders.txt:4
+msgid "Command turrets are used much like sensors, except they can command any attacking unit, not just artillery."
+msgstr "지휘 포탑은 센서와 비슷하게 사용되지만, 포병뿐 아니라 모든 공격 유닛을 지휘할 수 있습니다."
+
+#: po/guide/extracted/wz2100-units-commanders.txt:5
+msgid "Commanders provide an accuracy, armor, and movement speed bonus to all units assigned to them, which increases as the commander's rank increases."
+msgstr "사령관은 배속된 모든 유닛에게 명중률, 방어력, 이동 속도 보너스를 제공하며, 이는 사령관의 계급이 오를수록 커집니다."
+
+#: po/guide/extracted/wz2100-units-commanders.txt:6
+msgid "They are limited to having 6 attacking units assigned to them at first, but this limit rises by 2 each time the commander gains a rank."
+msgstr "처음에는 공격 유닛을 6기까지만 배속할 수 있지만, 사령관이 계급을 얻을 때마다 이 한도가 2씩 늘어납니다."
+
+#. TRANSLATORS:
+#. The guide topic title - please maintain original capitalization
+#: po/guide/extracted/wz2100-units-designing.txt:3
+msgid "Designing Units"
+msgstr "유닛 디자인"
+
+#: po/guide/extracted/wz2100-units-designing.txt:4
+msgid "You will need to design new units if you want to overpower your enemies and get that sweet taste of victory. This is a key aspect of Warzone 2100's gameplay."
+msgstr "적을 압도하고 승리의 달콤한 맛을 보려면 새로운 유닛을 디자인해야 합니다. 이는 Warzone 2100 게임플레이의 핵심 요소입니다."
+
+#: po/guide/extracted/wz2100-units-designing.txt:5
+msgid "To start designing a unit, select the Design button in the Command Panel. This will make two columns appear on the left of the screen."
+msgstr "유닛 디자인을 시작하려면 명령 패널의 디자인 버튼을 선택하세요. 화면 왼쪽에 두 개의 열이 나타납니다."
+
+#: po/guide/extracted/wz2100-units-designing.txt:6
+msgid "To make a new design, select the \"blank\" green body in the top-left. To edit an existing unit design, just select it instead."
+msgstr "새 디자인을 만들려면 왼쪽 위의 \"빈\" 녹색 차체를 선택하세요. 기존 유닛 디자인을 편집하려면 해당 디자인을 선택하면 됩니다."
+
+#: po/guide/extracted/wz2100-units-designing.txt:7
+msgid "Designing a new unit is a simple three-step procedure: selecting a body, a propulsion system, and a turret. Those three selections will result in a new unit."
+msgstr "새 유닛 디자인은 차체, 추진 장치, 포탑을 선택하는 간단한 세 단계로 이루어집니다. 이 세 가지 선택으로 새로운 유닛이 만들어집니다."
+
+#: po/guide/extracted/wz2100-units-designing.txt:8
+msgid "Once you have designed a unit, you will need a Factory to build it."
+msgstr "유닛을 디자인했다면 이를 생산할 공장이 필요합니다."
+
+#. TRANSLATORS:
+#. The guide topic title - please maintain original capitalization
+#: po/guide/extracted/wz2100-units-experience.txt:3
+msgid "Experience & Ranks"
+msgstr "경험 및 계급"
+
+#: po/guide/extracted/wz2100-units-experience.txt:4
+msgid "Units gain experience when they successfully dispatch enemies."
+msgstr "유닛은 적을 성공적으로 처치하면 경험을 얻습니다."
+
+#: po/guide/extracted/wz2100-units-experience.txt:5
+msgid "A higher experience level means that a unit is more accurate, moves faster, and takes less damage."
+msgstr "경험 레벨이 높을수록 유닛은 더 정확하고, 더 빠르게 움직이며, 받는 피해가 줄어듭니다."
+
+#: po/guide/extracted/wz2100-units-experience.txt:6
+msgid "An icon displaying a unit’s rank is displayed next to the unit’s health bar."
+msgstr "유닛의 체력 막대 옆에 계급 아이콘이 표시됩니다."
+
+#: po/guide/extracted/wz2100-units-experience.txt:7
+msgid "Units with higher experience levels can make all the difference in battle!"
+msgstr "경험 레벨이 높은 유닛이 전투의 승패를 가를 수 있습니다!"
+
+#. TRANSLATORS:
+#. The guide topic title - please maintain original capitalization
+#: po/guide/extracted/wz2100-units-propulsions-cyborg.txt:3
+msgid "Cyborgs"
+msgstr "사이보그"
+
+#: po/guide/extracted/wz2100-units-propulsions-cyborg.txt:4
+msgid "Cyborgs are your main infantry units."
+msgstr "사이보그는 주력 보병 유닛입니다."
+
+#: po/guide/extracted/wz2100-units-propulsions-cyborg.txt:5
+msgid "They are fast and reliable units, and are extremely resistant to Anti-Tank weapons."
+msgstr "빠르고 믿음직한 유닛이며, 대전차 무기에 매우 강합니다."
+
+#: po/guide/extracted/wz2100-units-propulsions-cyborg.txt:6
+msgid "However, they are more vulnerable to Anti-Personnel and Artillery weapons."
+msgstr "하지만 대인 무기와 포병 무기에는 더 취약합니다."
+
+#: po/guide/extracted/wz2100-units-propulsions-cyborg.txt:7
+msgid "Note that Cyborgs cannot be designed. Cyborg templates are researched independently, and require a Cyborg Factory to produce."
+msgstr "사이보그는 디자인할 수 없다는 점에 유의하세요. 사이보그 템플릿은 독립적으로 연구되며, 생산하려면 사이보그 공장이 필요합니다."
+
+#. TRANSLATORS:
+#. The guide topic title - please maintain original capitalization
+#: po/guide/extracted/wz2100-units-propulsions-halftracks.txt:3
+msgid "Half-tracks"
+msgstr "반 무한궤도"
+
+#: po/guide/extracted/wz2100-units-propulsions-halftracks.txt:4
+msgid "Half-tracks are a hybrid propulsion between Wheels and Tracks."
+msgstr "반 무한궤도는 바퀴와 무한궤도의 중간 형태인 복합 추진 장치입니다."
+
+#: po/guide/extracted/wz2100-units-propulsions-halftracks.txt:5
+msgid "They have a moderate cost and speed, and provide a moderate amount of hitpoints."
+msgstr "비용과 속도가 보통이며, 체력도 보통 수준을 제공합니다."
+
+#: po/guide/extracted/wz2100-units-propulsions-halftracks.txt:6
+msgid "They also provide resistance against Anti-Personnel and Artillery damage, but are still quite vulnerable to Anti-Tank weapons."
+msgstr "대인 및 포병 피해에 대한 저항도 제공하지만, 대전차 무기에는 여전히 상당히 취약합니다."
+
+#: po/guide/extracted/wz2100-units-propulsions-halftracks.txt:7
+msgid "Half-tracks are excellent for general-purpose units, but don't quite provide the high durability of Tracks or the high speeds of Wheels."
+msgstr "반 무한궤도는 범용 유닛으로 훌륭하지만, 무한궤도의 높은 내구성이나 바퀴의 빠른 속도에는 미치지 못합니다."
+
+#. TRANSLATORS:
+#. The guide topic title - please maintain original capitalization
+#: po/guide/extracted/wz2100-units-propulsions-hover.txt:3
+msgid "Hover"
+msgstr "호버"
+
+#: po/guide/extracted/wz2100-units-propulsions-hover.txt:4
+msgid "Hover is a fast, amphibious propulsion for vehicles."
+msgstr "호버는 차량용 고속 수륙양용 추진 장치입니다."
+
+#: po/guide/extracted/wz2100-units-propulsions-hover.txt:5
+msgid "Hover propulsion provides very high maximum speeds and the ability to freely traverse water, which can be indispensable for finding unique attack routes."
+msgstr "호버 추진 장치는 매우 높은 최고 속도와 물 위를 자유롭게 이동하는 능력을 제공하며, 이는 독특한 공격 경로를 찾는 데 필수적일 수 있습니다."
+
+#: po/guide/extracted/wz2100-units-propulsions-hover.txt:6
+msgid "However, they come at a higher production cost, provide little hitpoints, and are vulnerable to most types of damage."
+msgstr "하지만 생산 비용이 더 높고, 체력이 낮으며, 대부분의 피해 유형에 취약합니다."
+
+#: po/guide/extracted/wz2100-units-propulsions-hover.txt:7
+msgid "Hover's high speeds and ability to traverse over water make it suited to hit-and-run tactics."
+msgstr "호버의 빠른 속도와 물 위 이동 능력은 치고 빠지기 전술에 적합합니다."
+
+#: po/guide/extracted/wz2100-units-propulsions-hover.txt:8
+msgid "Similarly to Wheels, however, they are poorly-suited for prolonged fights on the front line."
+msgstr "다만 바퀴와 마찬가지로 최전선에서의 장기전에는 적합하지 않습니다."
+
+#. TRANSLATORS:
+#. The guide topic title - please maintain original capitalization
+#: po/guide/extracted/wz2100-units-propulsions-tracks.txt:3
+msgid "Tracks"
+msgstr "무한궤도"
+
+#: po/guide/extracted/wz2100-units-propulsions-tracks.txt:4
+msgid "Tracks are a highly-armored propulsion for vehicles."
+msgstr "무한궤도는 차량용 고방어 추진 장치입니다."
+
+#: po/guide/extracted/wz2100-units-propulsions-tracks.txt:5
+msgid "They provide a large amount of hitpoints, as well as high resistances against Anti-Personnel and Artillery damage."
+msgstr "많은 체력과 함께 대인 및 포병 피해에 대한 높은 저항력을 제공합니다."
+
+#: po/guide/extracted/wz2100-units-propulsions-tracks.txt:6
+msgid "However, they come at a higher production cost, have longer build times, and are still very vulnerable to Anti-Tank weapons."
+msgstr "하지만 생산 비용이 더 높고, 생산 시간이 더 길며, 대전차 무기에는 여전히 매우 취약합니다."
+
+#: po/guide/extracted/wz2100-units-propulsions-tracks.txt:7
+msgid "Additionally, Tracks come with a hefty penalty to their maximum speed."
+msgstr "또한 무한궤도는 최고 속도에 상당한 페널티가 있습니다."
+
+#: po/guide/extracted/wz2100-units-propulsions-tracks.txt:8
+msgid "Due to their high durability, Tracks are perfect for vehicles designed for combat on the front lines."
+msgstr "높은 내구성 덕분에 무한궤도는 최전선 전투용으로 설계된 차량에 안성맞춤입니다."
+
+#: po/guide/extracted/wz2100-units-propulsions-tracks.txt:9
+msgid "Care must be taken, however. Their slow movement speed can make escaping unfavorable situations very difficult."
+msgstr "하지만 주의해야 합니다. 느린 이동 속도 때문에 불리한 상황에서 벗어나기가 매우 어려울 수 있습니다."
+
+#. TRANSLATORS:
+#. The guide topic title - please maintain original capitalization
+#: po/guide/extracted/wz2100-units-propulsions-vtols-attacking.txt:3
+msgid "Attacking with VTOLs"
+msgstr "VTOL로 공격하기"
+
+#: po/guide/extracted/wz2100-units-propulsions-vtols-attacking.txt:4
+#: po/guide/extracted/wz2100-units-vtols-attacking.txt:4
+msgid "To attack with a VTOL, select it and click an enemy like normal."
+msgstr "VTOL로 공격하려면 VTOL을 선택하고 평소처럼 적을 클릭하세요."
+
+#: po/guide/extracted/wz2100-units-propulsions-vtols-attacking.txt:5
+#: po/guide/extracted/wz2100-units-vtols-attacking.txt:5
+msgid "However, you may noticed the white ammo bar below its health bar as you start attacking."
+msgstr "하지만 공격을 시작하면 체력 막대 아래에 흰색 탄약 막대가 보일 수 있습니다."
+
+#: po/guide/extracted/wz2100-units-propulsions-vtols-attacking.txt:6
+#: po/guide/extracted/wz2100-units-vtols-attacking.txt:6
+msgid "Unlike ground units, which reload automatically, VTOLs carry a limited amount of ammo. Once that ammo runs out, the VTOL can’t attack until it refuels."
+msgstr "자동으로 재장전되는 지상 유닛과 달리 VTOL은 제한된 양의 탄약을 싣습니다. 탄약이 떨어지면 재보급을 받을 때까지 공격할 수 없습니다."
+
+#: po/guide/extracted/wz2100-units-propulsions-vtols-attacking.txt:7
+#: po/guide/extracted/wz2100-units-vtols-attacking.txt:7
+msgid "A VTOL out of ammo will automatically find a VTOL rearming pad to rearm and repair itself (and will resume attacking once fully rearmed), or it can be manually rearmed by selecting it and clicking on a rearming pad."
+msgstr "탄약이 떨어진 VTOL은 자동으로 VTOL 재무장 패드를 찾아 재무장하고 스스로를 수리하며(완전히 재무장하면 공격을 재개합니다), 또는 VTOL을 선택하고 재무장 패드를 클릭해 수동으로 재무장시킬 수 있습니다."
+
+#: po/guide/extracted/wz2100-units-propulsions-vtols-attacking.txt:8
+#: po/guide/extracted/wz2100-units-vtols-attacking.txt:8
+msgid "Unlike other units which usually attack the nearest target, VTOLs will not attack anything automatically. However, by selecting a VTOL and alt+clicking on an area, a VTOL will patrol the area between its current location and the clicked location, and attack anything in the vicinity."
+msgstr "보통 가장 가까운 목표를 공격하는 다른 유닛과 달리 VTOL은 아무것도 자동으로 공격하지 않습니다. 하지만 VTOL을 선택하고 Alt+클릭으로 지역을 지정하면, VTOL이 현재 위치와 클릭한 위치 사이를 순찰하며 근처의 모든 것을 공격합니다."
+
+#: po/guide/extracted/wz2100-units-propulsions-vtols-attacking.txt:9
+#: po/guide/extracted/wz2100-units-vtols-attacking.txt:9
+msgid "Alternatively, VTOLs can be assigned to VTOL Strike Towers and VTOL CB Towers, which will cause them to function similarly to artillery assigned to sensor towers."
+msgstr "또는 VTOL을 VTOL 타격 탑이나 VTOL 대포병 탑에 배속할 수 있으며, 이 경우 센서 탑에 배속된 포병과 비슷하게 작동합니다."
+
+#. TRANSLATORS:
+#. The guide topic title - please maintain original capitalization
+#: po/guide/extracted/wz2100-units-propulsions-vtols-defending.txt:3
+msgid "Defending with VTOLs"
+msgstr "VTOL로 방어하기"
+
+#: po/guide/extracted/wz2100-units-propulsions-vtols-defending.txt:4
+msgid "VTOL units may also be used to defend areas of the map."
+msgstr "VTOL 유닛은 지도의 지역을 방어하는 데에도 사용할 수 있습니다."
+
+#: po/guide/extracted/wz2100-units-propulsions-vtols-defending.txt:5
+msgid "VTOLs can be assigned to a VTOL Strike Turret or VTOL Radar Tower, and will automatically attack anything targeted by the sensor (much like artillery assigned to a standard sensor)."
+msgstr "VTOL을 VTOL 타격 포탑이나 VTOL 레이더 탑에 배속하면, 센서가 목표로 지정한 모든 것을 자동으로 공격합니다(일반 센서에 배속된 포병과 비슷합니다)."
+
+#: po/guide/extracted/wz2100-units-propulsions-vtols-defending.txt:6
+msgid "VTOLs can also be ordered to Patrol or Circle an area. When doing so, they will automatically attack any enemy encountered along their path."
+msgstr "VTOL에게 지역을 순찰하거나 선회하도록 명령할 수도 있습니다. 이 경우 경로에서 마주치는 모든 적을 자동으로 공격합니다."
+
+#. TRANSLATORS:
+#. The guide topic title - please maintain original capitalization
+#: po/guide/extracted/wz2100-units-propulsions-vtols-defendingagainst.txt:3
+#: po/guide/extracted/wz2100-units-vtols-defending.txt:3
+msgid "Defending Against VTOLs"
+msgstr "VTOL에 맞서 방어하기"
+
+#: po/guide/extracted/wz2100-units-propulsions-vtols-defendingagainst.txt:4
+#: po/guide/extracted/wz2100-units-vtols-defending.txt:4
+msgid "What's that in the sky? ... It's a VTOL unit"
+msgstr "하늘에 저게 뭐지? ... VTOL 유닛이다"
+
+#: po/guide/extracted/wz2100-units-propulsions-vtols-defendingagainst.txt:5
+#: po/guide/extracted/wz2100-units-vtols-defending.txt:5
+msgid "Since VTOLs are not ground-based units, most ground weapons cannot hit them."
+msgstr "VTOL은 지상 유닛이 아니므로 대부분의 지상 무기로는 맞힐 수 없습니다."
+
+#: po/guide/extracted/wz2100-units-propulsions-vtols-defendingagainst.txt:6
+#: po/guide/extracted/wz2100-units-vtols-defending.txt:6
+msgid "They can only be hit by either anti-air (often abbreviated \"AA\") or versatile (can hit air or ground) weapons."
+msgstr "대공 무기(흔히 \"AA\"로 줄여 부름)나 범용 무기(공중과 지상 모두 공격 가능)로만 맞힐 수 있습니다."
+
+#: po/guide/extracted/wz2100-units-propulsions-vtols-defendingagainst.txt:7
+#: po/guide/extracted/wz2100-units-vtols-defending.txt:7
+msgid "There are only a few weapons that are versatile: machineguns, lasers, and Mini-Rocket Pod."
+msgstr "범용 무기는 기관총, 레이저, 미니 로켓 포드 정도뿐입니다."
+
+#: po/guide/extracted/wz2100-units-propulsions-vtols-defendingagainst.txt:8
+#: po/guide/extracted/wz2100-units-vtols-defending.txt:8
+msgid "(Rockets and missiles are also versatile, but only when mounted on a cyborg or VTOL.)"
+msgstr "(로켓과 미사일도 범용이지만, 사이보그나 VTOL에 장착했을 때만 해당합니다.)"
+
+#: po/guide/extracted/wz2100-units-propulsions-vtols-defendingagainst.txt:9
+#: po/guide/extracted/wz2100-units-vtols-defending.txt:9
+msgid "In addition to being uncommon, versatile weapons do not do as much damage to VTOLs as dedicated anti-air, so having some AA is recommended against VTOLs."
+msgstr "범용 무기는 흔치 않을 뿐 아니라 전용 대공 무기만큼 VTOL에 피해를 주지 못하므로, VTOL에 대비해 대공 무기를 어느 정도 갖추는 것을 권장합니다."
+
+#. TRANSLATORS:
+#. The guide topic title - please maintain original capitalization
+#: po/guide/extracted/wz2100-units-propulsions-vtols-using.txt:3
+msgid "Using VTOLs"
+msgstr "VTOL 사용하기"
+
+#: po/guide/extracted/wz2100-units-propulsions-vtols-using.txt:4
+#: po/guide/extracted/wz2100-units-vtols-designing.txt:4
+msgid "Designing VTOL units is similar to designing ground units."
+msgstr "VTOL 유닛 디자인은 지상 유닛 디자인과 비슷합니다."
+
+#: po/guide/extracted/wz2100-units-propulsions-vtols-using.txt:5
+#: po/guide/extracted/wz2100-units-vtols-designing.txt:5
+msgid "When choosing a propulsion, simply pick \"VTOL\" propulsion."
+msgstr "추진 장치를 고를 때 \"VTOL\" 추진 장치를 선택하기만 하면 됩니다."
+
+#: po/guide/extracted/wz2100-units-propulsions-vtols-using.txt:6
+#: po/guide/extracted/wz2100-units-vtols-designing.txt:6
+msgid "You will then be able to select from the available VTOL Weapons."
+msgstr "그러면 사용 가능한 VTOL 무기 중에서 선택할 수 있습니다."
+
+#: po/guide/extracted/wz2100-units-propulsions-vtols-using.txt:7
+msgid "To produce your VTOL designs, you will need to construct a VTOL Factory."
+msgstr "VTOL 디자인을 생산하려면 VTOL 공장을 건설해야 합니다."
+
+#: po/guide/extracted/wz2100-units-propulsions-vtols-using.txt:8
+msgid "In order to repair, rearm, and maintain your VTOL units, you will need to construct one or more VTOL Rearming Pads."
+msgstr "VTOL 유닛을 수리하고, 재무장하고, 정비하려면 VTOL 재무장 패드를 하나 이상 건설해야 합니다."
+
+#. TRANSLATORS:
+#. The guide topic title - please maintain original capitalization
+#: po/guide/extracted/wz2100-units-propulsions-vtols-weapons.txt:3
+msgid "VTOL Weapons"
+msgstr "VTOL 무기"
+
+#: po/guide/extracted/wz2100-units-propulsions-vtols-weapons.txt:4
+msgid "Most weapons have a VTOL equivalent, which does increased damage, but has limited ammo."
+msgstr "대부분의 무기에는 더 큰 피해를 주지만 탄약이 제한된 VTOL 버전이 있습니다."
+
+#: po/guide/extracted/wz2100-units-propulsions-vtols-weapons.txt:5
+#: po/guide/extracted/wz2100-units-vtols-weapons.txt:5
+msgid "VTOL versions of regular weapons do not need to be researched separately."
+msgstr "일반 무기의 VTOL 버전은 별도로 연구할 필요가 없습니다."
+
+#: po/guide/extracted/wz2100-units-propulsions-vtols-weapons.txt:6
+#: po/guide/extracted/wz2100-units-vtols-weapons.txt:6
+msgid "In addition to VTOL versions of ground-based direct weapons, VTOLs can also use bomb weapons. These weapons are the equivalent of artillery, and are very powerful."
+msgstr "지상형 직사 무기의 VTOL 버전 외에도 VTOL은 폭탄 무기를 사용할 수 있습니다. 이 무기는 포병에 해당하며 매우 강력합니다."
+
+#. TRANSLATORS:
+#. The guide topic title - please maintain original capitalization
+#: po/guide/extracted/wz2100-units-propulsions-vtols.txt:3
+msgid "VTOL"
+msgstr "VTOL"
+
+#: po/guide/extracted/wz2100-units-propulsions-vtols.txt:4
+#: po/guide/extracted/wz2100-units-vtols.txt:4
+msgid "VTOL (Vertical Take-Off and Landing) units are the main aerial instruments in dominating the skies."
+msgstr "VTOL(수직 이착륙) 유닛은 하늘을 지배하는 주요 공중 전력입니다."
+
+#: po/guide/extracted/wz2100-units-propulsions-vtols.txt:5
+msgid "VTOLs have an extremely high maximum speed and can traverse all types of terrain."
+msgstr "VTOL은 최고 속도가 매우 높고 모든 종류의 지형을 가로지를 수 있습니다."
+
+#: po/guide/extracted/wz2100-units-propulsions-vtols.txt:6
+msgid "Additionally, they cannot be targeted by most weapons while airborne."
+msgstr "또한 공중에 있는 동안에는 대부분의 무기로 목표로 삼을 수 없습니다."
+
+#: po/guide/extracted/wz2100-units-propulsions-vtols.txt:7
+msgid "Note that while VTOL units can be designed like other vehicles, they can only be produced from a specialized VTOL Factory."
+msgstr "VTOL 유닛은 다른 차량처럼 디자인할 수 있지만, 전용 VTOL 공장에서만 생산할 수 있다는 점에 유의하세요."
+
+#. TRANSLATORS:
+#. The guide topic title - please maintain original capitalization
+#: po/guide/extracted/wz2100-units-propulsions-wheels.txt:3
+msgid "Wheels"
+msgstr "바퀴"
+
+#: po/guide/extracted/wz2100-units-propulsions-wheels.txt:4
+msgid "Wheels are the most basic vehicle propulsion."
+msgstr "바퀴는 가장 기본적인 차량 추진 장치입니다."
+
+#: po/guide/extracted/wz2100-units-propulsions-wheels.txt:5
+msgid "They are inexpensive and fast to produce, and also have a high maximum speed."
+msgstr "저렴하고 빠르게 생산할 수 있으며, 최고 속도도 높습니다."
+
+#: po/guide/extracted/wz2100-units-propulsions-wheels.txt:6
+msgid "However, they are vulnerable to most types of damage, and don't provide many hitpoints."
+msgstr "하지만 대부분의 피해 유형에 취약하고 체력이 많지 않습니다."
+
+#: po/guide/extracted/wz2100-units-propulsions-wheels.txt:7
+msgid "Wheels are best used on vehicles that operate behind the front lines, or vehicles that exploit their high speed for hit-and-run attacks."
+msgstr "바퀴는 최전선 뒤에서 활동하는 차량이나, 빠른 속도를 활용해 치고 빠지는 공격을 하는 차량에 가장 적합합니다."
+
+#. TRANSLATORS:
+#. The guide topic title - please maintain original capitalization
+#: po/guide/extracted/wz2100-units-propulsions.txt:3
+msgid "Propulsions"
+msgstr "추진 장치"
+
+#: po/guide/extracted/wz2100-units-propulsions.txt:4
+msgid "Just as with weapons, you may also discover new types of vehicle propulsions that can be used in designs."
+msgstr "무기와 마찬가지로 디자인에 사용할 수 있는 새로운 종류의 차량 추진 장치를 발견할 수도 있습니다."
+
+#: po/guide/extracted/wz2100-units-propulsions.txt:5
+msgid "When you complete research on a new propulsion, an Intelligence Display message will provide some information on its attributes."
+msgstr "새로운 추진 장치의 연구를 완료하면 보도 디스플레이 메시지가 그 특성에 대한 정보를 알려 줍니다."
+
+#: po/guide/extracted/wz2100-units-propulsions.txt:6
+msgid "Additionally, you can find descriptions of each propulsion in this guide."
+msgstr "또한 이 가이드에서 각 추진 장치에 대한 설명을 찾아볼 수 있습니다."
+
+#: po/guide/extracted/wz2100-units-propulsions.txt:7
+msgid "Understanding the advantages and disadvantages of each propulsion is essential to both designing your own units and combating enemy units."
+msgstr "각 추진 장치의 장단점을 이해하는 것은 자신의 유닛을 디자인하는 데에도, 적 유닛에 맞서는 데에도 필수적입니다."
+
+#. TRANSLATORS:
+#. The guide topic title - please maintain original capitalization
+#: po/guide/extracted/wz2100-units-repairing.txt:3
+msgid "Repairing Units"
+msgstr "유닛 수리"
+
+#: po/guide/extracted/wz2100-units-repairing.txt:4
+msgid "You can design a unit with a repair turret instead of a weapon, and it can be ordered to repair your other units."
+msgstr "무기 대신 수리 포탑을 단 유닛을 디자인하면, 다른 유닛을 수리하도록 명령할 수 있습니다."
+
+#: po/guide/extracted/wz2100-units-repairing.txt:5
+msgid "You can also keep the repair units back from the battle, and use the Retreat Options to set your offensive units to retreat to them for repair at a certain damage level."
+msgstr "수리 유닛을 전투에서 떨어뜨려 두고, 후퇴 옵션을 사용해 공격 유닛이 일정 손상 수준에 이르면 그쪽으로 후퇴해 수리받도록 설정할 수도 있습니다."
+
+#: po/guide/extracted/wz2100-units-repairing.txt:6
+msgid "Retreating and repairing units is often far preferable to losing experienced units on the battlefield."
+msgstr "후퇴해서 수리하는 편이 전장에서 경험 많은 유닛을 잃는 것보다 훨씬 낫습니다."
+
+#. TRANSLATORS:
+#. The guide topic title - please maintain original capitalization
+#: po/guide/extracted/wz2100-units-sensors-cb.txt:3
+msgid "CB Sensors"
+msgstr "CB 센서"
+
+#: po/guide/extracted/wz2100-units-sensors-cb.txt:4
+msgid "Counter-Battery (CB) Sensors dramatically alter the battlefield by allowing artillery units to directly target distant artillery platforms - provided they have the range."
+msgstr "대포병(CB) 센서는 포병 유닛이 사거리가 닿는 한 멀리 있는 적 포병 진지를 직접 목표로 삼을 수 있게 하여 전장을 크게 바꿔 놓습니다."
+
+#: po/guide/extracted/wz2100-units-sensors-cb.txt:5
+msgid "Identified structures or units will be colored red in the fog of war once a CB Sensor detects the launch of any enemy artillery."
+msgstr "CB 센서가 적 포병의 발사를 감지하면, 식별된 구조물이나 유닛이 전장의 안개 속에서 빨간색으로 표시됩니다."
+
+#: po/guide/extracted/wz2100-units-sensors-cb.txt:6
+msgid "If active, artillery units prioritize CB Sensor targets over targets revealed by normal Sensors."
+msgstr "활성화되어 있으면 포병 유닛은 일반 센서가 밝혀낸 목표보다 CB 센서의 목표를 우선합니다."
+
+#. TRANSLATORS:
+#. The guide topic title - please maintain original capitalization
+#: po/guide/extracted/wz2100-units-sensors-unassigning.txt:3
+msgid "Un-Assigning"
+msgstr "배속 해제"
+
+#: po/guide/extracted/wz2100-units-sensors-unassigning.txt:4
+msgid "To un-assign a unit from a sensor, the easiest way is to right-click the unit, and then tell it to move somewhere."
+msgstr "센서에서 유닛의 배속을 해제하는 가장 쉬운 방법은 유닛을 길게 누르거나 오른쪽 클릭한 뒤 어딘가로 이동하라고 명령하는 것입니다."
+
+#: po/guide/extracted/wz2100-units-sensors-unassigning.txt:5
+msgid "Multiple units can be selected by holding CTRL while clicking."
+msgstr "CTRL 키를 누른 채 클릭하면 여러 유닛을 선택할 수 있습니다."
+
+#. TRANSLATORS:
+#. The guide topic title - please maintain original capitalization
+#: po/guide/extracted/wz2100-units-sensors-using.txt:3
+msgid "Using Sensors"
+msgstr "센서 사용하기"
+
+#: po/guide/extracted/wz2100-units-sensors-using.txt:4
+msgid "Artillery structures are the easiest. Simply build a sensor tower, and if the sensor tower is targeting something within your artillery structures' weapon range, they will fire at it."
+msgstr "포병 구조물이 가장 쉽습니다. 센서 탑을 짓기만 하면, 센서 탑이 포병 구조물의 무기 사거리 안에 있는 무언가를 목표로 삼을 때 포병 구조물이 그것을 사격합니다."
+
+#: po/guide/extracted/wz2100-units-sensors-using.txt:5
+msgid "An artillery tank, however, needs to be explicitly assigned to a sensor to function. Select the artillery tanks, then click on a sensor to assign the tanks to the sensor."
+msgstr "반면 포병 전차는 작동하려면 센서에 명시적으로 배속해야 합니다. 포병 전차를 선택한 뒤 센서를 클릭해 전차를 센서에 배속하세요."
+
+#: po/guide/extracted/wz2100-units-sensors-using.txt:6
+msgid "Once the artillery is assigned, if it is assigned to a sensor tower, that tower will target enemies that come in range automatically."
+msgstr "포병을 배속하면, 센서 탑에 배속된 경우 그 탑이 사거리에 들어오는 적을 자동으로 목표로 삼습니다."
+
+#: po/guide/extracted/wz2100-units-sensors-using.txt:7
+msgid "If it is assigned to a sensor tank, the sensor can be used to attack enemies by selecting the sensor and targeting an enemy. All artillery assigned to the sensor will attack its target."
+msgstr "센서 전차에 배속된 경우에는 센서를 선택하고 적을 목표로 지정해 적을 공격할 수 있습니다. 센서에 배속된 모든 포병이 그 목표를 공격합니다."
+
+#. TRANSLATORS:
+#. The guide topic title - please maintain original capitalization
+#: po/guide/extracted/wz2100-units-sensors.txt:3
+msgid "Sensors"
+msgstr "센서"
+
+#: po/guide/extracted/wz2100-units-sensors.txt:4
+msgid "Sensors can be used for scouting and surveillance, but they also have a more important usage: to spot for artillery."
+msgstr "센서는 정찰과 감시에도 쓸 수 있지만, 더 중요한 용도가 있습니다. 바로 포병을 위해 목표를 관측하는 것입니다."
+
+#: po/guide/extracted/wz2100-units-sensors.txt:5
+msgid "Artillery weapons, by themselves, cannot fire more than their own sensor range (8 tiles without upgrades)."
+msgstr "포병 무기는 자체 센서 사거리(업그레이드 없이 8타일)보다 멀리 사격할 수 없습니다."
+
+#: po/guide/extracted/wz2100-units-sensors.txt:6
+msgid "However, even the most basic artillery weapon has a weapon range that exceeds its built-in sensor range. To use it, you will need to build and deploy sensors on the battlefield (either sensor towers or tanks with sensor turrets)."
+msgstr "하지만 가장 기본적인 포병 무기조차 무기 사거리가 내장 센서 사거리를 넘어섭니다. 이를 활용하려면 전장에 센서(센서 탑 또는 센서 포탑을 단 전차)를 건설하고 배치해야 합니다."
+
+#. TRANSLATORS:
+#. The guide topic title - please maintain original capitalization
+#: po/guide/extracted/wz2100-units-thermaldamage.txt:3
+msgid "Kinetic & Thermal Damage"
+msgstr "운동 및 열 피해"
+
+#: po/guide/extracted/wz2100-units-thermaldamage.txt:4
+msgid "Most weapons deal damage through kinetic means (bullets, rockets, etc.), and are therefore affected by standard kinetic armor plating."
+msgstr "대부분의 무기는 운동 방식(총알, 로켓 등)으로 피해를 주며, 따라서 일반 운동 방어 장갑의 영향을 받습니다."
+
+#: po/guide/extracted/wz2100-units-thermaldamage.txt:5
+msgid "However, some weapons instead deal thermal damage, which is unaffected by a target's kinetic armor."
+msgstr "하지만 일부 무기는 대신 열 피해를 주며, 이는 대상의 운동 방어력에 영향을 받지 않습니다."
+
+#: po/guide/extracted/wz2100-units-thermaldamage.txt:6
+msgid "Instead, thermal weapons are mitigated by a target's thermal armor."
+msgstr "대신 열 무기는 대상의 열 방어력으로 경감됩니다."
+
+#: po/guide/extracted/wz2100-units-thermaldamage.txt:7
+msgid "A unit's kinetic and thermal armor can be seen in the design menu, on the body selection screen."
+msgstr "유닛의 운동 및 열 방어력은 디자인 메뉴의 차체 선택 화면에서 볼 수 있습니다."
+
+#: po/guide/extracted/wz2100-units-thermaldamage.txt:8
+msgid "Note that all units have less thermal armor than kinetic armor. This means thermal damage will be reduced less than kinetic damage!"
+msgstr "모든 유닛은 운동 방어력보다 열 방어력이 낮다는 점에 유의하세요. 즉 열 피해는 운동 피해보다 덜 경감됩니다!"
+
+#. TRANSLATORS:
+#. The guide topic title - please maintain original capitalization
+#: po/guide/extracted/wz2100-units-vtols-attacking.txt:3
+msgid "Attacking"
+msgstr "공격"
+
+#. TRANSLATORS:
+#. The guide topic title - please maintain original capitalization
+#: po/guide/extracted/wz2100-units-vtols-designing.txt:3
+msgid "Designing VTOLs"
+msgstr "VTOL 디자인"
+
+#: po/guide/extracted/wz2100-units-vtols-designing.txt:7
+msgid "Remember: You will need a \"VTOL Factory\" to actually build VTOL unit designs."
+msgstr "기억하세요: VTOL 유닛 디자인을 실제로 생산하려면 \"VTOL 공장\"이 필요합니다."
+
+#. TRANSLATORS:
+#. The guide topic title - please maintain original capitalization
+#: po/guide/extracted/wz2100-units-vtols-weapons.txt:3
+#: po/guide/extracted/wz2100-weapons.txt:3
+msgid "Weapons"
+msgstr "무기"
+
+#: po/guide/extracted/wz2100-units-vtols-weapons.txt:4
+msgid "Most weapons have a VTOL equivalent, which does at least twice as much damage, but has limited ammo."
+msgstr "대부분의 무기에는 최소 두 배의 피해를 주지만 탄약이 제한된 VTOL 버전이 있습니다."
+
+#. TRANSLATORS:
+#. The guide topic title - please maintain original capitalization
+#: po/guide/extracted/wz2100-units-vtols.txt:3
+msgid "VTOLs"
+msgstr "VTOL"
+
+#: po/guide/extracted/wz2100-units-vtols.txt:5
+msgid "To produce VTOL units, you will need to have discovered & researched the \"VTOL Propulsion\" and \"VTOL Factory\"."
+msgstr "VTOL 유닛을 생산하려면 \"VTOL 추진 장치\"와 \"VTOL 공장\"을 발견하고 연구해야 합니다."
+
+#: po/guide/extracted/wz2100-units-vtols.txt:6
+msgid "You should also research and build a few \"VTOL Rearming Pads\", so your VTOL units can reload ammo."
+msgstr "VTOL 유닛이 탄약을 다시 채울 수 있도록 \"VTOL 재무장 패드\"도 몇 개 연구하고 건설해야 합니다."
+
+#. TRANSLATORS:
+#. The guide topic title - please maintain original capitalization
+#: po/guide/extracted/wz2100-units-weaponselection.txt:3
+msgid "Weapon Selection"
+msgstr "무기 선택"
+
+#: po/guide/extracted/wz2100-units-weaponselection.txt:4
+#: po/guide/extracted/wz2100-weapons.txt:4
+msgid "As you discover and research more weapons, you'll also discover that certain weapons may work dramatically better for certain situations than others (or versus certain enemy units or structures)."
+msgstr "더 많은 무기를 발견하고 연구하다 보면, 특정 무기가 특정 상황(또는 특정 적 유닛이나 구조물을 상대할 때)에서 다른 무기보다 훨씬 효과적일 수 있다는 것도 알게 됩니다."
+
+#: po/guide/extracted/wz2100-units-weaponselection.txt:5
+#: po/guide/extracted/wz2100-weapons.txt:5
+msgid "When you complete research on a new weapon, an Intelligence Display message will provide some information on its attributes."
+msgstr "새로운 무기의 연구를 완료하면 보도 디스플레이 메시지가 그 특성에 대한 정보를 알려 줍니다."
+
+#: po/guide/extracted/wz2100-units-weaponselection.txt:6
+#: po/guide/extracted/wz2100-weapons.txt:6
+msgid "It is to your advantage to experiment with different weapon types. If you're having trouble and haven't re-evaluated your force's composition in a while, it might be time to consider changing the weapons for stronger ones, or new varieties!"
+msgstr "다양한 무기 종류를 시험해 보는 것이 유리합니다. 어려움을 겪고 있는데 한동안 부대 구성을 재평가하지 않았다면, 더 강한 무기나 새로운 종류로 교체해 볼 때일 수 있습니다!"
+
+#. TRANSLATORS:
+#. The guide topic title - please maintain original capitalization
+#: po/guide/extracted/wz2100-units.txt:3
+msgid "Units"
+msgstr "유닛"
+
+#: po/guide/extracted/wz2100-units.txt:4
+msgid "You will need to design and build new units if you want to overpower your enemies and get that sweet taste of victory."
+msgstr "적을 압도하고 승리의 달콤한 맛을 보려면 새로운 유닛을 디자인하고 생산해야 합니다."
+
+#: po/guide/extracted/wz2100-units.txt:5
+msgid "This aspect of the game is what makes Warzone 2100 unique in its own way."
+msgstr "이 부분이 Warzone 2100만의 독특함을 만들어 줍니다."
+
+#: po/guide/extracted/wz2100-units.txt:6
+msgid "To be able to design units, a Command Center is required."
+msgstr "유닛을 디자인하려면 명령 센터가 필요합니다."
+
+#. TRANSLATORS:
+#. The guide topic title - please maintain original capitalization
+#: po/guide/extracted/wz2100-weapons-allrounder.txt:3
+msgid "All-Rounder"
+msgstr "만능형"
+
+#: po/guide/extracted/wz2100-weapons-allrounder.txt:4
+msgid "\"All-Rounder\" weapons are less effective than specialized weapons."
+msgstr "\"만능형\" 무기는 특화 무기보다 효과가 떨어집니다."
+
+#: po/guide/extracted/wz2100-weapons-allrounder.txt:5
+msgid "However, All-Rounder weapons are moderately effective against all target types, unlike specialized weapons."
+msgstr "하지만 특화 무기와 달리 만능형 무기는 모든 목표 유형에 대해 보통 수준의 효과를 냅니다."
+
+#: po/guide/extracted/wz2100-weapons-allrounder.txt:6
+msgid "All-Rounder weapons also give significant bonus hitpoints to the unit that it's equipped to, at the cost of having higher weight values."
+msgstr "또한 만능형 무기는 장착한 유닛에게 상당한 추가 체력을 주지만, 대신 무게가 더 큽니다."
+
+#. TRANSLATORS:
+#. The guide topic title - please maintain original capitalization
+#: po/guide/extracted/wz2100-weapons-antiair.txt:3
+msgid "Anti-Air"
+msgstr "대공"
+
+#: po/guide/extracted/wz2100-weapons-antiair.txt:4
+msgid "Anti-Air (or AA) weapons are specialized againt all types of flying units."
+msgstr "대공(AA) 무기는 모든 종류의 비행 유닛에 특화되어 있습니다."
+
+#: po/guide/extracted/wz2100-weapons-antiair.txt:5
+msgid "However, AA weapons are incapable of attacking structures or units on the ground."
+msgstr "하지만 AA 무기는 지상의 구조물이나 유닛을 공격할 수 없습니다."
+
+#: po/guide/extracted/wz2100-weapons-antiair.txt:6
+msgid "While AA weapons are excellent for dealing with airborne threats, they must be protected from threats on the ground."
+msgstr "AA 무기는 공중 위협을 처리하는 데는 훌륭하지만, 지상의 위협으로부터 보호해 주어야 합니다."
+
+#. TRANSLATORS:
+#. The guide topic title - please maintain original capitalization
+#: po/guide/extracted/wz2100-weapons-antipersonnel.txt:3
+msgid "Anti-Personnel"
+msgstr "대인"
+
+#: po/guide/extracted/wz2100-weapons-antipersonnel.txt:4
+msgid "Anti-Personnel weapons are extremely effective at mowing down enemy infantry and light vehicles."
+msgstr "대인 무기는 적 보병과 경량 차량을 쓸어버리는 데 매우 효과적입니다."
+
+#: po/guide/extracted/wz2100-weapons-antipersonnel.txt:5
+msgid "However, these weapons are less effective against structures and heavily armored targets."
+msgstr "하지만 구조물이나 중장갑 목표에는 효과가 떨어집니다."
+
+#. TRANSLATORS:
+#. The guide topic title - please maintain original capitalization
+#: po/guide/extracted/wz2100-weapons-antitank.txt:3
+msgid "Anti-Tank"
+msgstr "대전차"
+
+#: po/guide/extracted/wz2100-weapons-antitank.txt:4
+msgid "Anti-Tank weapons are specialized against all types of enemy vehicles."
+msgstr "대전차 무기는 모든 종류의 적 차량에 특화되어 있습니다."
+
+#: po/guide/extracted/wz2100-weapons-antitank.txt:5
+msgid "However, Anti-Tank weapons are less effective against structures, and especially ineffective against infantry."
+msgstr "하지만 구조물에는 효과가 떨어지고, 특히 보병에게는 효과가 거의 없습니다."
+
+#: po/guide/extracted/wz2100-weapons-antitank.txt:6
+msgid "Generally, Anti-Tank weapons are lightweight, but provide very little hitpoints. Vehicles with these weapons will be more frail than ones equipped with most other weapon types."
+msgstr "일반적으로 대전차 무기는 가볍지만 체력을 거의 제공하지 않습니다. 이 무기를 단 차량은 다른 대부분의 무기를 단 차량보다 약합니다."
+
+#. TRANSLATORS:
+#. The guide topic title - please maintain original capitalization
+#: po/guide/extracted/wz2100-weapons-artillery.txt:3
+msgid "Artillery"
+msgstr "포병"
+
+#: po/guide/extracted/wz2100-weapons-artillery.txt:4
+msgid "Artillery weapons are devastating against infantry and most structures."
+msgstr "포병 무기는 보병과 대부분의 구조물에 대해 파괴적입니다."
+
+#: po/guide/extracted/wz2100-weapons-artillery.txt:5
+msgid "However, Artillery weapons are less effective against bunkers and tracked vehicles."
+msgstr "하지만 포병 무기는 벙커와 무한궤도 차량에는 효과가 떨어집니다."
+
+#: po/guide/extracted/wz2100-weapons-artillery.txt:6
+msgid "Most (but not all) Artillery weapons must be stationary in order to fire. This combined with the very low amount of hitpoints provided by Artillery weapons means Artillery-equipped units are vulnerable on their own."
+msgstr "대부분의(전부는 아닌) 포병 무기는 사격하려면 정지해 있어야 합니다. 여기에 포병 무기가 제공하는 매우 적은 체력까지 더해져, 포병 장착 유닛은 단독으로는 취약합니다."
+
+#: po/guide/extracted/wz2100-weapons-artillery.txt:7
+msgid "Thus, Artillery weapons are best used to support other units or structures while avoiding direct confrontation."
+msgstr "따라서 포병 무기는 직접 교전을 피하면서 다른 유닛이나 구조물을 지원하는 데 가장 적합합니다."
+
+#. TRANSLATORS:
+#. The guide topic title - please maintain original capitalization
+#: po/guide/extracted/wz2100-weapons-bombs-explosive.txt:3
+msgid "High-Explosive Bombs"
+msgstr "고폭탄"
+
+#: po/guide/extracted/wz2100-weapons-bombs-explosive.txt:4
+msgid "Explosive bombs act similarly to ground-based Artillery weapons (such as Mortars)."
+msgstr "폭발탄은 지상형 포병 무기(박격포 등)와 비슷하게 작동합니다."
+
+#: po/guide/extracted/wz2100-weapons-bombs-explosive.txt:5
+msgid "These bombs explode on impact, damaging everything caught in the blast."
+msgstr "이 폭탄은 충돌 시 폭발하여 폭발 범위 안의 모든 것에 피해를 줍니다."
+
+#: po/guide/extracted/wz2100-weapons-bombs-explosive.txt:6
+msgid "Like Artillery weapons, explosive bombs excel at destroying most structures and groups of infantry and light vehicles, but struggle against bunkers and heavily armored tanks."
+msgstr "포병 무기처럼 폭발탄은 대부분의 구조물과 보병 및 경량 차량 무리를 파괴하는 데 뛰어나지만, 벙커와 중장갑 전차에는 고전합니다."
+
+#: po/guide/extracted/wz2100-weapons-bombs-explosive.txt:7
+msgid "Just make sure your own units and structures aren't caught in the blast!"
+msgstr "다만 아군 유닛과 구조물이 폭발에 휘말리지 않도록 주의하세요!"
+
+#. TRANSLATORS:
+#. The guide topic title - please maintain original capitalization
+#: po/guide/extracted/wz2100-weapons-bombs-incendiary.txt:3
+msgid "Incendiary Bombs"
+msgstr "소이탄"
+
+#: po/guide/extracted/wz2100-weapons-bombs-incendiary.txt:4
+msgid "Incendiary bombs act somewhat similarly to ground-based Flamer weapons."
+msgstr "소이탄은 지상형 화염방사기 무기와 다소 비슷하게 작동합니다."
+
+#: po/guide/extracted/wz2100-weapons-bombs-incendiary.txt:5
+msgid "Incendiary bombs deal low damage on impact, but will instantly ignite a large area around the impact site."
+msgstr "소이탄은 충돌 시 낮은 피해를 주지만, 충돌 지점 주변의 넓은 지역에 즉시 불을 붙입니다."
+
+#: po/guide/extracted/wz2100-weapons-bombs-incendiary.txt:6
+msgid "Enemy units and structures that linger within this area will take a large amount of damage over time."
+msgstr "이 지역에 머무르는 적 유닛과 구조물은 시간이 지남에 따라 큰 피해를 입습니다."
+
+#: po/guide/extracted/wz2100-weapons-bombs-incendiary.txt:7
+msgid "Like Flamer weapons, incendiary bombs are excellent againt all unit types and bunkers, but are weak against hardened structures."
+msgstr "화염방사기처럼 소이탄은 모든 유닛 유형과 벙커에 훌륭하지만, 강화 구조물에는 약합니다."
+
+#. TRANSLATORS:
+#. The guide topic title - please maintain original capitalization
+#: po/guide/extracted/wz2100-weapons-bombs.txt:3
+msgid "Bomb Bays"
+msgstr "폭탄창"
+
+#: po/guide/extracted/wz2100-weapons-bombs.txt:4
+msgid "Bomb bays are a unique weapon type that can only be equipped onto VTOLs."
+msgstr "폭탄창은 VTOL에만 장착할 수 있는 독특한 무기 유형입니다."
+
+#: po/guide/extracted/wz2100-weapons-bombs.txt:5
+msgid "While their attack range is short and their ammo capacity is low, bomb bays grant bonus hitpoints and generally pack a more powerful payload compared to other VTOL weapons."
+msgstr "공격 사거리가 짧고 탄약 용량이 적지만, 폭탄창은 추가 체력을 주며 대체로 다른 VTOL 무기보다 더 강력한 탄두를 탑재합니다."
+
+#: po/guide/extracted/wz2100-weapons-bombs.txt:6
+msgid "Like all other weapons, different bombs have different effects, strengths, and applications."
+msgstr "다른 모든 무기처럼 폭탄마다 효과, 강점, 용도가 다릅니다."
+
+#. TRANSLATORS:
+#. The guide topic title - please maintain original capitalization
+#: po/guide/extracted/wz2100-weapons-bunkerbuster.txt:3
+msgid "Bunker Buster"
+msgstr "벙커 버스터"
+
+#: po/guide/extracted/wz2100-weapons-bunkerbuster.txt:4
+msgid "The Bunker Buster is a unique weapon that is exceptionally effective against all structures."
+msgstr "벙커 버스터는 모든 구조물에 대해 매우 효과적인 독특한 무기입니다."
+
+#: po/guide/extracted/wz2100-weapons-bunkerbuster.txt:5
+msgid "However, the Bunker Buster is extremely weak against any non-structure target."
+msgstr "하지만 구조물이 아닌 목표에는 극도로 약합니다."
+
+#. TRANSLATORS:
+#. The guide topic title - please maintain original capitalization
+#: po/guide/extracted/wz2100-weapons-flamer.txt:3
+msgid "Flamer"
+msgstr "화염방사기"
+
+#: po/guide/extracted/wz2100-weapons-flamer.txt:4
+msgid "Incendiary \"Flamer\" weapons are effective against infantry and weaker propulsion tanks."
+msgstr "소이 \"화염방사기\" 무기는 보병과 추진 장치가 약한 전차에 효과적입니다."
+
+#: po/guide/extracted/wz2100-weapons-flamer.txt:5
+msgid "Flamer weapons are also excellent against bunkers and scavenger structures, but weaker against other structures."
+msgstr "화염방사기는 벙커와 약탈자 구조물에도 훌륭하지만, 다른 구조물에는 약합니다."
+
+#: po/guide/extracted/wz2100-weapons-flamer.txt:6
+msgid "Flamers can \"penetrate\" units, damaging and possibly igniting multiple units in a single burst, thus making Flamer weapons excellent crowd-killers."
+msgstr "화염방사기는 유닛을 \"관통\"하여 한 번의 분사로 여러 유닛에 피해를 주고 불을 붙일 수도 있어, 군집을 쓸어버리는 데 탁월합니다."
+
+#: po/guide/extracted/wz2100-weapons-flamer.txt:7
+msgid "However, due to their short attack ranges, Flamer weapons can be risky to use."
+msgstr "하지만 공격 사거리가 짧아서 화염방사기를 사용하는 것은 위험할 수 있습니다."

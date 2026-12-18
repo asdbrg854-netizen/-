@@ -68,6 +68,10 @@ void radarInitVars();			///< Recalculate minimap variables. For initialization c
 
 std::shared_ptr<WIDGET> getRadarWidget();
 bool isMouseOverRadar();
+#if defined(__ANDROID__)
+bool androidTouchRadarHit(int x, int y);
+void androidTouchRadarJump(int x, int y);
+#endif
 bool isRadarDragging();
 
 extern PIELIGHT clanColours[];

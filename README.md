@@ -4,7 +4,7 @@
 
 # Warzone2100 Mobile
 
-A touch-friendly Android adaptation of [Warzone 2100](https://wz2100.net), the free and open-source real-time strategy game.
+A touch-friendly Android adaptation of [Warzone 2100](https://wz2100.net), the free and open-source real-time strategy game. Based on Warzone 2100 **4.7.0** (April 2026).
 
 > **Unofficial.** Warzone2100 Mobile is an independent adaptation by MSJ Games. It is not made, endorsed or supported by the Warzone 2100 Project.
 
@@ -13,12 +13,13 @@ A touch-friendly Android adaptation of [Warzone 2100](https://wz2100.net), the f
 - **Touch-friendly main menu** for phones.
 - **Local Player:** create or join a room over the same Wi-Fi or a phone hotspot, with automatic room discovery, one-tap join, a Refresh button and troubleshooting hints.
 - **Thanks screen** crediting Pumpkin Studios, the Warzone 2100 Project team, and the artists, musicians, mappers, translators and testers.
-- **Translations** of the new screens for 11 languages (Arabic, French, German, Spanish, Italian, Brazilian Portuguese, Russian, Turkish, Simplified Chinese, Korean, Polish).
+- **Touch controls:** the map follows your finger exactly and keeps gliding after a flick. Pinch to zoom, twist with two fingers to rotate, tap or drag on the minimap to jump the camera there, long-press to give an order, long-press and drag to box-select. PC-only settings (mouse, keyboard shortcuts, window mode) are hidden.
+- **Translations:** the new screens are translated into 22 languages. The game's own texts follow the upstream translations: Arabic, French, Brazilian Portuguese, Russian, Simplified Chinese and Turkish are complete; German, Spanish and Italian are above 93%; Polish and Korean are the least complete. The in-game guide exists in 20 languages (including Arabic, Korean, Turkish and Polish). Current numbers: `python3 platforms/android/tools/po2mo.py && python3 platforms/android/tools/po_coverage.py`.
 - **Own branding:** name, launcher icon and version number. The app does not check the original project's servers for updates.
 
 ## Status
 
-Early development. The Android code has not yet been tested on a wide range of devices. Bug reports are welcome.
+Early development. The Android code has not yet been tested on a wide range of devices, and the latest touch, settings and translation changes have not yet been compiled or run on a device. Bug reports are welcome.
 
 ## Building
 

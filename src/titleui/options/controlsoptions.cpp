@@ -1104,6 +1104,7 @@ std::shared_ptr<OptionsForm> makeControlsOptionsForm()
 {
 	auto result = KeyOptionsForm::make();
 
+#if !defined(__ANDROID__) // PC mouse options mean nothing on a touch device
 	// Mouse:
 	result->addSection(OptionsSection(N_("Mouse"), ""), true);
 	{
@@ -1191,6 +1192,8 @@ std::shared_ptr<OptionsForm> makeControlsOptionsForm()
 		result->addOption(optionInfo, valueChanger, true);
 	}
 
+#endif // !__ANDROID__
+
 	// Touch:
 	result->addSection(OptionsSection(N_("Touch"), ""), true);
 	{
@@ -1264,6 +1267,7 @@ std::shared_ptr<OptionsForm> makeControlsOptionsForm()
 		);
 		result->addOption(optionInfo, valueChanger, true);
 	}
+#if !defined(__ANDROID__) // mouse camera rotate/pan, keyboard shortcuts and key reset: PC only
 	{
 		auto optionInfo = OptionInfo("controls.mouse.rotateCamera", N_("Mouse Rotate"), "");
 		auto valueChanger = OptionsDropdown<optional<MOUSE_KEY_CODE>>::make(
@@ -1356,6 +1360,7 @@ std::shared_ptr<OptionsForm> makeControlsOptionsForm()
 		result->addOption(optionInfo, valueChanger, true);
 	}
 
+#endif // !__ANDROID__
 	return result;
 }
 

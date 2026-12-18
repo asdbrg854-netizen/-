@@ -84,19 +84,19 @@ msgid "The middle / central button closes any open command interface."
 msgstr "Orta / Merkezi buton açık bütün komut arayüzlerini kapatır."
 
 msgid "Defending Your Base"
-msgstr ""
+msgstr "Üssünüzü Savunmak"
 
 msgid "In Warzone 2100, your home base persists throughout the campaign."
-msgstr ""
+msgstr "Warzone 2100'de ana üssünüz kampanya boyunca varlığını sürdürür."
 
 msgid "As such, preparing for the future defense of your home base is essential."
-msgstr ""
+msgstr "Bu nedenle ana üssünüzün gelecekteki savunmasına hazırlanmak çok önemlidir."
 
 msgid "While units are obviously helpful to defend your base, the design of your base is also critical."
-msgstr ""
+msgstr "Birimler üssünüzü savunmak için elbette faydalıdır, ancak üssünüzün tasarımı da en az onlar kadar önemlidir."
 
 msgid "Build defensive structures that provide cover, restrict access, sense enemies, and dispense damage, so that you can better counter enemy attacks."
-msgstr ""
+msgstr "Siper sağlayan, erişimi kısıtlayan, düşmanları algılayan ve hasar veren savunma yapıları inşa ederek düşman saldırılarına daha iyi karşılık verin."
 
 msgid "Intelligence Display"
 msgstr "İstihbarat Ekranı"
@@ -186,853 +186,853 @@ msgid "This will open the Structures menu on the left side of screen, with a but
 msgstr "Bu, oluşturabileceğiniz her yapı için bir düğme ile ekranın sol tarafındaki Yapılar menüsünü açacaktır."
 
 msgid "Select the desired structure button. A silhouette will appear in the game world - this is where your structure will be placed once you confirm."
-msgstr ""
+msgstr "İstediğiniz yapı düğmesini seçin. Oyun dünyasında bir siluet belirir; onayladığınızda yapınız buraya yerleştirilecektir."
 
 msgid "Move the silhouette by moving the input device."
-msgstr ""
+msgstr "Giriş aygıtını hareket ettirerek siluetin yerini değiştirin."
 
 msgid "- If a structure is buildable in a location, the silhouette will be colored green when you hover over a location."
-msgstr ""
+msgstr "- Bir yapı bir konuma inşa edilebiliyorsa, o konumun üzerine geldiğinizde siluet yeşil renkte görünür."
 
 msgid "- If a structure is not buildable in a location, the silhouette will be colored red."
-msgstr ""
+msgstr "- Bir yapı bir konuma inşa edilemiyorsa, siluet kırmızı renkte görünür."
 
 msgid "Once you've chosen a viable location, select to confirm the placement of the build site. A truck will move to the location and begin construction."
-msgstr ""
+msgstr "Uygun bir konum seçtikten sonra, inşaat alanının yerleşimini onaylamak için seçin. Bir kamyon konuma gidip inşaata başlar."
 
 msgid "You can order additional trucks to help out (and build the structure faster) by selecting them and ordering them to target the structure under construction."
-msgstr ""
+msgstr "Ek kamyonları seçip inşa halindeki yapıyı hedef almalarını emrederek yardım etmelerini (ve yapıyı daha hızlı inşa etmelerini) sağlayabilirsiniz."
 
 msgid "Tip: To build \"walls\" (once they are available), you can click and drag to draw a wall in a line."
-msgstr ""
+msgstr "İpucu: “Duvar” inşa etmek için (kullanılabilir hale geldiğinde) tıklayıp sürükleyerek düz bir çizgi halinde duvar çizebilirsiniz."
 
 msgid "Cyborg Factory"
-msgstr ""
+msgstr "Sayborg Fabrikası"
 
 msgid "A Cyborg Factory operates similarly to a standard Factory, but exclusively builds Cyborgs."
-msgstr ""
+msgstr "Sayborg Fabrikası standart bir Fabrikaya benzer şekilde çalışır, ancak yalnızca Sayborg üretir."
 
 msgid "Each Factory can build one Cyborg at a time, but you can queue multiple Cyborgs for production."
-msgstr ""
+msgstr "Her Fabrika aynı anda bir Sayborg üretebilir, ancak üretim için birden fazla Sayborg'u sıraya alabilirsiniz."
 
 msgid "When a Cyborg is produced, it receives the Cyborg Factory’s Unit Orders and proceeds to the factory's Rally Point."
-msgstr ""
+msgstr "Bir Sayborg üretildiğinde Sayborg Fabrikasının Birim Emirlerini alır ve fabrikanın Toplanma Noktasına ilerler."
 
 msgid "Demolishing Structures"
 msgstr "Binalar yıkılıyor"
 
 msgid "Demolishing a building is almost as simple as building one."
-msgstr ""
+msgstr "Bir binayı yıkmak neredeyse bir bina inşa etmek kadar basittir."
 
 msgid "Select \"Demolish Structure\" in the Structures menu and click a building to demolish."
-msgstr ""
+msgstr "Yapılar menüsünden “Yapıyı Yık”ı seçin ve yıkılacak binaya tıklayın."
 
 msgid "A unit will move to the building and destroy it."
-msgstr ""
+msgstr "Bir birim binaya gidip onu yok eder."
 
 msgid "Demolished structures return half the power used to build the structure."
-msgstr ""
+msgstr "Yıkılan yapılar, inşası için harcanan gücün yarısını geri verir."
 
 msgid "Factory"
 msgstr "Fabrika"
 
 msgid "A Factory is used to build units. Each Factory can build one unit at a time, but you can queue multiple units for production."
-msgstr ""
+msgstr "Fabrika birim üretmek için kullanılır. Her Fabrika aynı anda bir birim üretebilir, ancak üretim için birden fazla birimi sıraya alabilirsiniz."
 
 msgid "When a unit is produced, it receives the Factory’s Unit Orders and proceeds to the Factory's Rally Point."
-msgstr ""
+msgstr "Bir birim üretildiğinde Fabrikanın Birim Emirlerini alır ve Fabrikanın Toplanma Noktasına ilerler."
 
 msgid "Note: The base Factory is only able to produce units with Light bodies. Factory modules must be discovered and built to upgrade Factory production capabilities."
-msgstr ""
+msgstr "Not: Temel Fabrika yalnızca Hafif gövdeli birimler üretebilir. Fabrikanın üretim yeteneklerini yükseltmek için Fabrika modülleri keşfedilmeli ve inşa edilmelidir."
 
 msgid "Command Center"
 msgstr "Komuta Merkezi"
 
 msgid "The Command Center is the headquarters of your base."
-msgstr ""
+msgstr "Genel Merkez üssünüzün karargâhıdır."
 
 msgid "It provides access to the mini-map / radar, and the ability to design units."
-msgstr ""
+msgstr "Mini harita / radara erişim sağlar ve birim tasarlama imkânı verir."
 
 msgid "To build a Command Center, click the \"Build\" button on the command panel and select the Command Center structure."
-msgstr ""
+msgstr "Genel Merkez inşa etmek için komut panelinde “İnşa” düğmesine tıklayın ve Genel Merkez yapısını seçin."
 
 msgid "Then, click where you want your builders to construct it."
-msgstr ""
+msgstr "Ardından inşaatçılarınızın nereye inşa etmesini istiyorsanız oraya tıklayın."
 
 msgid "Structure Modules"
-msgstr ""
+msgstr "Yapı Modülleri"
 
 msgid "Power Generators, Factories, and Research Facilities can be upgraded with their respective structure modules."
-msgstr ""
+msgstr "Güç Jeneratörleri, Fabrikalar ve Araştırma Tesisleri, kendi yapı modülleriyle yükseltilebilir."
 
 msgid "Once researched, you can access these modules from the Build menu to apply them to the structures in question."
-msgstr ""
+msgstr "Araştırıldıktan sonra bu modüllere İnşa menüsünden erişip ilgili yapılara uygulayabilirsiniz."
 
 msgid "Alternatively, you can select a Truck or a Combat Engineer and click on the structure in order to begin its construction."
-msgstr ""
+msgstr "Alternatif olarak, bir Kamyon veya Muharebe Mühendisi seçip yapıya tıklayarak modülün inşasını başlatabilirsiniz."
 
 msgid "Note: While one of these structures is being upgraded, it will temporarily be unavailable until the upgrade is complete."
-msgstr ""
+msgstr "Not: Bu yapılardan biri yükseltilirken, yükseltme tamamlanana kadar geçici olarak kullanılamaz."
 
 msgid "Upgrade Effects:"
-msgstr ""
+msgstr "Yükseltme Etkileri:"
 
 msgid "- Power Generator modules increase the rate of power generation"
-msgstr ""
+msgstr "- Güç Jeneratörü modülleri güç üretim hızını artırır"
 
 msgid "- Factory modules allow the production of Medium and Heavy units, as well as decreasing the time it takes to produce units"
-msgstr ""
+msgstr "- Fabrika modülleri Orta ve Ağır birimlerin üretilmesini sağlar ve birim üretim süresini kısaltır"
 
 msgid "- Research Facility modules decrease the time needed to complete assigned research projects"
-msgstr ""
+msgstr "- Araştırma Tesisi modülleri, atanan araştırma projelerinin tamamlanması için gereken süreyi kısaltır"
 
 msgid "Oil Derrick"
-msgstr ""
+msgstr "Petrol Pompası"
 
 msgid "An Oil Derrick can be built by selecting a Truck and targeting an available Oil Resource."
-msgstr ""
+msgstr "Bir Kamyon seçip kullanılabilir bir Petrol Kaynağını hedefleyerek Petrol Pompası inşa edilebilir."
 
 msgid "The destruction of an Oil Derrick will temporarily prevent the construction of another at the same spot until the fire subsides."
-msgstr ""
+msgstr "Bir Petrol Pompasının yok edilmesi, yangın sönene kadar aynı noktaya yenisinin inşa edilmesini geçici olarak engeller."
 
 msgid "To utilize an Oil Derrick and generate power requires a Power Generator."
-msgstr ""
+msgstr "Bir Petrol Pompasını kullanıp güç üretmek için Güç Jeneratörü gerekir."
 
 msgid "Power Generator"
 msgstr "Güç Jeneratörü"
 
 msgid "Each Power Generator uses up to 4 Oil Derricks. So, for example, if you have 10 Oil Derricks you would need 3 Power Generators to utilize all of the oil derricks and generate maximum Power."
-msgstr ""
+msgstr "Her Güç Jeneratörü en fazla 4 Petrol Pompası kullanır. Örneğin 10 Petrol Pompanız varsa, tüm pompaları kullanıp azami Gücü üretmek için 3 Güç Jeneratörüne ihtiyacınız olur."
 
 msgid "While oil derricks must be built on oil resources, Power Generators can be built anywhere on the map. But keep in mind: additional generators beyond one for every 4 derricks will provide no benefit."
-msgstr ""
+msgstr "Petrol pompaları petrol kaynakları üzerine inşa edilmek zorundayken, Güç Jeneratörleri haritanın herhangi bir yerine inşa edilebilir. Ancak unutmayın: her 4 pompa için bir jeneratörün ötesindeki ek jeneratörler hiçbir fayda sağlamaz."
 
 msgid "Rally Point"
-msgstr ""
+msgstr "Toplanma Noktası"
 
 msgid "When a Factory has finished building a unit, the unit will spawn next to the Factory, and then proceed to the Factory's designated Rally Point."
-msgstr ""
+msgstr "Bir Fabrika birim üretmeyi bitirdiğinde birim Fabrikanın yanında belirir ve ardından Fabrikanın belirlenmiş Toplanma Noktasına ilerler."
 
 msgid "By default, the Rally Point is placed next to the Factory. Clicking a Rally Point will allow you to move it."
-msgstr ""
+msgstr "Varsayılan olarak Toplanma Noktası Fabrikanın yanına yerleştirilir. Bir Toplanma Noktasına tıklamak onu taşımanıza olanak tanır."
 
 msgid "Note: Moving a Rally Point while a unit is moving to it will not affect the unit's path."
-msgstr ""
+msgstr "Not: Bir birim kendisine doğru ilerlerken Toplanma Noktasını taşımak, birimin yolunu etkilemez."
 
 msgid "Repair Facility"
 msgstr "Onarım Tesisi"
 
 msgid "Building a Repair Facility creates a fixed structure to which units can retreat to be repaired."
-msgstr ""
+msgstr "Bir Tamir Tesisi inşa etmek, birimlerin tamir edilmek üzere geri çekilebileceği sabit bir yapı oluşturur."
 
 msgid "Repair Facilities can repair units faster than mobile units with repair turrets."
-msgstr ""
+msgstr "Tamir Tesisleri, tamir taretli hareketli birimlerden daha hızlı birim tamir edebilir."
 
 msgid "Research Facility"
 msgstr "Araştırma Tesisi"
 
 msgid "Research Facilities are required in order to research new technologies."
-msgstr ""
+msgstr "Yeni teknolojileri araştırmak için Araştırma Tesisleri gereklidir."
 
 msgid "Each Research Facility can research one technology at a time."
-msgstr ""
+msgstr "Her Araştırma Tesisi aynı anda bir teknoloji araştırabilir."
 
 msgid "VTOL Factory"
 msgstr "DİvK Fabrikası"
 
 msgid "A VTOL Factory is used to build units with VTOL propulsion (i.e. flying units)."
-msgstr ""
+msgstr "DİvK Fabrikası, DİvK tahrikli birimler (yani uçan birimler) üretmek için kullanılır."
 
 msgid "Each VTOL Factory can build one unit at a time, but you can queue multiple units for production."
-msgstr ""
+msgstr "Her DİvK Fabrikası aynı anda bir birim üretebilir, ancak üretim için birden fazla birimi sıraya alabilirsiniz."
 
 msgid "When a VTOL Factory is done building a unit, it will order it to fly and land near the factory's Rally Point."
-msgstr ""
+msgstr "Bir DİvK Fabrikası bir birimi üretmeyi bitirdiğinde, ona fabrikanın Toplanma Noktası yakınına uçup inmesini emreder."
 
 msgid "Structures"
 msgstr "Yapılar"
 
 msgid "Building structures is absolutely vital in Warzone 2100 - from Factories which build units, to Research Facilities that research new technologies."
-msgstr ""
+msgstr "Yapı inşa etmek Warzone 2100'de kesinlikle hayati önem taşır — birim üreten Fabrikalardan yeni teknolojiler araştıran Araştırma Tesislerine kadar."
 
 msgid "Building can be done with units with Trucks as turrets and/or Combat Engineers."
-msgstr ""
+msgstr "İnşaat, taret olarak Kamyon taşıyan birimlerle ve/veya Muharebe Mühendisleriyle yapılabilir."
 
 msgid "Attack Range"
 msgstr "Saldırı Menzili"
 
 msgid "You can use the Unit Orders menu to configure unit \"Attack Range\"."
-msgstr ""
+msgstr "Birim Emirleri menüsünü kullanarak birim “Saldırı Menzili”ni ayarlayabilirsiniz."
 
 msgid "- Optimum Range: Fires at the most accurate range"
-msgstr ""
+msgstr "- En Uygun Menzil: En isabetli menzilde ateş eder"
 
 msgid "- Short Range: Moves to short range and attacks"
-msgstr ""
+msgstr "- Kısa Menzil: Kısa menzile gidip saldırır"
 
 msgid "- Long Range: Attacks at long range (default)"
-msgstr ""
+msgstr "- Uzun Menzil: Uzun menzilden saldırır (varsayılan)"
 
 msgid "Firing Mode"
 msgstr "Atış Modu"
 
 msgid "You can use the Unit Orders menu to configure unit \"Firing Mode\"."
-msgstr ""
+msgstr "Birim Emirleri menüsünü kullanarak birim “Ateş Modu”nu ayarlayabilirsiniz."
 
 msgid "- Fire At Will: Fires at any enemy (default)"
-msgstr ""
+msgstr "- Serbest Ateş: Herhangi bir düşmana ateş eder (varsayılan)"
 
 msgid "- Return Fire: Only fire if fired at"
-msgstr ""
+msgstr "- Karşılık Ver: Yalnızca kendisine ateş edilirse ateş eder"
 
 msgid "- Do Not Fire: Units will not fire"
-msgstr ""
+msgstr "- Ateş Etme: Birimler ateş etmez"
 
 msgid "Movement"
-msgstr ""
+msgstr "Hareket"
 
 msgid "You can use the Unit Orders menu to configure unit \"Movement\"."
-msgstr ""
+msgstr "Birim Emirleri menüsünü kullanarak birim “Hareketi”ni ayarlayabilirsiniz."
 
 msgid "- Patrol: Move between two points. Just click a point on the map after selecting it"
-msgstr ""
+msgstr "- Devriye: İki nokta arasında hareket eder. Birimi seçtikten sonra haritada bir noktaya tıklamanız yeterli"
 
 msgid "- Circle: (VTOLs only) Move in a circle over a position. Just click an area after selecting it"
-msgstr ""
+msgstr "- Daire: (Yalnızca DİvK'ler) Bir konum üzerinde daire çizerek hareket eder. Birimi seçtikten sonra bir alana tıklamanız yeterli"
 
 msgid "- Pursue: Pursue enemy"
-msgstr ""
+msgstr "- Takip: Düşmanı takip eder"
 
 msgid "- Guard: Stay near an area or structure. (default)"
-msgstr ""
+msgstr "- Nöbet: Bir alanın veya yapının yakınında kalır. (varsayılan)"
 
 msgid "- Hold Position: Do not move under any circumstances"
-msgstr ""
+msgstr "- Pozisyonu Koru: Hiçbir koşulda hareket etmez"
 
 msgid "Recycling"
-msgstr ""
+msgstr "Geri Dönüştürme"
 
 msgid "Recycling a unit will send it to the nearest Factory or Repair Facility, where it will be removed from play."
-msgstr ""
+msgstr "Bir birimi geri dönüştürmek, onu en yakın Fabrikaya veya Tamir Tesisine gönderir ve orada oyundan kaldırılır."
 
 msgid "Half the power used in making the unit will be refunded to you (although this will be reduced if the unit is damaged)."
-msgstr ""
+msgstr "Birimi yapmak için harcanan gücün yarısı size iade edilir (birim hasarlıysa bu azalır)."
 
 msgid "The experience points of the recycled unit will be transferred to the next unit that is manufactured."
-msgstr ""
+msgstr "Geri dönüştürülen birimin tecrübe puanları, üretilen bir sonraki birime aktarılır."
 
 msgid "When multiple experienced units are recycled, the highest amount of experience points is transferred first."
-msgstr ""
+msgstr "Birden fazla tecrübeli birim geri dönüştürüldüğünde, önce en yüksek tecrübe puanı aktarılır."
 
 msgid "You can order the selected units to return for recycling via the Unit Orders menu or the \"Return for Recycling\" keybind."
-msgstr ""
+msgstr "Seçili birimlere Birim Emirleri menüsünden veya “Geri Dönüşüme Dön” tuş atamasıyla geri dönüşüme dönmelerini emredebilirsiniz."
 
 msgid "Retreating"
 msgstr "Geri Çekiliniyor"
 
 msgid "Losing units (especially units with experience levels) can be a real hit to a force's ability to successfully wage battle."
-msgstr ""
+msgstr "Birimleri (özellikle tecrübe seviyesi olanları) kaybetmek, bir gücün savaşı başarıyla yürütme yeteneğine ciddi bir darbe olabilir."
 
 msgid "You can use the Unit Orders menu to choose a \"Retreat Threshold\", which will cause units to automatically retreat from the battle when they reach a specified damage level."
-msgstr ""
+msgstr "Birim Emirleri menüsünü kullanarak bir “Geri Çekilme Eşiği” seçebilirsiniz; bu, birimlerin belirlenen hasar seviyesine ulaştıklarında savaştan otomatik olarak çekilmesini sağlar."
 
 msgid "- Do or Die: Your unit will not retreat unless ordered to. (default)"
-msgstr ""
+msgstr "- Ya Hep Ya Hiç: Birimiz emredilmedikçe geri çekilmez. (varsayılan)"
 
 msgid "- Retreat at Medium Damage: Your unit will retreat at medium (yellow) damage"
-msgstr ""
+msgstr "- Orta Hasarda Çekil: Birimiz orta (sarı) hasarda geri çekilir"
 
 msgid "- Retreat at Heavy Damage: Your unit will retreat at heavy (red) damage"
-msgstr ""
+msgstr "- Ağır Hasarda Çekil: Birimiz ağır (kırmızı) hasarda geri çekilir"
 
 msgid "Retreating units will return to the nearest repair facility, repair unit, HQ, or LZ."
-msgstr ""
+msgstr "Geri çekilen birimler en yakın tamir tesisine, tamir birimine, Genel Merkeze veya İniş Bölgesine döner."
 
 msgid "Return To"
-msgstr ""
+msgstr "Geri Dön"
 
 msgid "You can use the Unit Orders menu to quickly order units to return to a specific location."
-msgstr ""
+msgstr "Birim Emirleri menüsünü kullanarak birimlere belirli bir konuma hızla dönmelerini emredebilirsiniz."
 
 msgid "- Return for Repair: Unit will return to a Repair Facility"
-msgstr ""
+msgstr "- Tamir İçin Dön: Birim bir Tamir Tesisine döner"
 
 msgid "- Return to HQ: Unit will return to Command Center or LZ (campaign)"
-msgstr ""
+msgstr "- Genel Merkeze Dön: Birim Genel Merkeze veya İniş Bölgesine (kampanya) döner"
 
 msgid "- Go To Transport: Unit will go to and board transport"
-msgstr ""
+msgstr "- Nakliyeye Git: Birim nakliyeye gidip biner"
 
 msgid "Unit Orders"
-msgstr ""
+msgstr "Birim Emirleri"
 
 msgid "Right-click a unit or group of units to show their current Unit Orders."
-msgstr ""
+msgstr "Mevcut Birim Emirlerini görmek için bir birime veya birim grubuna basılı tutun ya da sağ tıklayın."
 
 msgid "The Unit Orders panel allows you to customize the behavior of your units, from patrolling an area to retreating at low health."
-msgstr ""
+msgstr "Birim Emirleri paneli, birimlerinizin davranışını bir bölgede devriye gezmekten düşük canda geri çekilmeye kadar özelleştirmenize olanak tanır."
 
 msgid "Right-click a Factory to adjust the Unit Orders for all future units produced by the Factory."
-msgstr ""
+msgstr "Bir Fabrikanın gelecekte üreteceği tüm birimlerin Birim Emirlerini ayarlamak için Fabrikaya basılı tutun veya sağ tıklayın."
 
 msgid "Building Units"
 msgstr "Birimler inşa ediliyor"
 
 msgid "To build units, either select a Factory, or select the \"Manufacturing\" button on the Command Panel - this will open the Manufacturing panel on the left side of the screen."
-msgstr ""
+msgstr "Birim üretmek için ya bir Fabrika seçin ya da Komut Panelindeki “Üretim” düğmesini seçin — bu, ekranın sol tarafında Üretim panelini açar."
 
 msgid "The Manufacturing panel will display the unit designs which are buildable by the currently-selected Factory. Factories may be limited to producing certain types of units (or may only be able to produce certain units if upgraded with modules)."
-msgstr ""
+msgstr "Üretim paneli, seçili Fabrikanın üretebildiği birim tasarımlarını gösterir. Fabrikalar belirli birim türlerini üretmekle sınırlı olabilir (veya yalnızca modüllerle yükseltilirse belirli birimleri üretebilir)."
 
 msgid "To select a different Factory, either click on the Factory in the game world, or click on the appropriate button in the Factories panel on the bottom-center of the screen."
-msgstr ""
+msgstr "Farklı bir Fabrika seçmek için oyun dünyasındaki Fabrikaya tıklayın ya da ekranın alt ortasındaki Fabrikalar panelinde ilgili düğmeye tıklayın."
 
 msgid "To manufacture a unit in a Factory, click the desired unit design button in the Manufacturing panel. You can queue multiples of the same unit by repeatedly clicking the unit design button."
-msgstr ""
+msgstr "Bir Fabrikada birim üretmek için Üretim panelinde istediğiniz birim tasarımı düğmesine tıklayın. Birim tasarımı düğmesine art arda tıklayarak aynı birimden birden fazlasını sıraya alabilirsiniz."
 
 msgid "While a unit is building, the unit will be shown in the Factories panel above the Factory that is building it. If the bar is green, the Factory is gathering power to build the unit. If the bar is yellow, the unit is being built."
-msgstr ""
+msgstr "Bir birim üretilirken, birim onu üreten Fabrikanın üzerindeki Fabrikalar panelinde gösterilir. Çubuk yeşilse Fabrika birimi üretmek için güç topluyordur. Çubuk sarıysa birim üretilmektedir."
 
 msgid "When a Factory is done building a unit, it will order the unit to proceed to the Factory's Rally Point."
-msgstr ""
+msgstr "Bir Fabrika birim üretmeyi bitirdiğinde, birime Fabrikanın Toplanma Noktasına ilerlemesini emreder."
 
 msgid "Attaching Units"
-msgstr ""
+msgstr "Birimleri Bağlama"
 
 msgid "To attach units to a Commander, select the unit(s), then left-click the Commander you want to attach them to. A symbol will appear next to the assigned unit(s) to signify the attachment."
-msgstr ""
+msgstr "Birimleri bir Komutana bağlamak için birimleri seçin, ardından bağlamak istediğiniz Komutana sol tıklayın. Bağlanan birimlerin yanında, bağlantıyı belirten bir simge görünür."
 
 msgid "## Limits:"
-msgstr ""
+msgstr "## Sınırlar:"
 
 msgid "Commanders have a limit to the amount of units they can control, which is affected by their rank. Promotions are earned by the Commander reaching a dedicated amount of experience points."
-msgstr ""
+msgstr "Komutanların kontrol edebileceği birim sayısının bir sınırı vardır ve bu sınır rütbelerinden etkilenir. Terfiler, Komutanın belirli bir tecrübe puanına ulaşmasıyla kazanılır."
 
 msgid "After each promotion, the Commander is able to control 2 more units."
-msgstr ""
+msgstr "Her terfiden sonra Komutan 2 birim daha kontrol edebilir."
 
 msgid "Detaching Units"
-msgstr ""
+msgstr "Birimleri Ayırma"
 
 msgid "To detach a unit from a Commander:"
-msgstr ""
+msgstr "Bir birimi Komutandan ayırmak için:"
 
 msgid "1. Right-click the unit (or hold the \"Shift\" key while selecting the unit) to select only that unit (instead of the whole commander group)"
-msgstr ""
+msgstr "1. Yalnızca o birimi seçmek için (komutanın tüm grubunu değil) birime basılı tutun veya sağ tıklayın (ya da birimi seçerken “Shift” tuşunu basılı tutun)"
 
 msgid "2. Give the unit a new order (eg. move)"
-msgstr ""
+msgstr "2. Birime yeni bir emir verin (örn. hareket)"
 
 msgid "Going for repairs, BRB"
-msgstr ""
+msgstr "Tamire gidiyorum, hemen dönerim"
 
 msgid "A unit that retreats from the battle to go to a repair facility, will stay connected to its Commander group."
-msgstr ""
+msgstr "Savaştan çekilip bir tamir tesisine giden birim, Komutan grubuna bağlı kalır."
 
 msgid "When it is done repairing, it will return to its Commander."
-msgstr ""
+msgstr "Tamiri bittiğinde Komutanına geri döner."
 
 msgid "Targeting"
 msgstr "Hedefleniyor"
 
 msgid "When you select a Commander and target an enemy unit or structure, attached units will move to fire on the target."
-msgstr ""
+msgstr "Bir Komutan seçip bir düşman birimini veya yapısını hedef aldığınızda, bağlı birimler hedefe ateş etmek için hareket eder."
 
 msgid "The attached units will have greater accuracy when firing."
-msgstr ""
+msgstr "Bağlı birimler ateş ederken daha isabetli olur."
 
 msgid "Commanders"
 msgstr "Komutanlar"
 
 msgid "Command turrets are used much like sensors, except they can command any attacking unit, not just artillery."
-msgstr ""
+msgstr "Komuta taretleri sensörlere çok benzer şekilde kullanılır, ancak yalnızca topçuyu değil, herhangi bir saldırı birimini komuta edebilir."
 
 msgid "Commanders provide an accuracy, armor, and movement speed bonus to all units assigned to them, which increases as the commander's rank increases."
-msgstr ""
+msgstr "Komutanlar kendilerine atanan tüm birimlere isabet, zırh ve hareket hızı bonusu sağlar; bu bonus komutanın rütbesi arttıkça artar."
 
 msgid "They are limited to having 6 attacking units assigned to them at first, but this limit rises by 2 each time the commander gains a rank."
-msgstr ""
+msgstr "Başlangıçta kendilerine en fazla 6 saldırı birimi atanabilir, ancak bu sınır komutan her rütbe kazandığında 2 artar."
 
 msgid "Designing Units"
-msgstr ""
+msgstr "Birim Tasarlama"
 
 msgid "You will need to design new units if you want to overpower your enemies and get that sweet taste of victory. This is a key aspect of Warzone 2100's gameplay."
-msgstr ""
+msgstr "Düşmanlarınızı alt etmek ve zaferin tatlı tadını almak istiyorsanız yeni birimler tasarlamanız gerekir. Bu, Warzone 2100 oynanışının temel bir yönüdür."
 
 msgid "To start designing a unit, select the Design button in the Command Panel. This will make two columns appear on the left of the screen."
-msgstr ""
+msgstr "Bir birim tasarlamaya başlamak için Komut Panelindeki Tasarım düğmesini seçin. Ekranın solunda iki sütun belirir."
 
 msgid "To make a new design, select the \"blank\" green body in the top-left. To edit an existing unit design, just select it instead."
-msgstr ""
+msgstr "Yeni bir tasarım yapmak için sol üstteki “boş” yeşil gövdeyi seçin. Mevcut bir birim tasarımını düzenlemek için onu seçmeniz yeterlidir."
 
 msgid "Designing a new unit is a simple three-step procedure: selecting a body, a propulsion system, and a turret. Those three selections will result in a new unit."
-msgstr ""
+msgstr "Yeni bir birim tasarlamak üç adımlık basit bir işlemdir: bir gövde, bir tahrik sistemi ve bir taret seçmek. Bu üç seçim yeni bir birim ortaya çıkarır."
 
 msgid "Once you have designed a unit, you will need a Factory to build it."
-msgstr ""
+msgstr "Bir birim tasarladıktan sonra onu üretmek için bir Fabrikaya ihtiyacınız olacak."
 
 msgid "Experience & Ranks"
 msgstr "Tecrübe ve Dereceler"
 
 msgid "Units gain experience when they successfully dispatch enemies."
-msgstr ""
+msgstr "Birimler düşmanları başarıyla etkisiz hale getirdiklerinde tecrübe kazanır."
 
 msgid "A higher experience level means that a unit is more accurate, moves faster, and takes less damage."
-msgstr ""
+msgstr "Daha yüksek tecrübe seviyesi, bir birimin daha isabetli olduğu, daha hızlı hareket ettiği ve daha az hasar aldığı anlamına gelir."
 
 msgid "An icon displaying a unit’s rank is displayed next to the unit’s health bar."
-msgstr ""
+msgstr "Birimin rütbesini gösteren bir simge, birimin can çubuğunun yanında görüntülenir."
 
 msgid "Units with higher experience levels can make all the difference in battle!"
-msgstr ""
+msgstr "Daha yüksek tecrübe seviyesine sahip birimler savaşta büyük fark yaratabilir!"
 
 msgid "Cyborgs"
-msgstr ""
+msgstr "Sayborglar"
 
 msgid "Cyborgs are your main infantry units."
-msgstr ""
+msgstr "Sayborglar ana piyade birimlerinizdir."
 
 msgid "They are fast and reliable units, and are extremely resistant to Anti-Tank weapons."
-msgstr ""
+msgstr "Hızlı ve güvenilir birimlerdir ve Tanksavar silahlarına karşı son derece dayanıklıdır."
 
 msgid "However, they are more vulnerable to Anti-Personnel and Artillery weapons."
-msgstr ""
+msgstr "Ancak Anti-Personel silahlara ve Topçu silahlarına karşı daha savunmasızdırlar."
 
 msgid "Note that Cyborgs cannot be designed. Cyborg templates are researched independently, and require a Cyborg Factory to produce."
-msgstr ""
+msgstr "Sayborgların tasarlanamayacağını unutmayın. Sayborg şablonları bağımsız olarak araştırılır ve üretilmeleri için bir Sayborg Fabrikası gerekir."
 
 msgid "Half-tracks"
-msgstr ""
+msgstr "Yarım Paletler"
 
 msgid "Half-tracks are a hybrid propulsion between Wheels and Tracks."
-msgstr ""
+msgstr "Yarım Paletler, Tekerlekler ile Paletler arasında hibrit bir tahrik sistemidir."
 
 msgid "They have a moderate cost and speed, and provide a moderate amount of hitpoints."
-msgstr ""
+msgstr "Maliyetleri ve hızları ortadır, ve orta miktarda can sağlarlar."
 
 msgid "They also provide resistance against Anti-Personnel and Artillery damage, but are still quite vulnerable to Anti-Tank weapons."
-msgstr ""
+msgstr "Ayrıca Anti-Personel ve Topçu hasarına karşı direnç sağlarlar, ancak Tanksavar silahlarına karşı hâlâ oldukça savunmasızdırlar."
 
 msgid "Half-tracks are excellent for general-purpose units, but don't quite provide the high durability of Tracks or the high speeds of Wheels."
-msgstr ""
+msgstr "Yarım Paletler genel amaçlı birimler için mükemmeldir, ancak Paletlerin yüksek dayanıklılığını veya Tekerleklerin yüksek hızını tam olarak sağlamazlar."
 
 msgid "Hover"
-msgstr ""
+msgstr "Hover"
 
 msgid "Hover is a fast, amphibious propulsion for vehicles."
-msgstr ""
+msgstr "Hover, araçlar için hızlı, amfibi bir tahrik sistemidir."
 
 msgid "Hover propulsion provides very high maximum speeds and the ability to freely traverse water, which can be indispensable for finding unique attack routes."
-msgstr ""
+msgstr "Hover tahriki çok yüksek azami hızlar ve suyu serbestçe geçme yeteneği sağlar; bu, benzersiz saldırı rotaları bulmak için vazgeçilmez olabilir."
 
 msgid "However, they come at a higher production cost, provide little hitpoints, and are vulnerable to most types of damage."
-msgstr ""
+msgstr "Ancak üretim maliyetleri daha yüksektir, az can sağlarlar ve çoğu hasar türüne karşı savunmasızdırlar."
 
 msgid "Hover's high speeds and ability to traverse over water make it suited to hit-and-run tactics."
-msgstr ""
+msgstr "Hover'ın yüksek hızı ve su üzerinden geçebilme yeteneği, onu vur-kaç taktiklerine uygun kılar."
 
 msgid "Similarly to Wheels, however, they are poorly-suited for prolonged fights on the front line."
-msgstr ""
+msgstr "Ancak Tekerlekler gibi, cephe hattında uzun süren çatışmalar için pek uygun değildirler."
 
 msgid "Tracks"
-msgstr ""
+msgstr "Paletler"
 
 msgid "Tracks are a highly-armored propulsion for vehicles."
-msgstr ""
+msgstr "Paletler, araçlar için yüksek zırhlı bir tahrik sistemidir."
 
 msgid "They provide a large amount of hitpoints, as well as high resistances against Anti-Personnel and Artillery damage."
-msgstr ""
+msgstr "Yüksek miktarda can ve Anti-Personel ile Topçu hasarına karşı yüksek direnç sağlarlar."
 
 msgid "However, they come at a higher production cost, have longer build times, and are still very vulnerable to Anti-Tank weapons."
-msgstr ""
+msgstr "Ancak üretim maliyetleri daha yüksektir, yapım süreleri daha uzundur ve Tanksavar silahlarına karşı hâlâ çok savunmasızdırlar."
 
 msgid "Additionally, Tracks come with a hefty penalty to their maximum speed."
-msgstr ""
+msgstr "Ayrıca Paletler azami hızlarında ciddi bir ceza ile gelir."
 
 msgid "Due to their high durability, Tracks are perfect for vehicles designed for combat on the front lines."
-msgstr ""
+msgstr "Yüksek dayanıklılıkları nedeniyle Paletler, ön cephede savaşmak için tasarlanan araçlar için mükemmeldir."
 
 msgid "Care must be taken, however. Their slow movement speed can make escaping unfavorable situations very difficult."
-msgstr ""
+msgstr "Ancak dikkatli olunmalıdır. Yavaş hareket hızları, elverişsiz durumlardan kaçmayı çok zorlaştırabilir."
 
 msgid "Attacking with VTOLs"
-msgstr ""
+msgstr "DİvK'lerle Saldırmak"
 
 msgid "To attack with a VTOL, select it and click an enemy like normal."
-msgstr ""
+msgstr "Bir DİvK ile saldırmak için onu seçin ve her zamanki gibi bir düşmana tıklayın."
 
 msgid "However, you may noticed the white ammo bar below its health bar as you start attacking."
-msgstr ""
+msgstr "Ancak saldırmaya başladığınızda can çubuğunun altında beyaz mühimmat çubuğunu fark edebilirsiniz."
 
 msgid "Unlike ground units, which reload automatically, VTOLs carry a limited amount of ammo. Once that ammo runs out, the VTOL can’t attack until it refuels."
-msgstr ""
+msgstr "Otomatik olarak şarjör dolduran kara birimlerinin aksine, DİvK'ler sınırlı miktarda mühimmat taşır. Mühimmat bittiğinde DİvK yakıt ikmali yapana kadar saldıramaz."
 
 msgid "A VTOL out of ammo will automatically find a VTOL rearming pad to rearm and repair itself (and will resume attacking once fully rearmed), or it can be manually rearmed by selecting it and clicking on a rearming pad."
-msgstr ""
+msgstr "Mühimmatı biten bir DİvK, kendini yeniden silahlandırıp tamir etmek için otomatik olarak bir DİvK yeniden silahlandırma pistini bulur (ve tamamen silahlandığında saldırmaya devam eder) ya da onu seçip bir yeniden silahlandırma pistine tıklayarak elle yeniden silahlandırılabilir."
 
 msgid "Unlike other units which usually attack the nearest target, VTOLs will not attack anything automatically. However, by selecting a VTOL and alt+clicking on an area, a VTOL will patrol the area between its current location and the clicked location, and attack anything in the vicinity."
-msgstr ""
+msgstr "Genellikle en yakın hedefe saldıran diğer birimlerin aksine, DİvK'ler kendiliğinden hiçbir şeye saldırmaz. Ancak bir DİvK'yi seçip bir alana Alt+tıklayarak, DİvK mevcut konumu ile tıklanan konum arasında devriye gezer ve çevredeki her şeye saldırır."
 
 msgid "Alternatively, VTOLs can be assigned to VTOL Strike Towers and VTOL CB Towers, which will cause them to function similarly to artillery assigned to sensor towers."
-msgstr ""
+msgstr "Alternatif olarak DİvK'ler DİvK Vuruş Kulelerine ve DİvK CB Kulelerine atanabilir; bu, onların sensör kulelerine atanmış topçuya benzer şekilde çalışmasını sağlar."
 
 msgid "Defending with VTOLs"
-msgstr ""
+msgstr "DİvK'lerle Savunma"
 
 msgid "VTOL units may also be used to defend areas of the map."
-msgstr ""
+msgstr "DİvK birimleri haritanın bölgelerini savunmak için de kullanılabilir."
 
 msgid "VTOLs can be assigned to a VTOL Strike Turret or VTOL Radar Tower, and will automatically attack anything targeted by the sensor (much like artillery assigned to a standard sensor)."
-msgstr ""
+msgstr "DİvK'ler bir DİvK Vuruş Taretine veya DİvK Radar Kulesine atanabilir ve sensörün hedef aldığı her şeye otomatik olarak saldırır (standart bir sensöre atanmış topçu gibi)."
 
 msgid "VTOLs can also be ordered to Patrol or Circle an area. When doing so, they will automatically attack any enemy encountered along their path."
-msgstr ""
+msgstr "DİvK'lere bir bölgede Devriye gezmeleri veya Daire çizmeleri de emredilebilir. Bunu yaparken yolları boyunca karşılaştıkları her düşmana otomatik olarak saldırırlar."
 
 msgid "Defending Against VTOLs"
 msgstr "DİvKlere karşı savunulunuyor"
 
 msgid "What's that in the sky? ... It's a VTOL unit"
-msgstr ""
+msgstr "Gökyüzünde şu da ne? ... Bir DİvK birimi"
 
 msgid "Since VTOLs are not ground-based units, most ground weapons cannot hit them."
-msgstr ""
+msgstr "DİvK'ler kara birimi olmadığı için çoğu kara silahı onlara isabet ettiremez."
 
 msgid "They can only be hit by either anti-air (often abbreviated \"AA\") or versatile (can hit air or ground) weapons."
-msgstr ""
+msgstr "Onlara yalnızca uçaksavar (genellikle “AA” olarak kısaltılır) veya çok amaçlı (havaya veya karaya isabet edebilen) silahlar isabet ettirebilir."
 
 msgid "There are only a few weapons that are versatile: machineguns, lasers, and Mini-Rocket Pod."
-msgstr ""
+msgstr "Çok amaçlı silah sayısı azdır: makineli tüfekler, lazerler ve Mini Roket Kovanı."
 
 msgid "(Rockets and missiles are also versatile, but only when mounted on a cyborg or VTOL.)"
-msgstr ""
+msgstr "(Roketler ve füzeler de çok amaçlıdır, ancak yalnızca bir sayborg veya DİvK üzerine monte edildiğinde.)"
 
 msgid "In addition to being uncommon, versatile weapons do not do as much damage to VTOLs as dedicated anti-air, so having some AA is recommended against VTOLs."
-msgstr ""
+msgstr "Nadir olmalarının yanı sıra, çok amaçlı silahlar DİvK'lere özel uçaksavar silahları kadar hasar vermez; bu nedenle DİvK'lere karşı bir miktar AA bulundurmanız önerilir."
 
 msgid "Using VTOLs"
-msgstr ""
+msgstr "DİvK Kullanımı"
 
 msgid "Designing VTOL units is similar to designing ground units."
-msgstr ""
+msgstr "DİvK birimlerini tasarlamak kara birimlerini tasarlamaya benzer."
 
 msgid "When choosing a propulsion, simply pick \"VTOL\" propulsion."
-msgstr ""
+msgstr "Tahrik sistemi seçerken “DİvK” tahrikini seçmeniz yeterlidir."
 
 msgid "You will then be able to select from the available VTOL Weapons."
-msgstr ""
+msgstr "Ardından mevcut DİvK Silahları arasından seçim yapabilirsiniz."
 
 msgid "To produce your VTOL designs, you will need to construct a VTOL Factory."
-msgstr ""
+msgstr "DİvK tasarımlarınızı üretmek için bir DİvK Fabrikası inşa etmeniz gerekir."
 
 msgid "In order to repair, rearm, and maintain your VTOL units, you will need to construct one or more VTOL Rearming Pads."
-msgstr ""
+msgstr "DİvK birimlerinizi tamir etmek, yeniden silahlandırmak ve bakımını yapmak için bir veya daha fazla DİvK Yeniden Silahlandırma Pisti inşa etmeniz gerekir."
 
 msgid "VTOL Weapons"
-msgstr ""
+msgstr "DİvK Silahları"
 
 msgid "Most weapons have a VTOL equivalent, which does increased damage, but has limited ammo."
-msgstr ""
+msgstr "Çoğu silahın daha fazla hasar veren ancak sınırlı mühimmata sahip bir DİvK karşılığı vardır."
 
 msgid "VTOL versions of regular weapons do not need to be researched separately."
-msgstr ""
+msgstr "Normal silahların DİvK sürümlerinin ayrıca araştırılması gerekmez."
 
 msgid "In addition to VTOL versions of ground-based direct weapons, VTOLs can also use bomb weapons. These weapons are the equivalent of artillery, and are very powerful."
-msgstr ""
+msgstr "Kara tabanlı doğrudan silahların DİvK sürümlerine ek olarak DİvK'ler bomba silahlarını da kullanabilir. Bu silahlar topçunun muadilidir ve çok güçlüdür."
 
 msgid "VTOL"
-msgstr ""
+msgstr "DİvK"
 
 msgid "VTOL (Vertical Take-Off and Landing) units are the main aerial instruments in dominating the skies."
-msgstr ""
+msgstr "DİvK (Dikey İniş ve Kalkış) birimleri, gökyüzüne hâkim olmanın ana hava araçlarıdır."
 
 msgid "VTOLs have an extremely high maximum speed and can traverse all types of terrain."
-msgstr ""
+msgstr "DİvK'lerin azami hızı son derece yüksektir ve her tür araziyi geçebilirler."
 
 msgid "Additionally, they cannot be targeted by most weapons while airborne."
-msgstr ""
+msgstr "Ayrıca havadayken çoğu silah tarafından hedef alınamazlar."
 
 msgid "Note that while VTOL units can be designed like other vehicles, they can only be produced from a specialized VTOL Factory."
-msgstr ""
+msgstr "DİvK birimleri diğer araçlar gibi tasarlanabilse de yalnızca özel bir DİvK Fabrikasında üretilebileceklerini unutmayın."
 
 msgid "Wheels"
-msgstr ""
+msgstr "Tekerlekler"
 
 msgid "Wheels are the most basic vehicle propulsion."
-msgstr ""
+msgstr "Tekerlekler en temel araç tahrik sistemidir."
 
 msgid "They are inexpensive and fast to produce, and also have a high maximum speed."
-msgstr ""
+msgstr "Ucuz ve hızlı üretilirler, ayrıca azami hızları yüksektir."
 
 msgid "However, they are vulnerable to most types of damage, and don't provide many hitpoints."
-msgstr ""
+msgstr "Ancak çoğu hasar türüne karşı savunmasızdırlar ve fazla can sağlamazlar."
 
 msgid "Wheels are best used on vehicles that operate behind the front lines, or vehicles that exploit their high speed for hit-and-run attacks."
-msgstr ""
+msgstr "Tekerlekler en iyi cephe hattının gerisinde çalışan araçlarda veya yüksek hızlarından yararlanarak vur-kaç saldırıları yapan araçlarda kullanılır."
 
 msgid "Propulsions"
-msgstr ""
+msgstr "Tahrik Sistemleri"
 
 msgid "Just as with weapons, you may also discover new types of vehicle propulsions that can be used in designs."
-msgstr ""
+msgstr "Silahlarda olduğu gibi, tasarımlarda kullanılabilecek yeni tür araç tahrik sistemleri de keşfedebilirsiniz."
 
 msgid "When you complete research on a new propulsion, an Intelligence Display message will provide some information on its attributes."
-msgstr ""
+msgstr "Yeni bir tahrik sisteminin araştırmasını tamamladığınızda, bir Görev Ekranı mesajı özellikleri hakkında bilgi verir."
 
 msgid "Additionally, you can find descriptions of each propulsion in this guide."
-msgstr ""
+msgstr "Ayrıca bu rehberde her tahrik sisteminin açıklamalarını bulabilirsiniz."
 
 msgid "Understanding the advantages and disadvantages of each propulsion is essential to both designing your own units and combating enemy units."
-msgstr ""
+msgstr "Her tahrik sisteminin avantaj ve dezavantajlarını anlamak, hem kendi birimlerinizi tasarlamak hem de düşman birimleriyle savaşmak için şarttır."
 
 msgid "Repairing Units"
-msgstr ""
+msgstr "Birimleri Tamir Etme"
 
 msgid "You can design a unit with a repair turret instead of a weapon, and it can be ordered to repair your other units."
-msgstr ""
+msgstr "Silah yerine tamir tareti olan bir birim tasarlayabilir ve diğer birimlerinizi tamir etmesini emredebilirsiniz."
 
 msgid "You can also keep the repair units back from the battle, and use the Retreat Options to set your offensive units to retreat to them for repair at a certain damage level."
-msgstr ""
+msgstr "Tamir birimlerini savaştan uzak tutabilir ve Geri Çekilme Seçeneklerini kullanarak saldırı birimlerinizin belirli bir hasar seviyesinde tamir için onlara çekilmesini ayarlayabilirsiniz."
 
 msgid "Retreating and repairing units is often far preferable to losing experienced units on the battlefield."
-msgstr ""
+msgstr "Geri çekilip birimleri tamir etmek, savaş alanında tecrübeli birimleri kaybetmekten çoğu zaman çok daha iyidir."
 
 msgid "CB Sensors"
-msgstr ""
+msgstr "CB Sensörleri"
 
 msgid "Counter-Battery (CB) Sensors dramatically alter the battlefield by allowing artillery units to directly target distant artillery platforms - provided they have the range."
-msgstr ""
+msgstr "Karşı-Batarya (CB) Sensörleri, topçu birimlerinin menzilleri yettiği sürece uzaktaki topçu platformlarını doğrudan hedef almasına izin vererek savaş alanını kökten değiştirir."
 
 msgid "Identified structures or units will be colored red in the fog of war once a CB Sensor detects the launch of any enemy artillery."
-msgstr ""
+msgstr "Bir CB Sensörü herhangi bir düşman topçusunun atışını algıladığında, tespit edilen yapılar veya birimler savaş sisinde kırmızıya boyanır."
 
 msgid "If active, artillery units prioritize CB Sensor targets over targets revealed by normal Sensors."
-msgstr ""
+msgstr "Etkinse, topçu birimleri CB Sensörü hedeflerine normal Sensörlerin ortaya çıkardığı hedeflerden daha fazla öncelik verir."
 
 msgid "Un-Assigning"
-msgstr ""
+msgstr "Atamayı Kaldırma"
 
 msgid "To un-assign a unit from a sensor, the easiest way is to right-click the unit, and then tell it to move somewhere."
-msgstr ""
+msgstr "Bir birimin sensöre atamasını kaldırmanın en kolay yolu, birime basılı tutup veya sağ tıklayıp ona bir yere hareket etmesini söylemektir."
 
 msgid "Multiple units can be selected by holding CTRL while clicking."
-msgstr ""
+msgstr "Tıklarken CTRL tuşunu basılı tutarak birden fazla birim seçilebilir."
 
 msgid "Using Sensors"
-msgstr ""
+msgstr "Sensörleri Kullanma"
 
 msgid "Artillery structures are the easiest. Simply build a sensor tower, and if the sensor tower is targeting something within your artillery structures' weapon range, they will fire at it."
-msgstr ""
+msgstr "Topçu yapıları en kolayıdır. Bir sensör kulesi inşa etmeniz yeterlidir; sensör kulesi topçu yapılarınızın silah menzili içinde bir şeyi hedef alıyorsa, topçu yapıları ona ateş eder."
 
 msgid "An artillery tank, however, needs to be explicitly assigned to a sensor to function. Select the artillery tanks, then click on a sensor to assign the tanks to the sensor."
-msgstr ""
+msgstr "Ancak bir topçu tankının çalışması için açıkça bir sensöre atanması gerekir. Topçu tanklarını seçin, ardından tankları sensöre atamak için bir sensöre tıklayın."
 
 msgid "Once the artillery is assigned, if it is assigned to a sensor tower, that tower will target enemies that come in range automatically."
-msgstr ""
+msgstr "Topçu atandıktan sonra, bir sensör kulesine atanmışsa o kule menzile giren düşmanları otomatik olarak hedef alır."
 
 msgid "If it is assigned to a sensor tank, the sensor can be used to attack enemies by selecting the sensor and targeting an enemy. All artillery assigned to the sensor will attack its target."
-msgstr ""
+msgstr "Bir sensör tankına atanmışsa, sensör seçilip bir düşman hedef alınarak düşmanlara saldırmak için kullanılabilir. Sensöre atanan tüm topçu onun hedefine saldırır."
 
 msgid "Sensors"
-msgstr ""
+msgstr "Sensörler"
 
 msgid "Sensors can be used for scouting and surveillance, but they also have a more important usage: to spot for artillery."
-msgstr ""
+msgstr "Sensörler keşif ve gözetleme için kullanılabilir, ancak daha önemli bir kullanımı daha vardır: topçu için hedef belirlemek."
 
 msgid "Artillery weapons, by themselves, cannot fire more than their own sensor range (8 tiles without upgrades)."
-msgstr ""
+msgstr "Topçu silahları kendi başlarına kendi sensör menzillerinden (yükseltme olmadan 8 kare) fazla ateş edemez."
 
 msgid "However, even the most basic artillery weapon has a weapon range that exceeds its built-in sensor range. To use it, you will need to build and deploy sensors on the battlefield (either sensor towers or tanks with sensor turrets)."
-msgstr ""
+msgstr "Ancak en temel topçu silahının bile silah menzili, yerleşik sensör menzilini aşar. Bunu kullanmak için savaş alanına sensörler (sensör kuleleri veya sensör taretli tanklar) inşa edip yerleştirmeniz gerekir."
 
 msgid "Kinetic & Thermal Damage"
-msgstr ""
+msgstr "Kinetik ve Termal Hasar"
 
 msgid "Most weapons deal damage through kinetic means (bullets, rockets, etc.), and are therefore affected by standard kinetic armor plating."
-msgstr ""
+msgstr "Çoğu silah kinetik yollarla (mermi, roket vb.) hasar verir ve bu nedenle standart kinetik zırh plakalarından etkilenir."
 
 msgid "However, some weapons instead deal thermal damage, which is unaffected by a target's kinetic armor."
-msgstr ""
+msgstr "Ancak bazı silahlar bunun yerine termal hasar verir; bu hasar hedefin kinetik zırhından etkilenmez."
 
 msgid "Instead, thermal weapons are mitigated by a target's thermal armor."
-msgstr ""
+msgstr "Bunun yerine termal silahlar, hedefin termal zırhı tarafından azaltılır."
 
 msgid "A unit's kinetic and thermal armor can be seen in the design menu, on the body selection screen."
-msgstr ""
+msgstr "Bir birimin kinetik ve termal zırhı tasarım menüsünde, gövde seçim ekranında görülebilir."
 
 msgid "Note that all units have less thermal armor than kinetic armor. This means thermal damage will be reduced less than kinetic damage!"
-msgstr ""
+msgstr "Tüm birimlerin termal zırhının kinetik zırhından daha az olduğunu unutmayın. Bu, termal hasarın kinetik hasara göre daha az azaltılacağı anlamına gelir!"
 
 msgid "Attacking"
 msgstr "Saldırılıyor"
 
 msgid "Designing VTOLs"
-msgstr ""
+msgstr "DİvK Tasarlama"
 
 msgid "Remember: You will need a \"VTOL Factory\" to actually build VTOL unit designs."
-msgstr ""
+msgstr "Unutmayın: DİvK birim tasarımlarını gerçekten üretmek için bir “DİvK Fabrikası”na ihtiyacınız olacak."
 
 msgid "Weapons"
 msgstr "Silahlar"
 
 msgid "Most weapons have a VTOL equivalent, which does at least twice as much damage, but has limited ammo."
-msgstr ""
+msgstr "Çoğu silahın en az iki kat hasar veren ancak sınırlı mühimmata sahip bir DİvK karşılığı vardır."
 
 msgid "VTOLs"
 msgstr "DİvKler"
 
 msgid "To produce VTOL units, you will need to have discovered & researched the \"VTOL Propulsion\" and \"VTOL Factory\"."
-msgstr ""
+msgstr "DİvK birimleri üretmek için “DİvK Tahriki” ve “DİvK Fabrikası”nı keşfetmiş ve araştırmış olmanız gerekir."
 
 msgid "You should also research and build a few \"VTOL Rearming Pads\", so your VTOL units can reload ammo."
-msgstr ""
+msgstr "DİvK birimleriniz mühimmat yenileyebilsin diye birkaç “DİvK Yeniden Silahlandırma Pisti” araştırıp inşa etmelisiniz."
 
 msgid "Weapon Selection"
 msgstr "Silah seçimi"
 
 msgid "As you discover and research more weapons, you'll also discover that certain weapons may work dramatically better for certain situations than others (or versus certain enemy units or structures)."
-msgstr ""
+msgstr "Daha fazla silah keşfedip araştırdıkça, bazı silahların belirli durumlarda (veya belirli düşman birimlerine ya da yapılarına karşı) diğerlerinden çok daha iyi çalışabileceğini de keşfedeceksiniz."
 
 msgid "When you complete research on a new weapon, an Intelligence Display message will provide some information on its attributes."
-msgstr ""
+msgstr "Yeni bir silahın araştırmasını tamamladığınızda, bir Görev Ekranı mesajı özellikleri hakkında bilgi verir."
 
 msgid "It is to your advantage to experiment with different weapon types. If you're having trouble and haven't re-evaluated your force's composition in a while, it might be time to consider changing the weapons for stronger ones, or new varieties!"
-msgstr ""
+msgstr "Farklı silah türlerini denemek sizin yararınızadır. Zorlanıyorsanız ve bir süredir gücünüzün bileşimini yeniden değerlendirmediyseniz, silahları daha güçlü olanlarla veya yeni türlerle değiştirmeyi düşünmenin zamanı gelmiş olabilir!"
 
 msgid "Units"
 msgstr "Birimler"
 
 msgid "You will need to design and build new units if you want to overpower your enemies and get that sweet taste of victory."
-msgstr ""
+msgstr "Düşmanlarınızı alt etmek ve zaferin tatlı tadını almak istiyorsanız yeni birimler tasarlamanız ve üretmeniz gerekir."
 
 msgid "This aspect of the game is what makes Warzone 2100 unique in its own way."
-msgstr ""
+msgstr "Oyunun bu yönü, Warzone 2100'ü kendi türünde benzersiz kılan şeydir."
 
 msgid "To be able to design units, a Command Center is required."
-msgstr ""
+msgstr "Birim tasarlayabilmek için bir Genel Merkez gereklidir."
 
 msgid "All-Rounder"
-msgstr ""
+msgstr "Çok Yönlü"
 
 msgid "\"All-Rounder\" weapons are less effective than specialized weapons."
-msgstr ""
+msgstr "“Çok Yönlü” silahlar, özel silahlardan daha az etkilidir."
 
 msgid "However, All-Rounder weapons are moderately effective against all target types, unlike specialized weapons."
-msgstr ""
+msgstr "Ancak özel silahların aksine Çok Yönlü silahlar tüm hedef türlerine karşı orta derecede etkilidir."
 
 msgid "All-Rounder weapons also give significant bonus hitpoints to the unit that it's equipped to, at the cost of having higher weight values."
-msgstr ""
+msgstr "Çok Yönlü silahlar ayrıca donatıldıkları birime önemli ölçüde ek can verir, ancak bunun bedeli daha yüksek ağırlık değerleridir."
 
 msgid "Anti-Air"
-msgstr ""
+msgstr "Uçaksavar"
 
 msgid "Anti-Air (or AA) weapons are specialized againt all types of flying units."
-msgstr ""
+msgstr "Uçaksavar (veya AA) silahları her türlü uçan birime karşı özelleşmiştir."
 
 msgid "However, AA weapons are incapable of attacking structures or units on the ground."
-msgstr ""
+msgstr "Ancak AA silahları yerdeki yapılara veya birimlere saldıramaz."
 
 msgid "While AA weapons are excellent for dealing with airborne threats, they must be protected from threats on the ground."
-msgstr ""
+msgstr "AA silahları havadan gelen tehditlerle başa çıkmada mükemmel olsa da yerdeki tehditlere karşı korunmaları gerekir."
 
 msgid "Anti-Personnel"
-msgstr ""
+msgstr "Anti-Personel"
 
 msgid "Anti-Personnel weapons are extremely effective at mowing down enemy infantry and light vehicles."
-msgstr ""
+msgstr "Anti-Personel silahlar, düşman piyadelerini ve hafif araçları biçmede son derece etkilidir."
 
 msgid "However, these weapons are less effective against structures and heavily armored targets."
-msgstr ""
+msgstr "Ancak bu silahlar yapılara ve ağır zırhlı hedeflere karşı daha az etkilidir."
 
 msgid "Anti-Tank"
-msgstr ""
+msgstr "Tanksavar"
 
 msgid "Anti-Tank weapons are specialized against all types of enemy vehicles."
-msgstr ""
+msgstr "Tanksavar silahları her türlü düşman aracına karşı özelleşmiştir."
 
 msgid "However, Anti-Tank weapons are less effective against structures, and especially ineffective against infantry."
-msgstr ""
+msgstr "Ancak Tanksavar silahları yapılara karşı daha az etkilidir ve özellikle piyadelere karşı etkisizdir."
 
 msgid "Generally, Anti-Tank weapons are lightweight, but provide very little hitpoints. Vehicles with these weapons will be more frail than ones equipped with most other weapon types."
-msgstr ""
+msgstr "Genellikle Tanksavar silahları hafiftir ancak çok az can sağlar. Bu silahlara sahip araçlar, çoğu diğer silah türüyle donatılmış olanlardan daha kırılgan olur."
 
 msgid "Artillery"
-msgstr ""
+msgstr "Topçu"
 
 msgid "Artillery weapons are devastating against infantry and most structures."
-msgstr ""
+msgstr "Topçu silahları piyadelere ve çoğu yapıya karşı yıkıcıdır."
 
 msgid "However, Artillery weapons are less effective against bunkers and tracked vehicles."
-msgstr ""
+msgstr "Ancak Topçu silahları sığınaklara ve paletli araçlara karşı daha az etkilidir."
 
 msgid "Most (but not all) Artillery weapons must be stationary in order to fire. This combined with the very low amount of hitpoints provided by Artillery weapons means Artillery-equipped units are vulnerable on their own."
-msgstr ""
+msgstr "Çoğu (hepsi değil) Topçu silahının ateş edebilmesi için sabit durması gerekir. Bu, Topçu silahlarının sağladığı çok düşük can miktarıyla birleşince, Topçu donanımlı birimlerin tek başlarına savunmasız olması anlamına gelir."
 
 msgid "Thus, Artillery weapons are best used to support other units or structures while avoiding direct confrontation."
-msgstr ""
+msgstr "Bu nedenle Topçu silahları, doğrudan çatışmadan kaçınırken diğer birimleri veya yapıları desteklemek için en iyi şekilde kullanılır."
 
 msgid "High-Explosive Bombs"
-msgstr ""
+msgstr "Yüksek Patlayıcılı Bombalar"
 
 msgid "Explosive bombs act similarly to ground-based Artillery weapons (such as Mortars)."
-msgstr ""
+msgstr "Patlayıcı bombalar, kara tabanlı Topçu silahlarına (Havan gibi) benzer şekilde çalışır."
 
 msgid "These bombs explode on impact, damaging everything caught in the blast."
-msgstr ""
+msgstr "Bu bombalar çarpmada patlar ve patlamaya yakalanan her şeye hasar verir."
 
 msgid "Like Artillery weapons, explosive bombs excel at destroying most structures and groups of infantry and light vehicles, but struggle against bunkers and heavily armored tanks."
-msgstr ""
+msgstr "Topçu silahları gibi patlayıcı bombalar da çoğu yapıyı ve piyade ile hafif araç gruplarını yok etmede üstündür, ancak sığınaklara ve ağır zırhlı tanklara karşı zorlanır."
 
 msgid "Just make sure your own units and structures aren't caught in the blast!"
-msgstr ""
+msgstr "Yalnızca kendi birimlerinizin ve yapılarınızın patlamaya yakalanmadığından emin olun!"
 
 msgid "Incendiary Bombs"
-msgstr ""
+msgstr "Yangın Bombaları"
 
 msgid "Incendiary bombs act somewhat similarly to ground-based Flamer weapons."
-msgstr ""
+msgstr "Yangın bombaları, kara tabanlı Alev Atıcı silahlarına bir ölçüde benzer şekilde çalışır."
 
 msgid "Incendiary bombs deal low damage on impact, but will instantly ignite a large area around the impact site."
-msgstr ""
+msgstr "Yangın bombaları çarpmada düşük hasar verir ancak çarpma noktasının etrafındaki geniş bir alanı anında tutuşturur."
 
 msgid "Enemy units and structures that linger within this area will take a large amount of damage over time."
-msgstr ""
+msgstr "Bu alanda kalan düşman birimleri ve yapıları zamanla büyük miktarda hasar alır."
 
 msgid "Like Flamer weapons, incendiary bombs are excellent againt all unit types and bunkers, but are weak against hardened structures."
-msgstr ""
+msgstr "Alev Atıcı silahları gibi yangın bombaları da tüm birim türlerine ve sığınaklara karşı mükemmeldir, ancak sağlamlaştırılmış yapılara karşı zayıftır."
 
 msgid "Bomb Bays"
-msgstr ""
+msgstr "Bomba Yuvaları"
 
 msgid "Bomb bays are a unique weapon type that can only be equipped onto VTOLs."
-msgstr ""
+msgstr "Bomba yuvaları, yalnızca DİvK'lere donatılabilen benzersiz bir silah türüdür."
 
 msgid "While their attack range is short and their ammo capacity is low, bomb bays grant bonus hitpoints and generally pack a more powerful payload compared to other VTOL weapons."
-msgstr ""
+msgstr "Saldırı menzilleri kısa ve mühimmat kapasiteleri düşük olsa da bomba yuvaları ek can sağlar ve genellikle diğer DİvK silahlarına kıyasla daha güçlü bir yük taşır."
 
 msgid "Like all other weapons, different bombs have different effects, strengths, and applications."
-msgstr ""
+msgstr "Diğer tüm silahlar gibi farklı bombaların da farklı etkileri, güçlü yönleri ve kullanım alanları vardır."
 
 msgid "Bunker Buster"
-msgstr ""
+msgstr "Sığınak Yokedici"
 
 msgid "The Bunker Buster is a unique weapon that is exceptionally effective against all structures."
-msgstr ""
+msgstr "Sığınak Yokedici, tüm yapılara karşı istisnai derecede etkili benzersiz bir silahtır."
 
 msgid "However, the Bunker Buster is extremely weak against any non-structure target."
-msgstr ""
+msgstr "Ancak Sığınak Yokedici, yapı olmayan her hedefe karşı son derece zayıftır."
 
 msgid "Flamer"
-msgstr ""
+msgstr "Alev Atıcı"
 
 msgid "Incendiary \"Flamer\" weapons are effective against infantry and weaker propulsion tanks."
-msgstr ""
+msgstr "Yangın çıkaran “Alev Atıcı” silahları piyadelere ve daha zayıf tahrikli tanklara karşı etkilidir."
 
 msgid "Flamer weapons are also excellent against bunkers and scavenger structures, but weaker against other structures."
-msgstr ""
+msgstr "Alev Atıcı silahları ayrıca sığınaklara ve çöpçü yapılarına karşı mükemmeldir, ancak diğer yapılara karşı daha zayıftır."
 
 msgid "Flamers can \"penetrate\" units, damaging and possibly igniting multiple units in a single burst, thus making Flamer weapons excellent crowd-killers."
-msgstr ""
+msgstr "Alev Atıcılar birimleri “delip geçebilir”, tek bir püskürtmede birden fazla birime hasar verebilir ve muhtemelen onları tutuşturabilir; bu da Alev Atıcı silahlarını mükemmel birer kalabalık avcısı yapar."
 
 msgid "However, due to their short attack ranges, Flamer weapons can be risky to use."
-msgstr ""
+msgstr "Ancak kısa saldırı menzilleri nedeniyle Alev Atıcı silahlarını kullanmak riskli olabilir."

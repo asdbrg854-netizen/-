@@ -1776,7 +1776,7 @@ msgid "Locate and rescue your units from the shot down transporter"
 msgstr "找到被击落的运输舰并从中营救你的部队"
 
 msgid "Destroy all enemy bases"
-msgstr ""
+msgstr "摧毁所有敌方基地"
 
 msgid "Rescue the civilians from The Collective before too many are captured"
 msgstr "在太多人被俘之前，从“集体”营救平民。"
@@ -2951,26 +2951,26 @@ msgid "System locale"
 msgstr "系统语系"
 
 msgid "This host has disallowed joins from certain hosting providers, VPNs, and/or proxies."
-msgstr ""
+msgstr "此主机不允许来自某些主机托管商、VPN 和/或代理的加入。"
 
 msgid "Please try another room or disable any proxies / VPNs and try again."
-msgstr ""
+msgstr "请尝试其他房间，或关闭代理 / VPN 后重试。"
 
 msgid "Game not found in lobby."
-msgstr ""
+msgstr "在大厅中找不到该游戏。"
 
 msgid "The game may have already started, or the host may have disbanded the game lobby."
 msgstr "游戏可能已经开始，或者主机已经解散游戏大厅。"
 
 msgid "Error hosting game in lobby server"
-msgstr ""
+msgstr "在大厅服务器上创建游戏时出错"
 
 #, c-format
 msgid "Make sure port %d can receive incoming connections."
-msgstr ""
+msgstr "请确保端口 %d 可以接收传入连接。"
 
 msgid "If you're using a router, configure it to enable UPnP/NAT-PMP/PCP or to forward the port to your system."
-msgstr ""
+msgstr "如果你使用路由器，请将其配置为启用 UPnP/NAT-PMP/PCP，或将端口转发到你的系统。"
 
 msgid "Failed to create port mapping"
 msgstr "创建端口映射失败"
@@ -2998,31 +2998,31 @@ msgid "Client failed to ack player index swap"
 msgstr "客户端未能确认玩家索引交换。"
 
 msgid "Game is listed in the lobby"
-msgstr ""
+msgstr "游戏已在大厅中列出"
 
 msgid "Lobby GameId"
-msgstr ""
+msgstr "大厅游戏 ID"
 
 msgid "Game not listed in the lobby."
-msgstr ""
+msgstr "游戏未在大厅中列出。"
 
 msgid "Error connecting to the lobby server."
-msgstr ""
+msgstr "连接大厅服务器时出错。"
 
 msgid "Please check your internet connection, or wait a short while and try hosting again."
-msgstr ""
+msgstr "请检查你的网络连接，或稍等片刻后再次尝试创建游戏。"
 
 msgid "Your game will only be accessible via direct connection (or local LAN)."
-msgstr ""
+msgstr "你的游戏只能通过直接连接（或局域网）访问。"
 
 msgid "Multiplayer lobby support unavailable. Please update your client."
-msgstr ""
+msgstr "多人游戏大厅支持不可用。请更新客户端。"
 
 msgid "Game not listed in the lobby:"
-msgstr ""
+msgstr "游戏未在大厅中列出："
 
 msgid "Failed to create game listing. Check WZ logs."
-msgstr ""
+msgstr "创建游戏列表失败。请检查 WZ 日志。"
 
 msgid "The replay file format is newer than this version of Warzone 2100 can support."
 msgstr "回放文件格式比此版本的 Warzone 2100 能够支持的更新。"
@@ -3105,16 +3105,16 @@ msgid "Tab Scroll right"
 msgstr "选项卡向右滚动"
 
 msgid "Please enter the text below"
-msgstr ""
+msgstr "请输入下方文字"
 
 msgid "Enter the text"
-msgstr ""
+msgstr "输入文字"
 
 msgid "Please drag the slider to verify"
-msgstr ""
+msgstr "请拖动滑块进行验证"
 
 msgid "Please drag the tile to verify"
-msgstr ""
+msgstr "请拖动图块进行验证"
 
 msgid ".50-calibre heavy machinegun"
 msgstr "点 50 口径重机枪"
@@ -3300,7 +3300,7 @@ msgid "All rail guns upgraded automatically"
 msgstr "自动升级所有轨道炮"
 
 msgid "All Ripple Rockets upgraded automatically"
-msgstr ""
+msgstr "所有多管火箭炮自动升级"
 
 msgid "All sensors upgraded automatically"
 msgstr "自动升级所有雷达"
@@ -3449,7 +3449,7 @@ msgid "Armor-Piercing Fin-Stabilized Discarding Sabot"
 msgstr "尾翼稳定脱壳穿甲弹"
 
 msgid "Armored bunker with Assault Gun"
-msgstr ""
+msgstr "配备突击炮的装甲掩体"
 
 msgid "Armored bunker with Flamer"
 msgstr "装甲火焰喷射器碉堡"
@@ -4834,22 +4834,22 @@ msgid "Hero and Special rank units are protected"
 msgstr "英雄和特种兵等级单位受保护"
 
 msgid "HESC Mortar Shells Mk2"
-msgstr ""
+msgstr "HESC迫击炮弹二型"
 
 msgid "HESC Mortar Shells Mk3"
-msgstr ""
+msgstr "HESC迫击炮弹三型"
 
 msgid "HESC Mortar Shells"
-msgstr ""
+msgstr "HESC迫击炮弹"
 
 msgid "HESCHC Mortar Shells Mk2"
-msgstr ""
+msgstr "HESCHC迫击炮弹二型"
 
 msgid "HESCHC Mortar Shells Mk3"
-msgstr ""
+msgstr "HESCHC迫击炮弹三型"
 
 msgid "HESCHC Mortar Shells"
-msgstr ""
+msgstr "HESCHC迫击炮弹"
 
 msgid "HESH Rocket Warhead Mk2"
 msgstr "碎甲火箭弹头二型"
@@ -4900,10 +4900,10 @@ msgid "High explosive shaped charge missile"
 msgstr "高爆聚能装药导弹"
 
 msgid "High Explosive Soft Casing High Capacity Shells"
-msgstr ""
+msgstr "软壳高爆大容量炮弹"
 
 msgid "High Explosive Soft Casing Shells"
-msgstr ""
+msgstr "软壳高爆炮弹"
 
 msgid "High Intensity Thermal Armor Mk2"
 msgstr "高强度热能装甲二型"
@@ -5200,7 +5200,7 @@ msgid "Increases Rail Gun ROF"
 msgstr "增加轨道炮系武器射速"
 
 msgid "Increases Ripple Rocket ROF"
-msgstr ""
+msgstr "提高多管火箭炮射速"
 
 msgid "Increases Rocket accuracy"
 msgstr "增加火箭命中率"
@@ -5648,10 +5648,10 @@ msgid "Mortar Damage"
 msgstr "迫击炮攻击力"
 
 msgid "Mortar Fast Loader Mk2"
-msgstr ""
+msgstr "迫击炮快速装载系统二型"
 
 msgid "Mortar Fast Loader Mk3"
-msgstr ""
+msgstr "迫击炮快速装载系统三型"
 
 msgid "Mortar Fast Loader"
 msgstr "迫击炮快速装载系统"
@@ -6744,7 +6744,7 @@ msgid "Target Acquisition Artillery Shells"
 msgstr "目标追踪炮弹"
 
 msgid "Target Acquisition Mortar Shells Mk2"
-msgstr ""
+msgstr "目标捕获迫击炮弹二型"
 
 msgid "Target Acquisition Mortar Shells"
 msgstr "目标追踪迫击炮弹"
@@ -7488,13 +7488,13 @@ msgid "Connect directly to IP/hostname as a spectator"
 msgstr "直接连接到 IP /主机名作为旁观者"
 
 msgid "Connect to lobby game"
-msgstr ""
+msgstr "连接到大厅中的游戏"
 
 msgid "lobbyGameId"
-msgstr ""
+msgstr "lobbyGameId"
 
 msgid "Connect to lobby game as a spectator"
-msgstr ""
+msgstr "以旁观者身份连接到大厅中的游戏"
 
 msgid "Go directly to host screen"
 msgstr "直接转到主持游戏屏幕"
@@ -10585,7 +10585,7 @@ msgid "Error:"
 msgstr "错误："
 
 msgid "Message from Lobby:"
-msgstr ""
+msgstr "来自大厅的消息："
 
 msgid "Join Attempt Rejected"
 msgstr "加入尝试被拒绝"
@@ -10612,22 +10612,22 @@ msgid "Connection Error"
 msgstr "连接错误"
 
 msgid "Gathering connection details"
-msgstr ""
+msgstr "正在收集连接信息"
 
 msgid "Could Not Connect"
-msgstr ""
+msgstr "无法连接"
 
 msgid "Timeout"
-msgstr ""
+msgstr "超时"
 
 msgid "Error"
-msgstr ""
+msgstr "错误"
 
 msgid "The host has requested additional verification"
-msgstr ""
+msgstr "主机要求进行额外验证"
 
 msgid "No supported connection details"
-msgstr ""
+msgstr "没有受支持的连接信息"
 
 msgid "No connections available"
 msgstr "无可用连接"
@@ -10636,10 +10636,10 @@ msgid "Synchronizing data with host ..."
 msgstr "正在与主机同步数据..."
 
 msgid "Waiting for lobby error resolution"
-msgstr ""
+msgstr "正在等待大厅错误解决"
 
 msgid "Waiting for join info"
-msgstr ""
+msgstr "正在等待加入信息"
 
 msgid "Waiting for correct join password"
 msgstr "等待正确的加入密码"
@@ -11062,34 +11062,34 @@ msgid "\"Classic\" campaign balance"
 msgstr "“经典”战役平衡"
 
 msgid "Pumpkin"
-msgstr ""
+msgstr "Pumpkin"
 
 msgid "\"Pumpkin\" campaign balance"
-msgstr ""
+msgstr "“Pumpkin”战役平衡"
 
 msgid "About Balance Options"
-msgstr ""
+msgstr "关于平衡选项"
 
 msgid "Balance"
-msgstr ""
+msgstr "平衡"
 
 msgid "Warzone 2100 offers multiple balance options for the Original Campaign, reflecting different experiences over its long history."
-msgstr ""
+msgstr "Warzone 2100 为原版战役提供了多种平衡选项，反映了它悠久历史中的不同游戏体验。"
 
 msgid "The remastered campaign experience"
 msgstr "重制版战役体验"
 
 msgid "Increases the viability of weaponry and designs on a per mission basis."
-msgstr ""
+msgstr "按任务逐个提升武器与设计的可用性。"
 
 msgid "Stats of game versions ~2.x - 3.x."
-msgstr ""
+msgstr "游戏 ~2.x - 3.x 版本的数值设定。"
 
 msgid "Unintentionally affected by game patches over the years."
-msgstr ""
+msgstr "多年来被游戏补丁无意中改变。"
 
 msgid "Matching game version 1.10, this is the closest representation of stats that the original developers (Pumpkin Studios) intended."
-msgstr ""
+msgstr "与游戏 1.10 版本一致，这是最接近原开发者（Pumpkin Studios）本意的数值设定。"
 
 msgid "Remastered"
 msgstr "重制版"
@@ -11236,7 +11236,7 @@ msgid "Reset Keys to: Defaults"
 msgstr "重置按键为默认值"
 
 msgid "Only useful if Enable IPv6 is On."
-msgstr ""
+msgstr "仅在“启用 IPv6”开启时有用。"
 
 #, c-format
 msgid "%u minutes"
@@ -11260,25 +11260,25 @@ msgid "Default AI"
 msgstr "默认 AI"
 
 msgid "Lobby Options"
-msgstr ""
+msgstr "大厅选项"
 
 msgid "Enable IPv6"
-msgstr ""
+msgstr "启用 IPv6"
 
 msgid "Whether to list and try connecting via IPv6 (if available)."
-msgstr ""
+msgstr "决定是否列出并尝试通过 IPv6 连接（如果可用）。"
 
 msgid "Disable connecting via IPv6, and listing IPv6-only games. Only recommended if your system has issues with IPv6 connectivity."
-msgstr ""
+msgstr "禁用通过 IPv6 连接，并不列出仅支持 IPv6 的游戏。仅当你的系统存在 IPv6 连接问题时才建议使用。"
 
 msgid "Enable IPv6. If your system supports it, this is the recommended option."
-msgstr ""
+msgstr "启用 IPv6。如果你的系统支持，推荐使用此选项。"
 
 msgid "Prefer IPv6 over IPv4"
-msgstr ""
+msgstr "优先使用 IPv6 而非 IPv4"
 
 msgid "Prefer connecting via IPv6 over IPv4 when a game is available via both."
-msgstr ""
+msgstr "当游戏同时支持 IPv6 和 IPv4 时，优先通过 IPv6 连接。"
 
 msgid "Hosting Options"
 msgstr "主机选项"
@@ -11368,10 +11368,10 @@ msgid "Draw Shadows"
 msgstr "绘制阴影"
 
 msgid "Terrain Shadows"
-msgstr ""
+msgstr "地形阴影"
 
 msgid "Whether terrain casts shadows."
-msgstr ""
+msgstr "决定地形是否投射阴影。"
 
 msgid "Shadow Resolution"
 msgstr "阴影分辨率"
@@ -11654,15 +11654,15 @@ msgid "Waiting Room"
 msgstr "等候室"
 
 msgid "Reset Lobby Address to Default"
-msgstr ""
+msgstr "将大厅地址重置为默认值"
 
 #, c-format
 msgid "Host Name: %s"
-msgstr ""
+msgstr "主机名称：%s"
 
 #, c-format
 msgid "ID: %s"
-msgstr ""
+msgstr "ID：%s"
 
 msgid "FFA"
 msgstr "混战"
@@ -11698,35 +11698,35 @@ msgid "Spectate Game"
 msgstr "观看战局"
 
 msgid "Join as Player"
-msgstr ""
+msgstr "以玩家身份加入"
 
 msgid "Join as Spectator"
-msgstr ""
+msgstr "以旁观者身份加入"
 
 #, c-format
 msgid "Last IP: %s"
-msgstr ""
+msgstr "上次 IP：%s"
 
 msgid "Clear Last IP"
-msgstr ""
+msgstr "清除上次 IP"
 
 msgid "GameID or IP:port"
-msgstr ""
+msgstr "游戏 ID 或 IP:port"
 
 msgid "Join"
-msgstr ""
+msgstr "加入"
 
 msgid "There appears to be a game update available!"
 msgstr "有新更新可用"
 
 msgid "Error dispatching request"
-msgstr ""
+msgstr "发送请求时出错"
 
 msgid "Failed to connect to lobby server"
 msgstr "无法连接到大厅服务器"
 
 msgid "This game is IPv6-only, and you have the \"Enable IPv6\" option disabled in Options > Defaults."
-msgstr ""
+msgstr "此游戏仅支持 IPv6，而你在 选项 > 默认 中关闭了“启用 IPv6”选项。"
 
 msgid "Your version of Warzone is incompatible with this game."
 msgstr "你的 Warzone 版本与这个游戏不兼容。"
@@ -11777,103 +11777,103 @@ msgid "Hide Modded Games"
 msgstr "隐藏加载模组的游戏"
 
 msgid "Hide IPv6-Only"
-msgstr ""
+msgstr "隐藏仅 IPv6 游戏"
 
 msgid "Host Lobby Options"
-msgstr ""
+msgstr "主机大厅选项"
 
 msgid "Game must be listed in lobby to support this option."
-msgstr ""
+msgstr "游戏必须在大厅中列出才能支持此选项。"
 
 msgid "This option is not supported by the current lobby."
-msgstr ""
+msgstr "当前大厅不支持此选项。"
 
 msgid "Awaiting lobby information..."
-msgstr ""
+msgstr "正在等待大厅信息..."
 
 msgid "Slot Options"
-msgstr ""
+msgstr "位置选项"
 
 msgid "Spectator Join"
-msgstr ""
+msgstr "旁观者加入"
 
 msgid "Locked"
-msgstr ""
+msgstr "已锁定"
 
 msgid "Allow Change"
-msgstr ""
+msgstr "允许更改"
 
 msgid "Position"
-msgstr ""
+msgstr "位置"
 
 msgid "Game Options"
-msgstr ""
+msgstr "游戏选项"
 
 msgid "Lobby Join Options"
-msgstr ""
+msgstr "大厅加入选项"
 
 msgid "Bot Protection"
-msgstr ""
+msgstr "机器人防护"
 
 msgid "Whether automated bots or tools can join or gather host connection info (including your IP address). If you are encountering undesirable joins, spammers, or other abuse, you may wish to enable this option."
-msgstr ""
+msgstr "决定自动化机器人或工具是否可以加入或获取主机的连接信息（包括你的 IP 地址）。如果你遇到不受欢迎的加入、垃圾信息发送者或其他滥用行为，可以考虑启用此选项。"
 
 msgid "Block Known Bots"
-msgstr ""
+msgstr "阻止已知机器人"
 
 msgid "Block known bots or automated tools."
-msgstr ""
+msgstr "阻止已知机器人或自动化工具。"
 
 msgid "Proxy / VPN Connections"
-msgstr ""
+msgstr "代理 / VPN 连接"
 
 msgid "Proxies / VPNs hide the true source of connections. May be used by players trying to evade bans or hide their identity."
-msgstr ""
+msgstr "代理 / VPN 会隐藏连接的真实来源，可能被试图规避封禁或隐藏身份的玩家使用。"
 
 msgid "Block suspicious connections from proxies / VPNs."
-msgstr ""
+msgstr "阻止来自代理 / VPN 的可疑连接。"
 
 msgid "(Recommended)"
-msgstr ""
+msgstr "（推荐）"
 
 msgid "Block All"
-msgstr ""
+msgstr "全部阻止"
 
 msgid "Block all connections from proxies / VPNs."
-msgstr ""
+msgstr "阻止来自代理 / VPN 的所有连接。"
 
 msgid "Block Suspicious"
-msgstr ""
+msgstr "阻止可疑连接"
 
 msgid "Hosting Provider IPs"
-msgstr ""
+msgstr "主机托管商 IP"
 
 msgid "Server hosting providers. May be used by automated tools, port scanners, or players trying to evade bans."
-msgstr ""
+msgstr "服务器托管商。可能被自动化工具、端口扫描器或试图规避封禁的玩家使用。"
 
 msgid "Block all connections from hosting provider IPs."
-msgstr ""
+msgstr "阻止来自主机托管商 IP 的所有连接。"
 
 msgid "Block suspicious connections from hosting provider IPs."
-msgstr ""
+msgstr "阻止来自主机托管商 IP 的可疑连接。"
 
 msgid "Lobby Join Bypass"
-msgstr ""
+msgstr "绕过大厅加入"
 
 msgid "Allow clients to bypass lobby join via direct port:ip connection. (May enable trolls to bypass lobby anti-abuse protections.)"
-msgstr ""
+msgstr "允许客户端通过 port:ip 直连绕过大厅加入。（可能让捣乱者绕过大厅的反滥用保护。）"
 
 msgid "Allow any IP to direct join. Bypasses lobby anti-abuse protections."
-msgstr ""
+msgstr "允许任何 IP 直接加入。绕过大厅的反滥用保护。"
 
 msgid "(Not Recommended)"
-msgstr ""
+msgstr "（不推荐）"
 
 msgid "Do not allow direct joins. Require joining through the lobby."
-msgstr ""
+msgstr "不允许直接加入。必须通过大厅加入。"
 
 msgid "Allow local / LAN IPs to direct join. Require others to join through the lobby."
-msgstr ""
+msgstr "允许本地 / 局域网 IP 直接加入。其他人必须通过大厅加入。"
 
 msgid "Joined:"
 msgstr "已加入："

@@ -1121,7 +1121,7 @@ std::shared_ptr<OptionsBrowserForm> createOptionsBrowser(bool inGame, const std:
 	result->addOptionsForm(OptionsBrowserForm::Modes::Controls, makeControlsOptionsForm, N_("Controls"));
 	result->addOptionsForm(OptionsBrowserForm::Modes::Gamepad, makeGamepadOptionsForm, N_("Gamepad"));
 
-#if !defined(__EMSCRIPTEN__) // For now, Emscripten always uses soft-fullscreen mode
+#if !defined(__EMSCRIPTEN__) && !defined(__ANDROID__) // Emscripten is always soft-fullscreen; Android is always fullscreen (window/resolution options are PC-only)
 	result->addOptionsForm(OptionsBrowserForm::Modes::Window, makeWindowOptionsForm,
 #if defined(__ANDROID__)
 		N_("Android"));
