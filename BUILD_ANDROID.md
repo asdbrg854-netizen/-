@@ -6,9 +6,9 @@ Requirements: JDK 17, Android SDK + NDK (see platforms/android/build.gradle), CM
    edit it, then run `bash platforms/android/tools/create_release_keystore.sh`.
 2. Build: `cd platforms/android && ./gradlew :app:assembleDebug` (test) or `:app:assembleRelease` / `:app:bundleRelease` (store).
 3. Game data: the `data/` folder is part of the source (see "Game data" below). Gradle packs it into base.wz and mp.wz.
-4. Translations: `python3 platforms/android/tools/po2mo.py`. Credits: `python3 platforms/android/tools_gen_credits.py`.
+4. Translations: `python3 platforms/android/tools/po2mo.py` builds the catalogs, `python3 platforms/android/tools/po_coverage.py` shows coverage, and `python3 platforms/android/tools/po_apply.py FILE.po translations.json` fills empty translations in a `.po` file with format checks. Credits: `python3 platforms/android/tools_gen_credits.py`.
 
-Warzone2100 Mobile is an unofficial adaptation of Warzone 2100 (GPL v2+). See COPYING, COPYING.NONGPL and AUTHORS.
+Warzone2100 Mobile is an unofficial adaptation of Warzone 2100 4.7.0 (GPL v2+). See COPYING, COPYING.NONGPL and AUTHORS.
 
 
 ## Game data
