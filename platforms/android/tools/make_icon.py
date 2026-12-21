@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
-"""Builds the Warzone2100 Mobile launcher icons from the game's own emblem (icons/warzone2100.large.png).
+"""Builds the Warzone2100 Mobile launcher icons from the game's own artwork:
+  icons/warzone2100.large.png   the "WZ 2100" emblem
+  icons/warzone2100logo.png     the logo sheet, whose bottom plate reads "MOBILE"
 
 Outputs (under platforms/android/app/src/main):
   res/mipmap-*dpi/ic_launcher.png, ic_launcher_round.png                         legacy icons
@@ -16,13 +18,16 @@ REPO = os.path.normpath(os.path.join(HERE, '..', '..', '..'))
 MAIN = os.path.join(REPO, 'platforms', 'android', 'app', 'src', 'main')
 RES = os.path.join(MAIN, 'res')
 EMBLEM = os.path.join(REPO, 'icons', 'warzone2100.large.png')   # the game's official "WZ 2100" emblem
+LOGO = os.path.join(REPO, 'icons', 'warzone2100logo.png')       # official logo sheet (its bottom plate says MOBILE)
 S = 2048                      # working canvas; design units are 0..1024
 K = S / 1024.0
 
 # Emblem height in design units. The adaptive layer must keep the artwork inside the ~66dp safe circle
 # (circumradius ~ 330 of 1024), the legacy squircle / round icons can use more of the canvas.
-EMBLEM_H_ADAPTIVE = 520
-EMBLEM_H_LEGACY = 700
+EMBLEM_H_ADAPTIVE = 430    # emblem height; the MOBILE plate goes below it
+EMBLEM_H_LEGACY = 600
+PLATE_WIDTH_RATIO = 0.90   # plate width relative to the emblem width
+PLATE_GAP_RATIO = 0.05     # gap between emblem and plate relative to the emblem height
 
 
 def P(v):
@@ -52,21 +57,55 @@ def load_emblem():
     return e.crop(box)
 
 
-def place(emblem, height_design, mono=False):
-    """Centre the emblem on a transparent S x S canvas at the given design height."""
-    h = P(height_design)
-    w = int(round(emblem.width * h / emblem.height))
-    em = emblem.resize((w, h), Image.LANCZOS)
+def load_plate():
+    """The bottom plate of the official logo sheet (reads MOBILE)."""
+    if not os.path.exists(LOGO):
+        raise SystemExit('missing ' + LOGO)
+    logo = Image.open(LOGO).convert('RGBA')
+    plate = logo.crop((0, 365, logo.width, logo.height))   # rows below the WARZONE 2100 banner
+    box = plate.split()[3].point(lambda v: 255 if v > 128 else 0).getbbox()
+    return plate.crop(box)
+
+
+def to_mono(img, median):
+    """Keep only the bright parts (letters + frame) as solid black, so the shape stays readable when tinted."""
+    lum = img.convert('L')
+    alpha = lum.point(lambda v: 255 if v > 165 else 0)
+    if median > 1:
+        alpha = alpha.filter(ImageFilter.MedianFilter(median))
+    alpha = alpha.filter(ImageFilter.GaussianBlur(P(1.0)))
+    alpha = Image.composite(alpha, Image.new('L', img.size, 0), img.split()[3])
+    out = Image.new('RGBA', img.size, (0, 0, 0, 255))
+    out.putalpha(alpha)
+    return out
+
+
+def place(emblem, plate, emblem_h, mono=False):
+    """Emblem with the MOBILE plate underneath, centred as a group on a transparent S x S canvas."""
+    he = P(emblem_h)
+    we = int(round(emblem.width * he / emblem.height))
+    wp = int(round(we * PLATE_WIDTH_RATIO))
+    hp = int(round(plate.height * wp / plate.width))
+    gap = int(round(he * PLATE_GAP_RATIO))
+    em = emblem.resize((we, he), Image.LANCZOS)
+    pl = plate.resize((wp, hp), Image.LANCZOS)
     if mono:
-        # keep the bright parts (letters + frame), drop the dark panel, so the shape stays readable when tinted
-        lum = em.convert('L')
-        alpha = lum.point(lambda v: 255 if v > 165 else 0).filter(ImageFilter.MedianFilter(7)).filter(ImageFilter.GaussianBlur(P(1.2)))
-        alpha = Image.composite(alpha, Image.new('L', em.size, 0), em.split()[3])
-        em = Image.new('RGBA', em.size, (0, 0, 0, 255))
-        em.putalpha(alpha)
+        em = to_mono(em, 7)
+        pl = to_mono(pl, 3)
     canvas = Image.new('RGBA', (S, S), (0, 0, 0, 0))
-    canvas.paste(em, ((S - w) // 2, (S - h) // 2), em)
+    y0 = (S - (he + gap + hp)) // 2
+    canvas.paste(em, ((S - we) // 2, y0), em)
+    canvas.paste(pl, ((S - wp) // 2, y0 + he + gap), pl)
     return canvas
+
+
+def radius_of(layer):
+    """Largest distance (design units) of any clearly visible pixel from the canvas centre."""
+    import numpy as np
+    a = np.array(layer.split()[3]) > 60
+    ys, xs = np.nonzero(a)
+    c = S / 2.0
+    return float(np.sqrt((xs - c) ** 2 + (ys - c) ** 2).max()) / K
 
 
 def with_shadow(layer):
@@ -94,10 +133,12 @@ def mask(size, shape):
 
 def main():
     emblem = load_emblem()
+    plate = load_plate()
     bg = background()
-    legacy_full = Image.alpha_composite(bg, with_shadow(place(emblem, EMBLEM_H_LEGACY)))
-    fg = with_shadow(place(emblem, EMBLEM_H_ADAPTIVE))
-    mono = place(emblem, EMBLEM_H_ADAPTIVE, mono=True)
+    legacy_full = Image.alpha_composite(bg, with_shadow(place(emblem, plate, EMBLEM_H_LEGACY)))
+    fg = with_shadow(place(emblem, plate, EMBLEM_H_ADAPTIVE))
+    mono = place(emblem, plate, EMBLEM_H_ADAPTIVE, mono=True)
+    print('artwork radius: adaptive %.0f (safe circle ~330, visible mask ~341); legacy %.0f (round icon edge 512)' % (radius_of(place(emblem, plate, EMBLEM_H_ADAPTIVE)), radius_of(place(emblem, plate, EMBLEM_H_LEGACY))))
 
     legacy = {'mdpi': 48, 'hdpi': 72, 'xhdpi': 96, 'xxhdpi': 144, 'xxxhdpi': 192}
     layers = {'mdpi': 108, 'hdpi': 162, 'xhdpi': 216, 'xxhdpi': 324, 'xxxhdpi': 432}
